@@ -1,21 +1,21 @@
-*The forecast period is two-fold: Wednesday and Saturday stand out with higher prices, while Friday is clearly the most affordable. Low wind power pushes maximum prices up.*
+*A production shortfall is underway at the Olkiluoto 3 nuclear power plant, with availability at 27.5 percent. The shortfall began on 26 November at 16:00 and is estimated to end on 7 December at 03:00.*
 
-A production deficit is ongoing at the Olkiluoto 3 nuclear power plant, which is expected to end on December 7 at 03:00. The plant's nominal capacity is 1,600 MW, but only 440 MW is currently available, meaning availability is 27.5 percent.
+The forecast was updated on Sunday at 02:55.
 
-The forecast was updated on Saturday at 20:56.
+|             | avg<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | avg<br>temp<br>°C |
+|:------------|:---------------------:|:------------------:|:----------------------------:|:-----------------:|
+| **Monday**  | 7.6                   | 4.2 – 11.6        | 3160 – 5282                  | −1.1              |
+| **Tuesday**   | 7.8                   | 3.3 – 11.5        | 2993 – 4659                  | 0.4               |
+| **Wednesday**| 8.6                   | 3.4 – 14.2        | 2750 – 4501                  | 0.6               |
+| **Thursday**  | 5.4                   | 3.2 – 6.8         | 3245 – 4562                  | 1.5               |
+| **Friday**    | 5.6                   | 2.6 – 8.7         | 4246 – 5125                  | 1.5               |
+| **Saturday**  | 5.6                   | 3.3 – 7.8         | 3170 – 5228                  | 1.2               |
+| **Sunday**    | 2.1                   | −0.2 – 3.9        | 4121 – 5297                  | 2.0               |
 
-|           | avg.<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | avg.<br>temperature<br>°C |
-|:----------|:----------------:|:----------------:|:-------------------:|:-----------------:|
-| **Sunday** | 6.8 | 5.7 – 8.7 | 4008 – 4764 | −2.5 |
-| **Monday** | 7.3 | 4.6 – 11.4 | 3110 – 5126 | −1.1 |
-| **Tuesday** | 7.8 | 3.3 – 11.3 | 2732 – 4575 | 0.4 |
-| **Wednesday** | 9.8 | 4.5 – 17.7 | 1943 – 4235 | 0.6 |
-| **Thursday** | 6.5 | 2.5 – 10.8 | 2181 – 4817 | 1.5 |
-| **Friday** | 5.0 | 2.1 – 7.0 | 4460 – 5581 | 1.5 |
-| **Saturday** | 10.1 | 2.4 – 16.1 | 1649 – 5225 | 1.2 |
+Price development over the forecast period splits into two halves. The expected average prices for **Monday** and **Tuesday** are 7.6 and 7.8 cents per kilowatt-hour. On **Wednesday**, the average price rises to 8.6 cents, and the maximum price climbs to 14.2 cents in the early evening around 19:00. Monday's most expensive hours fall in the morning, when the price exceeds 11 cents. Both Tuesday's and Wednesday's maximum prices are above 11 cents.
 
-The forecast period is two-fold. On **Wednesday** and **Saturday**, electricity prices rise significantly higher than on other days. Wednesday's average price is 9.8 cents and the maximum price reaches 17.7 cents in the afternoon. Saturday's average price is 10.1 cents and the maximum is 16.1 cents. On both days, wind power production falls below 2,000 megawatts at its minimum, which explains the high maximum prices. On Wednesday, wind power drops to as low as 1,943 megawatts and on Saturday to 1,649 megawatts.
+Towards the end of the week, price expectations decline. On **Thursday**, the average price drops to 5.4 cents and remains at that level on **Friday** and **Saturday**. **Sunday** is a public holiday, and its average price is only 2.1 cents per kilowatt-hour. During the night heading into Sunday, the price briefly dips slightly negative at 07:00. Abundant wind power explains the low prices towards the end of the week. The forecast contains no risk of price spikes.
 
-The most affordable period of the forecast is **Friday**, when the average price stays at 5.0 cents and the price range is 2.1–7.0 cents. Wind power is abundant at that time, averaging 4,807 megawatts, which pushes the price down. **Thursday's** price is also moderate, with an average of 6.5 cents. **Sunday**, **Monday**, and **Tuesday** fall between 6.8 and 7.8 cents in average prices, with no major fluctuations.
+*Forecasted by Sähkövatkain-Qwen3.8-27B.* 🔮
 
-*Sähkövatkain-Qwen3.8-27B read the numbers.* 🍃
+*The forecast period begins with average prices of around eight cents, but on Sunday the price drops below three cents and even turns negative during the night.*
