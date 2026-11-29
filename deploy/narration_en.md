@@ -1,21 +1,19 @@
-*The early part of the forecast period is expensive, but prices decrease towards the end of the week; on Sunday, a public holiday pushes the average price below three cents and early morning hours even negative.*
+*Olkiluoto 3 nuclear plant is experiencing a production shortfall. Availability is at 27.5 percent, with the outage expected to end on 7 December at 3:00.*
 
-The Olkiluoto 3 nuclear power plant is experiencing a production shortfall. The plant's nameplate capacity is 1,600 MW, but only 440 MW is available (availability 27.5%). The shortfall began on 26.11.2026 at 16:00 and is estimated to end on 7.12.2026 at 03:00.
+The forecast was updated on Sunday at 14:56.
 
-The forecast was updated on Sunday at 11:56.
-
-|  | average<br>price<br>¢/kWh | min - max<br>¢/kWh | wind power<br>min - max<br>MW | average<br>temperature<br>°C |
+|  | avg.<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | avg.<br>temp.<br>°C |
 |:-------------|:----------------:|:----------------:|:-------------:|:-------------:|
-| **Monday** | 9.2 | 5.7 - 12.7 | 2707 - 4792 | -1.1 |
-| **Tuesday** | 8.7 | 4.2 - 12.7 | 2558 - 4333 | 0.4 |
-| **Wednesday** | 7.2 | 3.4 - 13.5 | 2766 - 6674 | 0.6 |
-| **Thursday** | 6.2 | 2.9 - 10.0 | 2789 - 4940 | 1.5 |
-| **Friday** | 5.0 | 2.7 - 7.7 | 4356 - 5280 | 1.5 |
-| **Saturday** | 6.0 | 3.0 - 10.8 | 2271 - 5520 | 1.2 |
-| **Sunday** | 2.9 | -0.5 - 7.8 | 2436 - 5617 | 1.9 |
+| **Monday** | 14.5 | 5.7 – 24.7 | 2677 – 4783 | -1.1 |
+| **Tuesday** | 11.3 | 7.0 – 15.7 | 2521 – 4254 | 0.4 |
+| **Wednesday** | 8.0 | 4.8 – 12.8 | 3007 – 6621 | 0.6 |
+| **Thursday** | 7.3 | 5.0 – 8.8 | 3114 – 4445 | 1.5 |
+| **Friday** | 6.8 | 3.6 – 11.6 | 3426 – 4958 | 1.5 |
+| **Saturday** | 7.3 | 4.2 – 11.3 | 2288 – 4834 | 1.2 |
+| **Sunday** | 3.6 | 0.1 – 8.2 | 2415 – 5447 | 1.9 |
 
-At the beginning of the forecast period, the average price of spot electricity remains high. The expected average price on **Monday** is 9.2 cents per kilowatt-hour, the highest of the period. On **Tuesday** the average is 8.7 cents and on **Wednesday** 7.2 cents, but Wednesday sees the greatest intraday variation: the hourly price climbs to 13.5 cents in the afternoon, while in the early morning it drops to 3.4 cents. On **Thursday** the average falls to 6.2 cents and on **Friday** to 5.0 cents, the cheapest of the weekdays.
+The forecast period begins with unusually high prices. **Monday's** average price rises to 14.5 cents, with the afternoon rate climbing to 24.7 cents per kilowatt-hour. On **Tuesday**, the average remains at 11.3 cents, but from **Wednesday** onward prices drop significantly. On **Thursday** and **Friday**, the average stays below 7.5 cents, and no individual hour exceeds 12 cents. **Saturday's** average is 7.3 cents.
 
-On **Saturday** the average rises back to 6.0 cents, and **Sunday** is the cheapest day of the period. Sunday's public holiday pushes the average down to 2.9 cents, and during early morning hours the price even turns negative, reaching as low as -0.5 cents. The highest individual hourly prices of the forecast period occur on Wednesday, but the most expensive day by average price is Monday. The most expensive hours of the period fall on the mornings and afternoons of the early days, while the cheapest times are at night and in the morning, especially towards the end of the week.
+The most affordable time of the week is expected on **Sunday**, which is a public holiday. The average price falls to 3.6 cents, and in the morning electricity is nearly free – at its cheapest, the rate drops to 0.1 cent. The entire day's price range stays below 8.5 cents, making it the cheapest day in the forecast period.
 
-*Sähkövatkain-Qwen3.8-27B crunched the numbers.* 🍊
+*Sähkövatkain-Qwen3.8-27B ran the numbers today.* 📉
