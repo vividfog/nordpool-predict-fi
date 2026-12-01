@@ -1,19 +1,21 @@
-Power plant maintenance is ongoing. Olkiluoto 3's output has been reduced to 440 megawatts (rated capacity 1,600 MW) since November 26 at 4 p.m., and is expected to be restored on December 7 at 3 a.m. Olkiluoto 1's output is 465 megawatts (rated capacity 890 MW) since November 30 at 9 a.m., with restoration expected on December 2 at 6 a.m.
+*The forecast period shows unusually large price variation: after Saturday, prices drop on Sunday, but the rise continues on Tuesday.*
 
-The forecast was updated on Tuesday at 08:56.
+Olkiluoto 3 is experiencing a production shortfall that began on 26.11.2026 at 16:00 and is expected to end on 7.12.2026 at 03:00. Olkiluoto 1's production shortfall began on 30.11.2026 at 09:00 and is expected to end on 2.12.2026 at 06:00.
 
-|               | avg.<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | avg.<br>temp.<br>°C |
-|:--------------|:----------------:|:----------------:|:-------------------:|:-------------:|
-| **Wednesday** | 6.0 | 4.7–8.8 | 2,887–6,495 | 0.6 |
-| **Thursday**  | 8.1 | 5.2–10.9 | 2,429–3,600 | 1.5 |
-| **Friday**    | 8.2 | 5.6–12.1 | 2,968–4,779 | 1.5 |
-| **Saturday**  | 11.4 | 6.6–17.0 | 2,120–4,641 | 1.2 |
-| **Sunday**    | 4.4 | 3.1–8.6 | 2,860–4,799 | 1.9 |
-| **Monday**    | 6.9 | 1.9–10.0 | 3,695–5,146 | 0.4 |
-| **Tuesday**   | 12.3 | 3.6–17.2 | 1,140–3,722 | 0.0 |
+The forecast was updated on Tuesday at 11:56.
 
-The forecast period begins on **Wednesday** with moderate pricing, but prices rise toward the weekend. **Thursday's** and **Friday's** average price settles above eight cents. On **Saturday**, the average price climbs to 11.4 cents, and between 6 and 8 p.m. the price surges to 17 cents. On **Sunday**, the situation shifts rapidly: the day is a public holiday and wind power is plentiful. The average price drops to 4.4 cents, and in the morning hours prices are just a couple of cents. On **Monday**, the average price returns to 6.9 cents, and the cheapest hours of the period are seen in the early morning, when the price falls below two cents. **Tuesday** is the most expensive day of the forecast period – the average price rises to 12.3 cents and the maximum to 17.2 cents. The price spike is driven by a sharp drop in wind power: output falls to a low of 1,140 megawatts, which explains the high maximum price.
+|  | avg.<br>price<br>¢/kWh | min – max<br>¢/kWh | wind<br>min – max<br>MW | avg.<br>temp<br>°C |
+|:---|:---:|:---:|:---:|:---:|
+| **Wednesday** | 6.0 | 4.7 – 8.3 | 2431 – 6583 | 0.6 |
+| **Thursday** | 7.7 | 5.1 – 10.5 | 2860 – 4030 | 1.5 |
+| **Friday** | 9.2 | 6.3 – 14.5 | 2513 – 4851 | 1.5 |
+| **Saturday** | 10.2 | 5.0 – 15.2 | 1909 – 4115 | 1.2 |
+| **Sunday** | 3.6 | 1.5 – 6.3 | 3797 – 5293 | 1.9 |
+| **Monday** | 5.6 | 2.5 – 10.0 | 3863 – 5111 | 0.4 |
+| **Tuesday** | 7.6 | 1.4 – 13.5 | 2347 – 5119 | 0.4 |
 
-Sunday's low prices result from the holiday's reduced demand and strong wind power. Monday's low average price is most visible in the early morning hours, when the price drops to 1.9 cents. On Tuesday, average wind power output falls below 2,000 megawatts, and the wind remains weak throughout the day. Combined with the ongoing increase in weekend demand, this pushes prices up significantly.
+The forecast period begins with moderate prices. **Wednesday** and **Thursday** see average prices below eight cents. **Friday** and **Saturday** are the most expensive days of the period: Friday's average rises to 9.2 cents and Saturday's to 10.2 cents. On Saturday, the maximum price climbs to 15.2 cents. The cause is a decline in wind power – Saturday's wind minimum is 1909 megawatts, which is the lowest wind minimum in the period and explains the high maximum price.
 
-*Sähkövatkain-Qwen3.8-27B interpreted the numbers today.* 💨
+**Sunday** is a public holiday and is expected to be the cheapest day of the forecast period. The average price drops to 3.6 cents, and overnight prices fall as low as 1.5 cents. Abundant wind power, averaging over 4,500 megawatts, keeps prices low. **Monday** sees the price fall to an average of 5.6 cents. Next **Tuesday**, prices turn upward again, with over 12-cent hourly prices expected in the afternoon and evening, reaching up to 13.5 cents. Wind power weakens toward the evening, directly reflected in the price.
+
+*Sähkövatkain-Qwen3.8-27B reporting.* 💨
