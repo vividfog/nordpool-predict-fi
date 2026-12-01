@@ -1,21 +1,23 @@
-*The forecast period shows unusually large price variation: after Saturday, prices drop on Sunday, but the rise continues on Tuesday.*
+*The electricity price forecast is two-faced: Sunday is clearly the most affordable thanks to the public holiday, while weekday average prices rise to over eight cents.*
 
-Olkiluoto 3 is experiencing a production shortfall that began on 26.11.2026 at 16:00 and is expected to end on 7.12.2026 at 03:00. Olkiluoto 1's production shortfall began on 30.11.2026 at 09:00 and is expected to end on 2.12.2026 at 06:00.
+Olkiluoto 3 is in a production shortfall, which is expected to end on 7 December at 03:00. The plant's current availability is 27.5 percent of rated output.
 
-The forecast was updated on Tuesday at 11:56.
+Olkiluoto 1's production shortfall began on 30 November at 09:00. It is expected to end on Tuesday 1 December at 18:00. The plant's availability is currently 52.2 percent.
 
-|  | avg.<br>price<br>¢/kWh | min – max<br>¢/kWh | wind<br>min – max<br>MW | avg.<br>temp<br>°C |
-|:---|:---:|:---:|:---:|:---:|
-| **Wednesday** | 6.0 | 4.7 – 8.3 | 2431 – 6583 | 0.6 |
-| **Thursday** | 7.7 | 5.1 – 10.5 | 2860 – 4030 | 1.5 |
-| **Friday** | 9.2 | 6.3 – 14.5 | 2513 – 4851 | 1.5 |
-| **Saturday** | 10.2 | 5.0 – 15.2 | 1909 – 4115 | 1.2 |
-| **Sunday** | 3.6 | 1.5 – 6.3 | 3797 – 5293 | 1.9 |
-| **Monday** | 5.6 | 2.5 – 10.0 | 3863 – 5111 | 0.4 |
-| **Tuesday** | 7.6 | 1.4 – 13.5 | 2347 – 5119 | 0.4 |
+The forecast was updated on Tuesday at 14:57.
 
-The forecast period begins with moderate prices. **Wednesday** and **Thursday** see average prices below eight cents. **Friday** and **Saturday** are the most expensive days of the period: Friday's average rises to 9.2 cents and Saturday's to 10.2 cents. On Saturday, the maximum price climbs to 15.2 cents. The cause is a decline in wind power – Saturday's wind minimum is 1909 megawatts, which is the lowest wind minimum in the period and explains the high maximum price.
+|  | average<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | average<br>temperature<br>°C |
+|:-------------|:----------------:|:----------------:|:-------------:|:-------------:|
+| **Wednesday** | 3.4 | 2.5 – 6.4 | 2422 – 6575 | 0.6 |
+| **Thursday** | 6.5 | 4.4 – 9.6 | 2857 – 3996 | 1.5 |
+| **Friday** | 8.2 | 4.5 – 12.8 | 2528 – 4221 | 1.5 |
+| **Saturday** | 7.5 | 4.9 – 10.4 | 2801 – 4275 | 1.2 |
+| **Sunday** | 2.8 | 1.0 – 4.7 | 4068 – 5512 | 1.9 |
+| **Monday** | 5.5 | 2.2 – 9.2 | 3817 – 5195 | 0.4 |
+| **Tuesday** | 7.4 | 0.8 – 13.6 | 2204 – 5218 | 0.4 |
 
-**Sunday** is a public holiday and is expected to be the cheapest day of the forecast period. The average price drops to 3.6 cents, and overnight prices fall as low as 1.5 cents. Abundant wind power, averaging over 4,500 megawatts, keeps prices low. **Monday** sees the price fall to an average of 5.6 cents. Next **Tuesday**, prices turn upward again, with over 12-cent hourly prices expected in the afternoon and evening, reaching up to 13.5 cents. Wind power weakens toward the evening, directly reflected in the price.
+The forecast period is two-faced. **Sunday** stands out as the most affordable day, while weekday average prices climb well above that. Sunday's expected average price falls to 2.8 cents, with hourly prices moving between 1.0 and 4.7 cents throughout the day. The day is a public holiday, which partly drives down electricity demand and pushes prices lower. Abundant wind power generation supports the low price level on Sunday.
 
-*Sähkövatkain-Qwen3.8-27B reporting.* 💨
+**Friday's** average price rises to 8.2 cents, and the day sees some of the period's highest individual hourly figures. The price may climb to 12.8 cents in the morning. **Tuesday** is also expensive, and its maximum price could reach 13.6 cents in the late afternoon at 18:00. Wind power is plentiful throughout the entire period, but higher weekday demand keeps prices on the elevated side despite the available generation. The cheapest hours of the period fall on Sunday, when prices drop to around one cent at their lowest.
+
+*Numbers interpreted by Sähkövatkain-Qwen3.8-27B.* 🌬️
