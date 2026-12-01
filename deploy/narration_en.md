@@ -1,19 +1,19 @@
-*The forecast period shows a split pattern: Tuesday is the most expensive, Sunday the cheapest, and the days in between remain moderate.*
+*Prices fluctuate significantly during the forecast period: Sunday is an affordable public holiday, while Saturday and Tuesday rise above 11 cents average.*
 
-The forecast was updated on Monday at 20:55.
+The forecast was updated on Tuesday at 02:57.
 
-|            | average<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | average<br>temperature<br>°C |
-|:-----------|:-------------------------:|:------------------:|:-----------------------------:|:----------------------------:|
-| **Tuesday**  | 11.1                     | 5.4 – 18.6         | 2652 – 4766                   | 0.4                         |
-| **Wednesday**| 6.8                      | 5.0 – 10.6         | 2606 – 6532                   | 0.6                         |
-| **Thursday** | 7.8                      | 4.8 – 11.2         | 1818 – 4659                   | 1.5                         |
-| **Friday**   | 7.2                      | 4.3 – 11.4         | 3692 – 5107                   | 1.5                         |
-| **Saturday** | 9.2                      | 4.9 – 14.3         | 1779 – 4701                   | 1.2                         |
-| **Sunday**   | 4.9                      | 2.6 – 7.5          | 2469 – 4939                   | 1.9                         |
-| **Monday**   | 8.5                      | 3.4 – 13.3         | 2359 – 3999                   | 0.4                         |
+| | avg<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | avg<br>temperature<br>°C |
+|:---|:---:|:---:|:---:|:---:|
+| **Wednesday** | 6.0 | 4.4 – 9.1 | 3009 – 6556 | 0.6 |
+| **Thursday** | 7.7 | 5.4 – 10.0 | 2476 – 3873 | 1.5 |
+| **Friday** | 8.1 | 5.6 – 10.9 | 3109 – 4769 | 1.5 |
+| **Saturday** | 11.6 | 6.3 – 17.4 | 2209 – 4586 | 1.2 |
+| **Sunday** | 4.4 | 2.6 – 8.8 | 2935 – 4836 | 1.9 |
+| **Monday** | 7.3 | 1.9 – 11.2 | 3575 – 4843 | 0.4 |
+| **Tuesday** | 12.7 | 3.8 – 17.6 | 1141 – 3850 | 0.0 |
 
-**Tuesday** stands out from the forecast period with the highest price level. The average price is expected to be 11.1 cents, and within the day the price climbs as high as 18.6 cents per kilowatt-hour in the evening. During the early morning hours the price is still 5.4 cents, but as the afternoon progresses it rises sharply. **From Wednesday to Friday**, prices remain moderate: average prices range from 6.8 to 7.8 cents, with hardly any individual expensive hours. **On Saturday**, the average price rises to 9.2 cents but stays within a reasonable range. **Sunday** is a public holiday, which pushes the price down – the average is just 4.9 cents and the entire day stays below eight cents. **Next Monday** brings the price back to an average of about 8.5 cents, with a peak of 13.3 cents during the morning.
+Olkiluoto 3 is experiencing a production shortfall that began on 26.11.2026 at 16:00 and is expected to end on 7.12.2026 at 03:00. Olkiluoto 1's production shortfall began on 30.11.2026 at 09:00 and is expected to end on 2.12.2026 at 06:00.
 
-Wind power is available in abundance throughout most of the period, with average production exceeding 3,000 megawatts on several days. On Tuesday, average wind production is 3,734 MW, but it is not enough to push prices down. On Saturday, the wind minimum drops to 1,779 MW, which partly pushes up evening prices. Temperatures remain above zero throughout, with no impact on prices. The most expensive hours are concentrated on Tuesday evening, while the cheapest occur on Sunday morning, when the price drops to 2.6 cents. Overall, the forecast period is two-part: Tuesday stands out as expensive, but prices settle into a calmer level by the weekend.
+During the forecast period, electricity prices fluctuate significantly. **Sunday** is a public holiday, which brings the expected average price down to 4.4 cents per kilowatt-hour. Throughout the day, the price stays below nine cents even at its peak, and early morning hours see hourly prices as low as under three cents. **Saturday** and **Tuesday** are the most expensive days of the period. Saturday's average price is 11.6 cents, with the maximum rising to 17.4 cents in the afternoon and evening. **Tuesday's** average price comes to 12.7 cents. Tuesday's high maximum price of 17.6 cents is explained by an exceptionally low wind power minimum: production drops to approximately 1,100 megawatts in the afternoon and evening, well below the 2,000-megawatt threshold. On **Monday**, the average price settles at 7.3 cents, with prices within the day ranging between 1.9 and 11.2 cents. **Wednesday** and **Thursday** prices are more moderate, but they already rise toward ten cents on Friday.
 
-*Compiled by Sähkövatkain-Qwen3.8-27B.* 🌬️
+*Sähkövatkain-Qwen3.8-27B mapped the price trends.* 💨
