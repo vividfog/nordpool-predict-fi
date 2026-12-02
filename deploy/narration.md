@@ -1,21 +1,21 @@
-*Ennustejakson alku on edullinen, ja sunnuntai on jakson edullisin päivä. Keskiviikkona tuulivoiman romahtaminen nostaa sähkön hinnan jopa 21,4 senttiin.*
+*Alkuviikon edullisen sähkön jälkeen hinta kääntyy jyrkkään nousuun tuulivoiman romahtaessa loppuviikolla, ja keskiviikosta tulee olemaan poikkeuksellisen kallis.*
 
-Olkiluoto 3 -ydinvoimalassa on käynnissä tuotantovajaus, joka alkoi 26.11.2026 klo 16 ja päättyy ennusteen mukaan 7.12.2026 klo 03. Voimalan käytettävyys on 27,5 prosenttia.
+Olkiluoto 3:n tuotantovajaus on käynnissä. Voimalan käytettävyys on 27,5 prosenttia, ja vajaus alkoi 26.11.2026 klo 16. Sen on ennustettu päättyvän 7.12.2026 klo 03.
 
-Ennuste on päivitetty keskiviikkona klo 11:56.
+Ennuste on päivitetty keskiviikkona klo 14:55.
 
-|  | keski-<br>hinta<br>¢/kWh | min – max<br>¢/kWh | tuulivoima<br>min – max<br>MW | keski-<br>lämpötila<br>°C |
+|       | keski-<br>hinta<br>¢/kWh | min - max<br>¢/kWh | tuulivoima<br>min - max<br>MW | keski-<br>lämpötila<br>°C |
 |:-------------|:----------------:|:----------------:|:-------------:|:-------------:|
-| **torstai** | 4,8 | 3,3 – 6,4 | 2865 – 4840 | 1,5 |
-| **perjantai** | 5,5 | 3,2 – 9,4 | 3117 – 5694 | 1,5 |
-| **lauantai** | 4,6 | 2,4 – 7,0 | 3441 – 5280 | 1,2 |
-| **sunnuntai** | 1,8 | -0,9 – 5,2 | 4195 – 5707 | 1,9 |
-| **maanantai** | 4,1 | 1,1 – 8,2 | 4713 – 5012 | 0,4 |
-| **tiistai** | 5,7 | 0,1 – 13,1 | 2017 – 5073 | 0,4 |
-| **keskiviikko** | 13,4 | 7,4 – 21,4 | 580 – 2152 | -1,0 |
+| **torstai** | 4,4 | 2,5 - 6,3 | 2886 - 4847 | 1,5 |
+| **perjantai** | 5,1 | 2,6 - 8,2 | 3132 - 5670 | 1,5 |
+| **lauantai** | 3,7 | 2,2 - 5,8 | 3888 - 5278 | 1,2 |
+| **sunnuntai** | 1,7 | -0,4 - 4,4 | 4056 - 5311 | 1,9 |
+| **maanantai** | 4,2 | 1,4 - 8,5 | 4390 - 4973 | 0,4 |
+| **tiistai** | 5,7 | 0,3 - 12,4 | 2135 - 5067 | 0,4 |
+| **keskiviikko** | 13,6 | 7,2 - 21,3 | 614 - 2210 | -1,0 |
 
-Ennustejakso alkaa melko edullisissa tunnelmissa. **Torstain**, **perjantain** ja **lauantain** keskihinnat pysyttelevät 4,6–5,5 sentissä. **Sunnuntai** on jakson edullisin päivä, kun pyhäpäivä leikkaa kysyntää ja keskihinta painuu 1,8 senttiin. Yön tunteina hinta käy jopa nollan alittamana, alimmillaan -0,9 senttiä. Runsas tuulivoima – keskimäärin 4 909 MW – osaltaan selittää alhaisia hintoja. **Maanantai** jatkuu edullisena 4,1 sentin keskihinnallaan, ja aamuyön tunteina hinta laskee 1,1 senttiin. **Tiistaina** hinta nousee illalla selvästi – korkeimmillaan 13,1 senttiin – mutta aamuyöllä hinta painuu lähes nollaan.
+Ennustejakson sähkönhinnat vaihtelevat poikkeuksellisen paljon. **Torstaista** lauantaihin keskihinnat pysyttelevät maltillisina, noin 4–5 sentissä, ja **sunnuntain** pyhäpäivä painaa keskihinnan vain 1,7 senttiin. Yön tunneilla sunnuntain ja **maanantain** välillä hinta käy jopa nollan alapuolella. Tuulivoimaa on alkuviikosta tarjolla runsaasti, mikä osaltaan selittää edullista hintatasoa.
 
-Ennustejakson kallein päivä on **keskiviikko**, jolloin keskihinta kohoaa 13,4 senttiin ja maksimi 21,4 senttiin. Taustalla on tuulivoiman romahtaminen: päivän keskituotanto on vain 1 106 megawattia ja minimissään tuulivoimaa on ainoastaan 580 MW, mikä selittää korkeat maksimihinnat. Hintapiikkiriski on kohonnut keskiviikkona kello 16–18. Hinta pysyttelee koko päivän yli 7 sentissä, ja keskiviikon lukemat ovat selvästi muita päiviä korkeammat.
+Jyrkkä käänne tapahtuu **tiistaina**, jolloin tuulivoima heikkenee ja hinta nousee iltaa kohden. **Keskiviikkona** tuulivoima romahtaa: keskituotanto jää vain 1133 megawattiin, mikä nostaa keskihinnan 13,6 senttiin. Päivän maksimihinta kohoaa 21,3 senttiin. Keskiviikon hintapiikkiriski ajoittuu kello 15–17. Myös Olkiluoto 3:n tuotantovajaus jatkuu loppuun asti, mikä voi ylläpitää korkeaa hintatasoa. Ennusteessa tuuliennuste on ratkaiseva: mikäli tuuli pysyy heikkona, hinnat voivat nousta ennakoitua korkeammiksi.
 
-*Sähkövatkain-Qwen3.8-27B:n numerotulkki* 🌬️
+*Sähkövatkain-Qwen3.8-27B seuloi ennusteen.* 🌬️
