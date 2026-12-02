@@ -1,21 +1,21 @@
-*The forecast period is split into two halves: Wednesday and Sunday are very affordable thanks to wind power, while Friday and Tuesday rise significantly in average price.*
+*The forecast period splits in prices: Sunday is the cheapest, while on Wednesday the average price climbs above 11 cents as wind power weakens.*
 
-Olkiluoto 3 nuclear power plant is experiencing a production deficit. The plant's available output is 440 MW, which is 27.5 percent of its rated capacity. The deficit began on 26.11.2026 at 16:00 and is forecast to end on 7.12.2026 at 03:00.
+Olkiluoto 3 nuclear power plant is experiencing a production shortfall. The unit's availability is 27.5 per cent, and the shortfall is expected to end on 7 December at 03:00.
 
-The forecast was updated on Tuesday at 20:56.
+The forecast has been updated on Wednesday at 02:56.
 
-|  | avg. price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | avg. temp.<br>°C |
+|  | average<br>price<br>¢/kWh | min – max<br>¢/kWh | wind<br>min – max<br>MW | average<br>temperature<br>°C |
 |:---|:---:|:---:|:---:|:---:|
-| **Wednesday** | 3.4 | 2.5 – 6.4 | 1929 – 6458 | 0.6 |
-| **Thursday** | 6.3 | 4.3 – 10.4 | 2823 – 4335 | 1.5 |
-| **Friday** | 8.8 | 5.0 – 12.2 | 2320 – 4182 | 1.5 |
-| **Saturday** | 7.6 | 5.1 – 10.4 | 2877 – 4353 | 1.2 |
-| **Sunday** | 2.9 | 0.7 – 4.7 | 4160 – 5626 | 1.9 |
-| **Monday** | 5.9 | 2.4 – 10.4 | 3877 – 5092 | 0.4 |
-| **Tuesday** | 7.4 | 0.8 – 13.1 | 2221 – 4976 | 0.4 |
+| **Thursday** | 5.8 | 3.5 – 7.9 | 2819 – 4480 | 1.5 |
+| **Friday** | 7.7 | 4.4 – 13.9 | 2414 – 5221 | 1.5 |
+| **Saturday** | 7.4 | 4.2 – 10.4 | 2737 – 4893 | 1.2 |
+| **Sunday** | 3.0 | 0.6 – 6.5 | 3777 – 5437 | 1.9 |
+| **Monday** | 5.3 | 3.0 – 9.2 | 4203 – 5270 | 0.4 |
+| **Tuesday** | 3.8 | 0.3 – 6.9 | 3861 – 5296 | 0.4 |
+| **Wednesday** | 11.3 | 4.8 – 18.0 | 1965 – 4379 | −1.0 |
 
-The forecast period begins on **Wednesday** with very affordable prices thanks to abundant wind power – the average price stays at 3.4 cents. Wind power is expected to remain high throughout the day, keeping prices consistently low. **Thursday** sees wind power weaken and the average price rise to 6.3 cents. **Friday** is the most expensive weekday of the period, with an average price of 8.8 cents; within the day, prices climb to 12.2 cents in the morning and then settle around nine cents for the afternoon.
+The forecast period is two‑sided in terms of prices. **Sunday** stands out as the cheapest day, with an average price of 3.0 cents. Sunday's affordability is partly due to the public holiday and partly to exceptionally abundant wind power, whose average output reaches 4,752 megawatts. The cheapest hours fall in the early morning, when the price drops to around 0.6 cents. **Tuesday** is the other clearly cheap day, with an average of 3.8 cents. On Tuesday as well, wind power is plentiful, and at night the price goes as low as 0.3 cents.
 
-**Sunday** is a public holiday, and combined with abundant wind power, the average price drops to the lowest of the period, 2.9 cents. The minimum price dips to 0.7 cents in the early morning. **Monday** brings prices back to 5.9 cents, with no significant variation in wind power. **Tuesday** stands out with a sharp price swing: prices fall below one cent during the early morning hours, but rise rapidly in the afternoon and evening. The maximum price of 13.1 cents occurs between 18:00 and 20:00. Wind power decreases throughout the day from 4,976 MW to 2,221 MW, which partly explains the evening price spike.
+**Wednesday** is the most expensive day of the period. The average price rises to 11.3 cents, and the highest hourly prices reach 18.0 cents in the afternoon. The price increase is explained by a sharp drop in wind power production: the day's wind minimum falls to 1,965 megawatts, clearly lower than on other days. The average prices of **Thursday**, **Friday**, **Saturday**, and **Monday** settle between 5 and 8 cents, with no exceptional price spikes.
 
-*Sähkövatkain-Qwen3.8-27B picked out the numbers this time.* ⚡
+*Sähkövatkain-Qwen3.8-27B analyzed the wind data.* 🌬️
