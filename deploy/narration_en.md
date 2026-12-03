@@ -1,21 +1,21 @@
-*The forecast period begins with affordable prices but trends toward a clear rise toward the end of the week. Wednesday is expected to be the most expensive day due to a collapse in wind power.*
+*The first half of the forecast period is affordable, but from Wednesday onwards the collapse in wind power production pushes the average electricity price to a clearly higher level.*
 
-Olkiluoto 3 nuclear plant is experiencing a production reduction that began on 26.11.2026 at 16:00 and is expected to end on 7.12.2026 at 03:00. The plant's availability is at 27.5 percent.
+A production shortfall is ongoing at the Olkiluoto 3 nuclear power plant, which began on 26.11.2026 at 16:00. The plant's availability is 27.5 percent. The shortfall is expected to end on 7.12.2026 at 03:00.
 
-The forecast was updated on Wednesday at 20:57.
+The forecast was updated on Thursday at 02:56.
 
-|            | average<br>price<br>¢/kWh | min - max<br>¢/kWh | wind power<br>min - max<br>MW | average<br>temperature<br>°C |
-|:-----------|:-----------------------:|:------------------:|:-----------------------------:|:-------------------------:|
-| **Thursday**  |          4.4           |    2.5 - 6.3       |       2251 - 4617            |           1.5            |
-| **Friday**   |          5.3           |    2.7 - 8.5       |       3082 - 5660            |           1.5            |
-| **Saturday** |          4.2           |    2.5 - 8.0       |       3431 - 5175            |           1.2            |
-| **Sunday**   |          1.5           |   -0.6 - 4.2       |       4072 - 5416            |           1.9            |
-| **Monday**   |          4.2           |    1.6 - 8.0       |       4427 - 4938            |           0.4            |
-| **Tuesday**  |          5.9           |    0.7 - 13.5      |       2081 - 5209            |           0.4            |
-| **Wednesday** |         13.8           |    7.7 - 21.0      |        625 - 2310            |          -1.0            |
+|  | average<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | avg.<br>temperature<br>°C |
+|:---|:---:|:---:|:---:|:---:|
+| **Friday** | 4.9 | 2.7 – 9.0 | 2961 – 6324 | 1.5 |
+| **Saturday** | 3.1 | 1.8 – 5.6 | 4727 – 6132 | 1.2 |
+| **Sunday** | 1.2 | −0.3 – 3.6 | 3947 – 5558 | 1.9 |
+| **Monday** | 3.7 | 1.7 – 7.4 | 4029 – 5175 | 0.4 |
+| **Tuesday** | 2.8 | 0.2 – 4.8 | 3835 – 5363 | 0.4 |
+| **Wednesday** | 11.6 | 3.9 – 18.1 | 1138 – 3393 | −1.0 |
+| **Thursday** | 14.4 | 6.9 – 22.0 | 1561 – 3279 | −1.2 |
 
-The forecast period starts at a moderate price level and turns into a clear upward trend toward the end. **Sunday** stands out as the most affordable day of the period; the average price stays at around 1.5 cents per kilowatt-hour, and the price dips momentarily into negative territory during the night. Wind power is abundant on Sunday, which also pushes the price down. The public holiday reduces electricity demand and amplifies the price-lowering effect.
+The forecast period splits into two very different halves. From **Friday** to **Tuesday**, the average electricity price remains affordable or moderate. **Sunday** is a public holiday, and the daily average price drops to 1.2 cents. During the night and early morning, the price briefly dips slightly below zero. **Saturday** is the other day when prices stay mostly under five cents.
 
-**Wednesday** is by far the most expensive day of the period. The average price rises to 13.8 cents, and during the day the price can climb above 21 cents. Behind this is a collapse in wind power: the average production drops to just 1,132 megawatts and the minimum production is 625 megawatts. This low wind power minimum explains the high maximum price. During **Tuesday**, wind power is already weakening and the maximum price rises to 13.5 cents in the afternoon and evening, but the average price still holds at 5.9 cents. The price spike risk falls on Wednesday between 16:00 and 18:00, when prices are expected to peak.
+**Wednesday** and **Thursday** bring a sharp change. The average price for both days rises to a clearly higher level, and the maximum prices climb to 18 and 22 cents. The increase is driven by a dramatic drop in wind power generation. Wednesday's average production falls to around 2,000 megawatts and Thursday's to 2,050 megawatts, with daily minimums dropping below 1,500 megawatts. This weak wind power pushes prices up sharply, especially in the afternoon and evening when demand is at its highest. Thursday's most expensive hours fall in the late morning, when the price reaches 22 cents.
 
-*Analysis by Sähkövatkain-Qwen3.8-27B.* 🌬️
+*Sähkövatkain-Qwen3.8-27B analysed the numbers.* 🌬️
