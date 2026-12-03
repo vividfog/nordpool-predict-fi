@@ -1,21 +1,21 @@
-*The coming week starts with affordable prices, but as wind power diminishes on Wednesday, electricity prices rise significantly.*
+*The forecast period begins on affordable terms, but price outlooks for Wednesday and Thursday rise as wind power weakens.*
 
-Olkiluoto 3 nuclear power plant is experiencing a production reduction. Availability stands at 27.5 percent. The reduction began on 26.11.2026 at 16:00 and is expected to end on 7.12.2026 at 03:00.
+Olkiluoto 3 nuclear power plant is experiencing a production shortfall. The plant's availability is 27.5% of its rated output. The shortfall began on 26 November at 16:00 and is expected to end on 7 December at 03:00.
 
-The forecast was updated on Thursday at 11:57.
+The forecast has been updated on Thursday at 15:34.
 
-|           | average<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | average<br>temperature<br>°C |
-|:----------|:----------------:|:----------------:|:-------------------:|:-------------:|
-| **Friday**   | 5.0             | 2.7 – 8.5        | 3108 – 6323         | 1.5           |
-| **Saturday** | 3.3             | 2.0 – 6.7        | 4566 – 5959         | 1.2           |
-| **Sunday**   | 1.4             | −0.6 – 4.4       | 3878 – 6775         | 1.9           |
-| **Monday**   | 4.0             | 1.0 – 8.0        | 3932 – 5032         | 0.4           |
-| **Tuesday**  | 3.3             | 0.5 – 6.0        | 3352 – 5378         | 0.4           |
-| **Wednesday**| 9.5             | 2.3 – 15.9       | 1139 – 4659         | −1.0          |
-| **Thursday** | 8.9             | 4.5 – 13.8       | 1103 – 4755         | −1.4          |
+|  | average<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | average<br>temperature<br>°C |
+|:-------------|:----------------:|:----------------:|:-----------------:|:-------------------:|
+| **Friday** | 6.6 | 1.2 – 22.6 | 3108 – 6319 | 1.5 |
+| **Saturday** | 3.5 | 1.2 – 6.5 | 4571 – 5962 | 1.2 |
+| **Sunday** | 1.8 | −0.2 – 4.9 | 4034 – 6904 | 1.9 |
+| **Monday** | 4.0 | 1.0 – 8.6 | 4422 – 5204 | 0.4 |
+| **Tuesday** | 3.4 | 0.9 – 6.0 | 3484 – 5217 | 0.4 |
+| **Wednesday** | 10.3 | 3.6 – 15.8 | 1142 – 4238 | −1.0 |
+| **Thursday** | 9.3 | 5.1 – 15.1 | 1217 – 4742 | −1.4 |
 
-The forecast period begins on **Friday** with a moderate average price of around 5 cents. **Saturday** sees a decline, and on **Sunday** – a public holiday – the average price drops to just 1.4 cents. During the early morning hours, the price even goes slightly negative. **Monday** and **Tuesday** maintain average prices between 3.3 and 4.0 cents, with wind power available in moderate amounts on both days.
+The forecast period opens **Friday** with a high morning peak, but the daily average price remains moderate. **Saturday**, **Sunday** and **Tuesday** are affordable in terms of average price. Sunday is a public holiday, and its average price drops to 1.8 cents. During the day, the price briefly turns negative.
 
-The situation changes sharply towards Wednesday. The expected average price on **Wednesday** rises to 9.5 cents and the maximum price climbs to 15.9 cents per kilowatt-hour. **Thursday** continues at elevated levels with an average of 8.9 cents, and the maximum reaches 13.8 cents. On both days, the minimum wind power output falls well below 2,000 megawatts – 1,139 megawatts on Wednesday and 1,103 megawatts on Thursday. This low, momentary wind power production explains the high hourly prices. End-of-week prices are therefore clearly higher than those at the start of the period, even though temperatures remain below freezing.
+**Wednesday** and **Thursday** stand out as the more expensive days. Wednesday's average price rises to 10.3 cents and Thursday's to 9.3 cents. On both days, wind power's minimum output falls below 2,000 megawatts, which explains the higher maximum prices. Wednesday's maximum price is 15.8 cents and Thursday's is 15.1 cents. The weakening of wind power is clearly visible in the price levels of Wednesday and Thursday.
 
-*Sähkövatkain-Qwen3.8-27B interpreted the numbers.* 🌬️
+*Sähkövatkain-Qwen3.8-27B interpreted the forecasts.* 🌬️
