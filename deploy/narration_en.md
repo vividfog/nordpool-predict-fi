@@ -1,21 +1,21 @@
-*The first half of the forecast period is affordable, but from Wednesday onwards the collapse in wind power production pushes the average electricity price to a clearly higher level.*
+*Electricity prices remain affordable until early next week, but a decline in wind power will sharply raise average prices from Wednesday onwards.*
 
-A production shortfall is ongoing at the Olkiluoto 3 nuclear power plant, which began on 26.11.2026 at 16:00. The plant's availability is 27.5 percent. The shortfall is expected to end on 7.12.2026 at 03:00.
+The forecast was updated on Thursday at 08:56.
 
-The forecast was updated on Thursday at 02:56.
+|             | avg.<br>price<br>c/kWh | min – max<br>c/kWh | wind power<br>min – max<br>MW | avg.<br>temp.<br>°C |
+|:------------|:----------------:|:----------------:|:-------------:|:-------------:|
+| **Friday**    | 5.0             | 2.7 – 7.8        | 3415 – 6278   | 1.5           |
+| **Saturday**  | 3.9             | 2.0 – 7.6        | 3594 – 6157   | 1.2           |
+| **Sunday**    | 1.2             | −0.4 – 4.2       | 3869 – 5672   | 1.9           |
+| **Monday**    | 3.7             | 1.8 – 7.1        | 4073 – 5270   | 0.4           |
+| **Tuesday**   | 2.5             | 0.1 – 4.7        | 3901 – 5390   | 0.4           |
+| **Wednesday** | 11.3            | 2.6 – 18.3       | 1064 – 3367   | −1.0          |
+| **Thursday**  | 14.2            | 7.2 – 21.2       | 1463 – 3046   | −1.2          |
 
-|  | average<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | avg.<br>temperature<br>°C |
-|:---|:---:|:---:|:---:|:---:|
-| **Friday** | 4.9 | 2.7 – 9.0 | 2961 – 6324 | 1.5 |
-| **Saturday** | 3.1 | 1.8 – 5.6 | 4727 – 6132 | 1.2 |
-| **Sunday** | 1.2 | −0.3 – 3.6 | 3947 – 5558 | 1.9 |
-| **Monday** | 3.7 | 1.7 – 7.4 | 4029 – 5175 | 0.4 |
-| **Tuesday** | 2.8 | 0.2 – 4.8 | 3835 – 5363 | 0.4 |
-| **Wednesday** | 11.6 | 3.9 – 18.1 | 1138 – 3393 | −1.0 |
-| **Thursday** | 14.4 | 6.9 – 22.0 | 1561 – 3279 | −1.2 |
+The production reduction at Olkiluoto 3 began on 26.11.2026 at 16:00 and is expected to end on 7.12.2026 at 03:00. The plant's availability is 27.5 per cent.
 
-The forecast period splits into two very different halves. From **Friday** to **Tuesday**, the average electricity price remains affordable or moderate. **Sunday** is a public holiday, and the daily average price drops to 1.2 cents. During the night and early morning, the price briefly dips slightly below zero. **Saturday** is the other day when prices stay mostly under five cents.
+The forecast period splits clearly into two parts. From **Friday** to **Tuesday**, the average price of electricity remains at an affordable level, between 2.5 and 5.0 cents per kilowatt-hour. **Sunday** is a public holiday, and its average price drops to just 1.2 cents. During the night, the price even falls below zero, reaching a low of −0.4 cents. **Tuesday's** average price is also only 2.5 cents.
 
-**Wednesday** and **Thursday** bring a sharp change. The average price for both days rises to a clearly higher level, and the maximum prices climb to 18 and 22 cents. The increase is driven by a dramatic drop in wind power generation. Wednesday's average production falls to around 2,000 megawatts and Thursday's to 2,050 megawatts, with daily minimums dropping below 1,500 megawatts. This weak wind power pushes prices up sharply, especially in the afternoon and evening when demand is at its highest. Thursday's most expensive hours fall in the late morning, when the price reaches 22 cents.
+From **Wednesday** onwards, the situation changes sharply. Wind power output collapses – **Wednesday's** average production is around 2,000 megawatts and **Thursday's** 2,040 megawatts, with both days' minimum output falling below 2,000 megawatts. This weak wind situation explains the high peak prices: on **Wednesday**, the price rises to 18.3 cents, and on **Thursday** to 21.2 cents. Thursday is the most expensive day in the forecast period, with the average price expected to climb to 14.2 cents. Night-time hours are somewhat more affordable on these days, but the price level remains clearly higher than over the preceding weekend.
 
-*Sähkövatkain-Qwen3.8-27B analysed the numbers.* 🌬️
+*Interpreted the numbers today: Sähkövatkain-Qwen3.8-27B, the price-curve reader.* 📉
