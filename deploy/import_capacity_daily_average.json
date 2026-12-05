@@ -1,27 +1,27 @@
 {
     "import_capacity_daily_average": [
         {
-            "average_import_capacity_mw": 4106.8,
+            "average_import_capacity_mw": 4106.7,
             "date": "2026-12-05"
         },
         {
-            "average_import_capacity_mw": 4016.0,
+            "average_import_capacity_mw": 4079.6,
             "date": "2026-12-06"
         },
         {
-            "average_import_capacity_mw": 4016.0,
+            "average_import_capacity_mw": 4015.0,
             "date": "2026-12-07"
         },
         {
-            "average_import_capacity_mw": 4016.0,
+            "average_import_capacity_mw": 4015.0,
             "date": "2026-12-08"
         },
         {
-            "average_import_capacity_mw": 4016.0,
+            "average_import_capacity_mw": 4015.0,
             "date": "2026-12-09"
         },
         {
-            "average_import_capacity_mw": 4016.0,
+            "average_import_capacity_mw": 4015.0,
             "date": "2026-12-10"
         }
     ]
