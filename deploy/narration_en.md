@@ -1,21 +1,21 @@
-*The affordable early-week days give way to pricier conditions from Wednesday onward as wind power collapses, with average prices rising above 10 cents.*
+*The cheapest prices of the forecast period are seen in the early part of the week, but from Wednesday onward the price turns clearly upward, with Friday and Saturday being the most expensive days.*
 
-The production shortfall at Olkiluoto 3 continues. The plant's availability is 27.5 percent. The shortfall began on 26 November 2026 at 16:00 and is expected to end on 7 December 2026 at 03:00.
+A production deficit is ongoing at the Olkiluoto 3 nuclear power plant. The available output is 440 megawatts, or about 28 percent of nameplate capacity. The deficit began on 26 November at 16:00 and is estimated to end on Sunday, 6 December, at 10:00.
 
-The forecast was updated on Saturday at 14:55.
+The forecast was updated on Saturday at 20:56.
 
-|  | average<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | average<br>temp<br>°C |
+| | average<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | average<br>temperature<br>°C |
 |:---|:---:|:---:|:---:|:---:|
-| **Sunday** | 0.6 | 0.4 – 0.8 | 5910 – 7292 | 1.9 |
-| **Monday** | 1.9 | 0.3 – 4.7 | 5730 – 7465 | 0.4 |
-| **Tuesday** | 2.7 | −0.8 – 7.5 | 2791 – 6589 | 0.4 |
-| **Wednesday** | 10.3 | 4.6 – 14.4 | 926 – 3059 | −1.0 |
-| **Thursday** | 10.8 | 4.3 – 14.7 | 821 – 2661 | −1.4 |
-| **Friday** | 7.1 | 3.1 – 14.9 | 729 – 4639 | −2.2 |
-| **Saturday** | 10.3 | 4.4 – 15.0 | 1525 – 3739 | −4.1 |
+| **Sunday** | 0.6 | 0.4 – 0.8 | 5788 – 6991 | 1.9 |
+| **Monday** | 2.0 | 0.4 – 5.0 | 5755 – 7488 | 0.4 |
+| **Tuesday** | 2.5 | −0.1 – 5.9 | 2867 – 6100 | 0.4 |
+| **Wednesday** | 11.1 | 5.0 – 15.9 | 933 – 3604 | −1.0 |
+| **Thursday** | 7.6 | 4.0 – 10.0 | 1950 – 3655 | −1.4 |
+| **Friday** | 14.0 | 8.0 – 20.3 | 617 – 1700 | −2.2 |
+| **Saturday** | 14.0 | 9.6 – 18.4 | 785 – 1855 | −4.1 |
 
-The forecast period begins on a budget. **Sunday** is a public holiday, and the average spot electricity price stays at 0.6 cents. **Monday** and **Tuesday** also see moderate prices, and on Tuesday night the hourly price briefly dips 0.8 cents below zero.
+The forecast period begins with very affordable prices. **Sunday** is a public holiday, so electricity demand is lower than usual. At the same time, wind power is plentiful, averaging over 6,300 megawatts, which keeps the daily average price at just 0.6 cents per kilowatt-hour. **Monday** and **Tuesday** continue the affordable trend. During the night into Tuesday, the price briefly dips below zero, but towards the evening wind power weakens and prices rise to around six cents.
 
-The situation changes **on Wednesday**, when wind power production collapses. The wind power minimum drops to 926 megawatts, which explains the day's 14.4-cent peak price. The average price climbs to 10.3 cents. **Thursday** is the most expensive day of the period, with an average of 10.8 cents, and the peak price reaches 14.7 cents. Thursday's wind power minimum is only 821 megawatts. **Friday** sees a slight recovery in wind power, but the minimum output remains at 729 megawatts, and the peak price stays above 14.9 cents. **On Saturday**, the wind power minimum rises to 1525 megawatts, but the average price settles back at 10.3 cents, with a peak of 15.0 cents.
+**On Wednesday**, wind power drops sharply to an average of under 2,000 megawatts, with a daily minimum of only 933 megawatts. This pushes the average price well above 11 cents, and the most expensive hours climb to nearly 16 cents. **Thursday** is somewhat more moderate, but the average price remains above 7 cents. **Friday** and **Saturday** are the most expensive days of the forecast period. On Friday, wind power averages just around 1,100 megawatts, and the daily maximum price exceeds 20 cents. There is also a risk of a price spike between 16:00 and 18:00 in the afternoon. On Saturday, prices stay elevated, with an average of 14 cents and a maximum of 18.4 cents. On both days, low wind power levels keep price pressure high.
 
-*Numeric forecast by Sähkövatkain-Qwen3.8-27B.* 🌬️
+*Sähkövatkain-Qwen3.8-27B reports today.* 🌬️
