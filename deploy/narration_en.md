@@ -1,19 +1,21 @@
-*Olkiluoto 3 is undergoing a production reduction. Its available output is only 440 megawatts out of a 1,600 megawatt rated capacity. The reduction began on 26 November at 16:00 and is forecast to end on 7 December at 03:00.*
+*The affordable early-week days give way to pricier conditions from Wednesday onward as wind power collapses, with average prices rising above 10 cents.*
 
-The forecast was updated on Saturday at 11:56.
+The production shortfall at Olkiluoto 3 continues. The plant's availability is 27.5 percent. The shortfall began on 26 November 2026 at 16:00 and is expected to end on 7 December 2026 at 03:00.
 
-|  | average<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | average<br>temperature<br>°C |
-|:-------------|:----------------:|:----------------:|:-------------:|:-------------:|
-| **Sunday** | 0.7 | −0.7 – 2.8 | 5883 – 7306 | 1.9 |
-| **Monday** | 2.2 | 1.0 – 4.8 | 5768 – 7456 | 0.4 |
-| **Tuesday** | 2.6 | −0.4 – 5.7 | 3024 – 6563 | 0.4 |
-| **Wednesday** | 12.8 | 4.3 – 18.3 | 804 – 3671 | −1.0 |
-| **Thursday** | 11.7 | 6.7 – 17.0 | 1012 – 3421 | −1.4 |
-| **Friday** | 5.2 | 3.6 – 8.5 | 3516 – 4606 | −2.2 |
-| **Saturday** | 10.4 | 4.8 – 14.8 | 1581 – 3697 | −4.1 |
+The forecast was updated on Saturday at 14:55.
 
-The forecast period splits into two distinct phases. **Sunday** is a public holiday, and abundant wind power keeps prices exceptionally low – the average is just 0.7 cents, and during the night hours the price dips even below zero. **Monday** and **Tuesday** remain affordable, and on Tuesday's early morning the price briefly turns negative.
+|  | average<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | average<br>temp<br>°C |
+|:---|:---:|:---:|:---:|:---:|
+| **Sunday** | 0.6 | 0.4 – 0.8 | 5910 – 7292 | 1.9 |
+| **Monday** | 1.9 | 0.3 – 4.7 | 5730 – 7465 | 0.4 |
+| **Tuesday** | 2.7 | −0.8 – 7.5 | 2791 – 6589 | 0.4 |
+| **Wednesday** | 10.3 | 4.6 – 14.4 | 926 – 3059 | −1.0 |
+| **Thursday** | 10.8 | 4.3 – 14.7 | 821 – 2661 | −1.4 |
+| **Friday** | 7.1 | 3.1 – 14.9 | 729 – 4639 | −2.2 |
+| **Saturday** | 10.3 | 4.4 – 15.0 | 1525 – 3739 | −4.1 |
 
-**Wednesday** sees a sharp jump in prices. Wind power production collapses over the course of the day, with a minimum of just 804 megawatts, which explains the day's high peak of 18.3 cents. The average climbs to 12.8 cents. The risk of a price spike is concentrated between 18:00 and 20:00. **Thursday** remains expensive at an average of 11.7 cents while wind power stays weak. **Friday** brings relief as wind picks up again and the average falls to 5.2 cents, but **Saturday** sees prices climb back to 10.4 cents as wind power eases slightly.
+The forecast period begins on a budget. **Sunday** is a public holiday, and the average spot electricity price stays at 0.6 cents. **Monday** and **Tuesday** also see moderate prices, and on Tuesday night the hourly price briefly dips 0.8 cents below zero.
 
-*Sähkövatkain-Qwen3.8-27B at the edge of the wind forecast.* 🌬️
+The situation changes **on Wednesday**, when wind power production collapses. The wind power minimum drops to 926 megawatts, which explains the day's 14.4-cent peak price. The average price climbs to 10.3 cents. **Thursday** is the most expensive day of the period, with an average of 10.8 cents, and the peak price reaches 14.7 cents. Thursday's wind power minimum is only 821 megawatts. **Friday** sees a slight recovery in wind power, but the minimum output remains at 729 megawatts, and the peak price stays above 14.9 cents. **On Saturday**, the wind power minimum rises to 1525 megawatts, but the average price settles back at 10.3 cents, with a peak of 15.0 cents.
+
+*Numeric forecast by Sähkövatkain-Qwen3.8-27B.* 🌬️
