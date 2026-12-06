@@ -1,19 +1,23 @@
-_Ennustejakson hinnat nousevat jyrkästi: alkuviikon edullisten tuntien jälkeen keskiviikkona ja lauantaina hintapiikit ja keskihinnat kohoavat heikentyvän tuulivoiman takia._
+*Alkuviikko on edullinen, keskiviikkona hinta kohoaa jyrkästi 23 senttiin ja viikonloppuna pysytellään korkealla. Tuulivoiman vaihtelut selittävät hintaeroja.*
 
-Ennuste on päivitetty sunnuntaina klo 08:56.
+Ennuste on päivitetty sunnuntaina klo 11:55.
 
-|           | keski-<br>hinta<br>¢/kWh | min – max<br>¢/kWh | tuulivoima<br>min – max<br>MW | keski-<br>lämpötila<br>°C |
-|:----------|:-----------------------:|:------------------:|:---------------------------:|:------------------------:|
-| **maanantai**  |        1,9         |  -0,1 – 5,1  |      5630 – 7274      |        0,4        |
-| **tiistai**    |        2,3         |  -0,5 – 4,5  |      4099 – 6361      |        0,4        |
-| **keskiviikko**|       12,4         |   4,0 – 18,9   |       953 – 3642       |       -1,0        |
-| **torstai**    |        5,0         |   2,7 – 6,9   |      3275 – 4779      |       -1,4        |
-| **perjantai**  |        6,4         |   2,5 – 9,8   |      2438 – 4825      |       -2,2        |
-| **lauantai**   |       12,5         |   7,4 – 16,6   |      1246 – 1992      |       -4,1        |
-| **sunnuntai**  |        9,0         |   6,5 – 11,8   |      1106 – 4684      |       -4,8        |
+|  | keski-<br>hinta<br>¢/kWh | min - max<br>¢/kWh | tuulivoima<br>min - max<br>MW | keski-<br>lämpötila<br>°C |
+|:---|:---:|:---:|:---:|:---:|
+| **maanantai** | 2,2 | 0,2 - 5,8 | 5620 - 7310 | 0,4 |
+| **tiistai** | 2,1 | -0,6 - 4,6 | 3445 - 6700 | 0,4 |
+| **keskiviikko** | 13,7 | 4,7 - 23,0 | 290 - 3231 | -1,0 |
+| **torstai** | 5,1 | 3,0 - 7,1 | 3342 - 4753 | -1,4 |
+| **perjantai** | 6,8 | 3,5 - 10,5 | 2453 - 4587 | -2,2 |
+| **lauantai** | 12,8 | 7,8 - 17,0 | 1263 - 2013 | -4,1 |
+| **sunnuntai** | 8,5 | 6,6 - 11,9 | 1036 - 4584 | -4,4 |
 
-Ennustejakso käynnistyy **maanantaina** ja **tiistaina** edullisissa tunnelmissa, jolloin keskihinta jää alle 2,5 sentin. Molempina päivinä tuulivoimaa on tarjolla runsaasti, mikä painaa hintoja matalalle tasolle. Maanantain vastaisena yönä hinta käväisee jopa negatiivisena, ja tiistain vastaisena yönä nähdään niin ikään pakkasella liikkuvia tuntihintoja.
+**Maanantaina** ja **tiistaina** sähkön hinta on hyvin edullinen. Maanantain odotettu keskihinta on 2,2 ja tiistain 2,1 senttiä kilowattitunnilta. Taustalla on runsas tuulivoimatuotanto, joka on keskimäärin yli 5900 megawattia. Tiistain vastaisena yönä hinta painuu jopa negatiiviseksi, alimmillaan -0,6 senttiin kello 3–4.
 
-**Keskiviikkona** tilanne muuttuu ratkaisevasti. Tuulivoiman tuotanto romahtaa keskimäärin noin 1700 megawattiin, ja päivän minimi painuu alle tuhanteen megawattiin. Tämä näkyy odotettuna keskihinnassa, joka kohoaa 12,4 senttiin, ja maksimihinta nousee 18,9 senttiin. Hintapiikkiriski ajoittuu kello 18–20. Torstaina ja perjantaina tuulivoima elpyy, ja hinnat asettuvat 5–6,4 sentin tuntumaan. **Lauantaina** tuulivoima on jälleen heikkoa, ja päivän keskihinta kipuaa 12,5 senttiin, vaikka tuotannon minimi onkin 1246 megawattia. **Sunnuntaina** keskihinta laskee 9,0 senttiin, mutta pysyy silti selvästi kalliimmalla tasolla kuin alkuviikolla.
+**Keskiviikkona** tilanne muuttuu jyrkästi. Tuulivoima romahtaa, ja päivän keskihinta nousee 13,7 senttiin. Päivän sisällä hintaero on suurta: alimmillaan 4,7 ja korkeimmillaan 23,0 senttiä. Kalleimmat tunnit osuvat aamupäivään, jolloin tuulivoiman minimituotanto on vain 290 megawattia. Ennusteeseen sisältyy hintapiikkiriski kello 8–10.
 
-*Sähkövatkain-Qwen3.8-27B puhalsi luvut.* 🌬️
+**Torstaina** tuulivoima elpyy yli 4000 megawattiin, ja hinta laskee keskimäärin 5,1 senttiin. **Perjantaina** hinta nousee hieman 6,8 senttiin, mutta pysyy maltillisena.
+
+**Lauantaina** tuulivoima on taas heikkoa, keskimäärin vain 1662 megawattia. Keskihinta kohoaa 12,8 senttiin, ja maksimihinta nousee 17,0 senttiin erityisesti iltaa kohden. **Sunnuntaina** tuulivoima vahvistuu ja hinta laskee 8,5 sentin keskitasolle.
+
+*Sähkövatkain-Qwen3.8-27B raportoi tuuliennusteet.* 🌬️

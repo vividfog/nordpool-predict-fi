@@ -1,19 +1,23 @@
-_The forecast period sees prices spike sharply: after the affordable hours of the early week, Wednesday and Saturday bring price spikes and higher average prices due to weakening wind power._
+*The early week is affordable, Wednesday sees a sharp spike to 23 cents, and the weekend stays high. Wind power fluctuations explain the price differences.*
 
-Forecast updated on Sunday at 08:56.
+The forecast was updated on Sunday at 11:55.
 
-|           | avg.<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | avg.<br>temp.<br>°C |
-|:----------|:-----------------------:|:------------------:|:---------------------------:|:------------------------:|
-| **Monday**   |        1.9         |  -0.1 – 5.1  |      5630 – 7274      |        0.4        |
-| **Tuesday**  |        2.3         |  -0.5 – 4.5  |      4099 – 6361      |        0.4        |
-| **Wednesday**|       12.4         |   4.0 – 18.9   |       953 – 3642       |       -1.0        |
-| **Thursday** |        5.0         |   2.7 – 6.9   |      3275 – 4779      |       -1.4        |
-| **Friday**   |        6.4         |   2.5 – 9.8   |      2438 – 4825      |       -2.2        |
-| **Saturday** |       12.5         |   7.4 – 16.6   |      1246 – 1992      |       -4.1        |
-| **Sunday**   |        9.0         |   6.5 – 11.8   |      1106 – 4684      |       -4.8        |
+|  | avg. price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | avg.<br>temp.<br>°C |
+|:---|:---:|:---:|:---:|:---:|
+| **Monday** | 2.2 | 0.2 – 5.8 | 5620 – 7310 | 0.4 |
+| **Tuesday** | 2.1 | −0.6 – 4.6 | 3445 – 6700 | 0.4 |
+| **Wednesday** | 13.7 | 4.7 – 23.0 | 290 – 3231 | −1.0 |
+| **Thursday** | 5.1 | 3.0 – 7.1 | 3342 – 4753 | −1.4 |
+| **Friday** | 6.8 | 3.5 – 10.5 | 2453 – 4587 | −2.2 |
+| **Saturday** | 12.8 | 7.8 – 17.0 | 1263 – 2013 | −4.1 |
+| **Sunday** | 8.5 | 6.6 – 11.9 | 1036 – 4584 | −4.4 |
 
-The forecast period kicks off on **Monday** and **Tuesday** in affordable conditions, with the average price staying below 2.5 cents. Wind power is abundant on both days, keeping prices low. On the night between **Monday** and **Tuesday**, the price dips even into negative territory, and negative hourly prices are also expected on the night leading into **Tuesday**.
+**Monday** and **Tuesday** see very low electricity prices. Monday's expected average price is 2.2 and Tuesday's 2.1 cents per kilowatt-hour. Abundant wind power, averaging over 5,900 megawatts, is behind the low prices. On Tuesday night the price briefly dips negative, reaching −0.6 cents between 3 and 4 a.m.
 
-**Wednesday** brings a decisive shift. Wind power collapses to an average of around 1,700 megawatts, with the daily minimum falling below 1,000 megawatts. This shows up in the expected average price, which rises to 12.4 cents, and the maximum price climbs to 18.9 cents. The price spike risk falls between 18:00 and 20:00. On **Thursday** and **Friday**, wind power recovers, and prices settle in the 5–6.4 cent range. **Saturday** sees weak wind power again, with the average price climbing to 12.5 cents despite a production minimum of 1,246 megawatts. **Sunday** brings the average price down to 9.0 cents, but it remains clearly higher than the early week.
+**Wednesday** brings a sharp change. Wind power collapses, and the daily average price jumps to 13.7 cents. Within the day the range is wide: a low of 4.7 and a high of 23.0 cents. The most expensive hours fall in the morning, when wind power is at its minimum of just 290 megawatts. A price spike risk exists for 8–10 a.m.
 
-*Sähkövatkain-Qwen3.8-27B blew the numbers.* 🌬️
+**Thursday** sees wind power recover above 4,000 megawatts, and the average price drops to 5.1 cents. **Friday** nudges the average up to 6.8 cents but remains moderate.
+
+**Saturday** again sees weak wind, averaging only 1,662 megawatts. The average price climbs to 12.8 cents, with the peak reaching 17.0 cents in the evening. **Sunday** brings a stronger wind and the average eases back to 8.5 cents.
+
+*Sähkövatkain-Qwen3.8-27B reporting on wind forecasts.* 🌬️
