@@ -1,23 +1,19 @@
-*The early week is affordable, Wednesday sees a sharp spike to 23 cents, and the weekend stays high. Wind power fluctuations explain the price differences.*
+*Early week is very affordable for spot electricity, but from Wednesday onwards prices rise as wind power weakens.*
 
-The forecast was updated on Sunday at 11:55.
+The forecast has been updated on Sunday at 14:56.
 
-|  | avg. price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | avg.<br>temp.<br>°C |
+|  | avg. price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | avg. temp.<br>°C |
 |:---|:---:|:---:|:---:|:---:|
-| **Monday** | 2.2 | 0.2 – 5.8 | 5620 – 7310 | 0.4 |
-| **Tuesday** | 2.1 | −0.6 – 4.6 | 3445 – 6700 | 0.4 |
-| **Wednesday** | 13.7 | 4.7 – 23.0 | 290 – 3231 | −1.0 |
-| **Thursday** | 5.1 | 3.0 – 7.1 | 3342 – 4753 | −1.4 |
-| **Friday** | 6.8 | 3.5 – 10.5 | 2453 – 4587 | −2.2 |
-| **Saturday** | 12.8 | 7.8 – 17.0 | 1263 – 2013 | −4.1 |
-| **Sunday** | 8.5 | 6.6 – 11.9 | 1036 – 4584 | −4.4 |
+| **Monday** | 0,6 | 0,4 – 0,7 | 5577 – 7323 | 0,4 |
+| **Tuesday** | 1,5 | –0,8 – 4,1 | 3397 – 6762 | 0,4 |
+| **Wednesday** | 12,3 | 4,1 – 21,7 | 281 – 3678 | –1,0 |
+| **Thursday** | 5,0 | 3,4 – 7,4 | 3648 – 4906 | –1,4 |
+| **Friday** | 5,5 | 2,1 – 9,3 | 2739 – 4880 | –2,2 |
+| **Saturday** | 12,4 | 6,2 – 17,1 | 1173 – 2666 | –4,1 |
+| **Sunday** | 8,3 | 6,5 – 11,9 | 1120 – 4525 | –4,4 |
 
-**Monday** and **Tuesday** see very low electricity prices. Monday's expected average price is 2.2 and Tuesday's 2.1 cents per kilowatt-hour. Abundant wind power, averaging over 5,900 megawatts, is behind the low prices. On Tuesday night the price briefly dips negative, reaching −0.6 cents between 3 and 4 a.m.
+The forecast period begins on **Monday** and **Tuesday** at very low prices. Monday's expected average price remains at 0.6 cents, and no hour rises above 0.7 cents. On the night of Tuesday, the price even dips into negative territory, at –0.8 cents. The reason is strong wind power production, which stays on average above 6,000 megawatts on both days.
 
-**Wednesday** brings a sharp change. Wind power collapses, and the daily average price jumps to 13.7 cents. Within the day the range is wide: a low of 4.7 and a high of 23.0 cents. The most expensive hours fall in the morning, when wind power is at its minimum of just 290 megawatts. A price spike risk exists for 8–10 a.m.
+On **Wednesday**, the price level changes completely. The day's average price rises to 12.3 cents and the maximum price shoots up to 21.7 cents. The cause is the collapse of wind power: production drops to a low of just 281 megawatts, which explains the sharp price spike. A price spike risk is also expected for **Wednesday** between 9 and 11. Wind power recovering on **Thursday** and **Friday** brings average prices down to around five cents. On **Saturday**, wind power is again low, averaging 1,815 megawatts, and prices rise back to a high average of 12.4 cents. The maximum price climbs to 17.1 cents. On **Sunday**, wind power strengthens to over 3,600 megawatts, and the average price settles at 8.3 cents.
 
-**Thursday** sees wind power recover above 4,000 megawatts, and the average price drops to 5.1 cents. **Friday** nudges the average up to 6.8 cents but remains moderate.
-
-**Saturday** again sees weak wind, averaging only 1,662 megawatts. The average price climbs to 12.8 cents, with the peak reaching 17.0 cents in the evening. **Sunday** brings a stronger wind and the average eases back to 8.5 cents.
-
-*Sähkövatkain-Qwen3.8-27B reporting on wind forecasts.* 🌬️
+*Sähkövatkain-Qwen3.8-27B calculated the spot prices.* 🌬️
