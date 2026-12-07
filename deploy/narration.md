@@ -1,21 +1,19 @@
-*Ennustejakso käynnistyy edullisissa merkeissä, mutta keskiviikkona hinta nousee selvästi tuulivoiman heikentyessä. Loppuviikon hinnat tasaantuvat, ennen uutta nousua maanantaina.*
+*Ennustejakso alkaa hyvin edullisena, mutta keskiviikon ja ensi maanantain hintojen odotetaan kohoavan selvästi.*
 
-Olkiluoto 3:n tuotantovajaus alkoi 6. joulukuuta klo 21 ja sen arvioidaan päättyvän 8. joulukuuta klo 09.
+Ennuste on päivitetty maanantaina klo 14:56.
 
-Ennuste on päivitetty maanantaina klo 11:55.
+|             | keski-<br>hinta<br>¢/kWh | min – max<br>¢/kWh | tuulivoima<br>min – max<br>MW | keski-<br>lämpötila<br>°C |
+|:------------|:----------------------:|:------------------:|:----------------------------:|:-------------------------:|
+| **tiistai**       | 1,5                    | 0,5 – 6,6          | 2695 – 6874                  | 0,4                       |
+| **keskiviikko**   | 12,7                   | 6,5 – 21,2         | 235 – 3701                   | −1,0                      |
+| **torstai**       | 4,5                    | 2,5 – 5,9          | 3929 – 5502                  | −1,4                      |
+| **perjantai**     | 8,9                    | 4,0 – 13,9         | 1927 – 4243                  | −2,2                      |
+| **lauantai**      | 8,5                    | 7,2 – 10,4         | 1862 – 3990                  | −4,1                      |
+| **sunnuntai**     | 8,8                    | 6,7 – 12,0         | 2349 – 3232                  | −4,4                      |
+| **maanantai**     | 12,9                   | 6,9 – 16,8         | 1863 – 3175                  | −4,8                      |
 
-|  | keski-<br>hinta<br>¢/kWh | min – max<br>¢/kWh | tuulivoima<br>min – max<br>MW | keski-<br>lämpötila<br>°C |
-|:---|:---:|:---:|:---:|:---:|
-| **tiistai** | 2,4 | 0,5 – 5,9 | 2690 – 6874 | 0,4 |
-| **keskiviikko** | 12,8 | 6,4 – 22,5 | 232 – 3700 | −1,0 |
-| **torstai** | 7,2 | 5,1 – 10,4 | 3681 – 5352 | −1,4 |
-| **perjantai** | 7,9 | 4,2 – 11,6 | 2418 – 4012 | −2,2 |
-| **lauantai** | 7,7 | 6,1 – 9,8 | 2253 – 3712 | −4,1 |
-| **sunnuntai** | 8,5 | 6,4 – 11,9 | 2472 – 3658 | −4,4 |
-| **maanantai** | 13,1 | 7,2 – 16,7 | 1932 – 3181 | −4,8 |
+Ennustejakso alkaa poikkeuksellisen edullisissa merkeissä. **Tiistain** odotettu keskihinta jää 1,5 senttiin, ja päivän aikana hinta liikkuu alle puolesta sentistä runsaaseen kuuteen senttiin. **Keskiviikkona** tilanne muuttuu jyrkästi, kun sähkön keskihinta kipuaa 12,7 senttiin. Päivän sisällä hinta nousee jopa 21,2 senttiin, ja aamupäivälle kello 7–9 on olemassa hintapiikin riski. Taustalla on tuulivoiman romahtaminen: tuotanto painuu alimmillaan 235 megawattiin, mikä selittää päivän korkeaa maksimihintaa.
 
-Ennustejakso käynnistyy erittäin edullisissa tunnelmissa. **Tiistaina** keskihinta jää 2,4 senttiin, eikä yksikään tunti nouse yli 5,9 sentin. **Keskiviikkona** tilanne muuttuu jyrkästi. Päivän keskihinta kipuaa 12,8 senttiin, ja tuntihintojen ennuste näyttää jopa 22,5 senttiä. Nousun taustalla on erittäin heikko tuulivoimatuotanto, joka jää päivän alimmillaan vain 232 megawattiin. Myös hintapiikkiriski on olemassa keskiviikolle kello 7–9. Torstaina tuulivoima elpyy, ja hinta asettuu 7–8 sentin tuntumaan.
+**Torstaina** tuulivoima voimistuu merkittävästi ja keskituotanto nousee 4 774 megawattiin, mikä painaa keskihinnan 4,5 senttiin. Loppuviikkoa kohden hinta pysyttelee maltillisesti koholla. **Perjantain** keskihinta on 8,9 senttiä, **lauantain** 8,5 senttiä ja **sunnuntain** 8,8 senttiä. **Ensi maanantaina** keskihinta kohoaa 12,9 senttiin, ja maksimihinta 16,8 senttiä selittyy tuulivoiman hetkellisellä heikkenemisellä noin 1 860 megawattiin. Jakson edullisinta aikaa on tiistai ja kalleinta keskiviikko sekä ensi maanantai.
 
-Loppuviikon hinnat pysyttelevät maltillisina. **Perjantai**, **lauantai** ja **sunnuntai** liikkuvat 7,7–8,5 sentin keskihinnassa. **Maanantaina** sähkön hinta nousee jälleen selvästi, ja odotettu keskihinta on 13,1 senttiä. Ennustejakson kalleimmat tunnit ajoittuvat keskiviikon aamupäivään, ja edullisimmat löytyvät tiistain yöstä.
-
-*Sähkövatkain-Qwen3.8-27B raportoi tuulista. 🌬️*
+*Ennusteen laati Sähkövatkain-Qwen3.8-27B.* 🌬️

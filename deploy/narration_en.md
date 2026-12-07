@@ -1,21 +1,19 @@
-*The forecast period begins at affordable levels, but prices rise sharply on Wednesday as wind power weakens. Weekend prices stabilize before a renewed increase on Monday.*
+*The forecast period starts off very affordable, but prices are expected to rise sharply on Wednesday and next Monday.*
 
-The production shortfall at Olkiluoto 3 began on 6 December at 21:00 and is expected to end on 8 December at 09:00.
+The forecast was updated on Monday at 14:56.
 
-The forecast was updated on Monday at 11:55.
+|             | avg.<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | avg.<br>temp.<br>°C |
+|:------------|:----------------------:|:------------------:|:----------------------------:|:-------------------:|
+| **Tuesday**       | 1.5                    | 0.5 – 6.6          | 2695 – 6874                  | 0.4                 |
+| **Wednesday**     | 12.7                   | 6.5 – 21.2         | 235 – 3701                   | −1.0                |
+| **Thursday**      | 4.5                    | 2.5 – 5.9          | 3929 – 5502                  | −1.4                |
+| **Friday**        | 8.9                    | 4.0 – 13.9         | 1927 – 4243                  | −2.2                |
+| **Saturday**      | 8.5                    | 7.2 – 10.4         | 1862 – 3990                  | −4.1                |
+| **Sunday**        | 8.8                    | 6.7 – 12.0         | 2349 – 3232                  | −4.4                |
+| **Monday**        | 12.9                   | 6.9 – 16.8         | 1863 – 3175                  | −4.8                |
 
-|  | average<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | average<br>temperature<br>°C |
-|:---|:---:|:---:|:---:|:---:|
-| **Tuesday** | 2.4 | 0.5 – 5.9 | 2690 – 6874 | 0.4 |
-| **Wednesday** | 12.8 | 6.4 – 22.5 | 232 – 3700 | −1.0 |
-| **Thursday** | 7.2 | 5.1 – 10.4 | 3681 – 5352 | −1.4 |
-| **Friday** | 7.9 | 4.2 – 11.6 | 2418 – 4012 | −2.2 |
-| **Saturday** | 7.7 | 6.1 – 9.8 | 2253 – 3712 | −4.1 |
-| **Sunday** | 8.5 | 6.4 – 11.9 | 2472 – 3658 | −4.4 |
-| **Monday** | 13.1 | 7.2 – 16.7 | 1932 – 3181 | −4.8 |
+The forecast period begins with exceptionally low prices. **Tuesday's** expected average price is 1.5 cents, with the daily range from just under half a cent to a bit over six cents. **Wednesday** brings a sharp change as the average price climbs to 12.7 cents. The daily peak reaches 21.2 cents, and a price spike risk exists in the morning hours from 7 to 9. The driver is a collapse in wind power, which drops to a low of 235 megawatts, explaining the day's high maximum price.
 
-The forecast period begins in highly affordable conditions. **On Tuesday**, the average price stays at 2.4 cents, and no single hour exceeds 5.9 cents. **Wednesday** brings a sharp change. The daily average price jumps to 12.8 cents, and the hourly price forecast shows up to 22.5 cents. The rise is driven by very weak wind power production, which drops to just 232 megawatts at its lowest point that day. A price spike risk also exists for Wednesday between 7:00 and 9:00. On Thursday, wind power recovers, and the price settles around 7–8 cents.
+**Thursday** sees wind power strengthen significantly, with average output rising to 4,774 megawatts, pushing the average price down to 4.5 cents. Heading into the end of the week, prices remain modestly elevated. **Friday's** average is 8.9 cents, **Saturday's** 8.5 cents, and **Sunday's** 8.8 cents. **Next Monday** the average rises to 12.9 cents, and the maximum of 16.8 cents is explained by a temporary dip in wind power to around 1,860 megawatts. The most affordable time of the period is Tuesday, while the most expensive are Wednesday and next Monday.
 
-Prices remain moderate through the end of the week. **Friday**, **Saturday**, and **Sunday** hover around an average of 7.7–8.5 cents. **On Monday**, electricity prices rise again clearly, with an expected average of 13.1 cents. The most expensive hours of the forecast period fall in Wednesday's morning, while the cheapest can be found on Tuesday night.
-
-*Sähkövatkain-Qwen3.8-27B reports on the wind. 🌬️*
+*Forecast compiled by Sähkövatkain-Qwen3.8-27B.* 🌬️
