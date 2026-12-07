@@ -10,11 +10,11 @@
         },
         {
             "start": "2026-12-06T19:45:00.000Z",
-            "end": "2026-12-07T07:00:00.000Z",
-            "avail_qty": 445,
+            "end": "2026-12-08T07:00:00.000Z",
+            "avail_qty": 440,
             "nominal_power": 1600.0,
             "production_resource_name": "Olkiluoto 3",
-            "availability": 0.278125
+            "availability": 0.275
         }
     ]
 }
