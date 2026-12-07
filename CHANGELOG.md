@@ -2,6 +2,12 @@
 
 All notable changes will be documented in this file.
 
+## [2026-12-07] - Hour-specific Historical Analog Prototype
+### Added
+- Offline hour/horizon-specific nearest-neighbor engine with group-balanced Hilbert-space distances.
+- Archived residual correction, empirical asymmetric intervals, chronological replay, and a separate forecast/outcome SQLite ledger.
+- CLI, leakage and database tests, and reproducible latest-state diagnostic results with explicit archive-data limitations.
+
 ## [2026-05-03] - Spike Risk Consistency
 ### Added
 - Shared hourly spike-risk calculation for frontend markers and LLM narration.

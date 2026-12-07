@@ -1,0 +1,244 @@
+{
+  "mode": "oracle_feature_diagnostic",
+  "overall": {
+    "queries": 1535,
+    "predicted": 1535,
+    "mae_cpkWh": 4.348362091680667,
+    "empirical_interval_coverage": 0.8162866449511401,
+    "mean_interval_width_cpkWh": 11.860157112743408,
+    "above_upper_fraction": 0.16482084690553747,
+    "below_lower_fraction": 0.018892508143322474
+  },
+  "by_hour": {
+    "0": {
+      "queries": 64,
+      "predicted": 64,
+      "mae_cpkWh": 2.536933801589547,
+      "empirical_interval_coverage": 0.859375,
+      "mean_interval_width_cpkWh": 7.407411078439315,
+      "above_upper_fraction": 0.125,
+      "below_lower_fraction": 0.015625
+    },
+    "1": {
+      "queries": 63,
+      "predicted": 63,
+      "mae_cpkWh": 2.7088648742767423,
+      "empirical_interval_coverage": 0.8571428571428571,
+      "mean_interval_width_cpkWh": 7.6954240060790875,
+      "above_upper_fraction": 0.1111111111111111,
+      "below_lower_fraction": 0.031746031746031744
+    },
+    "2": {
+      "queries": 63,
+      "predicted": 63,
+      "mae_cpkWh": 2.497189400987585,
+      "empirical_interval_coverage": 0.8095238095238095,
+      "mean_interval_width_cpkWh": 6.666759065421553,
+      "above_upper_fraction": 0.15873015873015872,
+      "below_lower_fraction": 0.031746031746031744
+    },
+    "3": {
+      "queries": 65,
+      "predicted": 65,
+      "mae_cpkWh": 2.5202197509759365,
+      "empirical_interval_coverage": 0.8307692307692308,
+      "mean_interval_width_cpkWh": 6.391004540102219,
+      "above_upper_fraction": 0.16923076923076924,
+      "below_lower_fraction": 0.0
+    },
+    "4": {
+      "queries": 64,
+      "predicted": 64,
+      "mae_cpkWh": 2.3786832828455875,
+      "empirical_interval_coverage": 0.8125,
+      "mean_interval_width_cpkWh": 6.341107513252759,
+      "above_upper_fraction": 0.171875,
+      "below_lower_fraction": 0.015625
+    },
+    "5": {
+      "queries": 64,
+      "predicted": 64,
+      "mae_cpkWh": 2.4202259708377207,
+      "empirical_interval_coverage": 0.828125,
+      "mean_interval_width_cpkWh": 6.818230136671866,
+      "above_upper_fraction": 0.140625,
+      "below_lower_fraction": 0.03125
+    },
+    "6": {
+      "queries": 64,
+      "predicted": 64,
+      "mae_cpkWh": 3.1454430750518787,
+      "empirical_interval_coverage": 0.8125,
+      "mean_interval_width_cpkWh": 8.516671334996454,
+      "above_upper_fraction": 0.171875,
+      "below_lower_fraction": 0.015625
+    },
+    "7": {
+      "queries": 64,
+      "predicted": 64,
+      "mae_cpkWh": 3.934805845111823,
+      "empirical_interval_coverage": 0.796875,
+      "mean_interval_width_cpkWh": 11.657289203450691,
+      "above_upper_fraction": 0.1875,
+      "below_lower_fraction": 0.015625
+    },
+    "8": {
+      "queries": 64,
+      "predicted": 64,
+      "mae_cpkWh": 4.76879697152716,
+      "empirical_interval_coverage": 0.84375,
+      "mean_interval_width_cpkWh": 15.490915086974354,
+      "above_upper_fraction": 0.140625,
+      "below_lower_fraction": 0.015625
+    },
+    "9": {
+      "queries": 64,
+      "predicted": 64,
+      "mae_cpkWh": 5.309693966725607,
+      "empirical_interval_coverage": 0.859375,
+      "mean_interval_width_cpkWh": 16.341916320617386,
+      "above_upper_fraction": 0.125,
+      "below_lower_fraction": 0.015625
+    },
+    "10": {
+      "queries": 64,
+      "predicted": 64,
+      "mae_cpkWh": 5.417470987805735,
+      "empirical_interval_coverage": 0.828125,
+      "mean_interval_width_cpkWh": 15.499650641035483,
+      "above_upper_fraction": 0.15625,
+      "below_lower_fraction": 0.015625
+    },
+    "11": {
+      "queries": 64,
+      "predicted": 64,
+      "mae_cpkWh": 5.547291229895449,
+      "empirical_interval_coverage": 0.828125,
+      "mean_interval_width_cpkWh": 14.117742450243934,
+      "above_upper_fraction": 0.171875,
+      "below_lower_fraction": 0.0
+    },
+    "12": {
+      "queries": 64,
+      "predicted": 64,
+      "mae_cpkWh": 5.616166545163427,
+      "empirical_interval_coverage": 0.8125,
+      "mean_interval_width_cpkWh": 13.470644772825866,
+      "above_upper_fraction": 0.1875,
+      "below_lower_fraction": 0.0
+    },
+    "13": {
+      "queries": 64,
+      "predicted": 64,
+      "mae_cpkWh": 5.762747227951552,
+      "empirical_interval_coverage": 0.78125,
+      "mean_interval_width_cpkWh": 13.066493487380317,
+      "above_upper_fraction": 0.21875,
+      "below_lower_fraction": 0.0
+    },
+    "14": {
+      "queries": 64,
+      "predicted": 64,
+      "mae_cpkWh": 5.601982470123836,
+      "empirical_interval_coverage": 0.78125,
+      "mean_interval_width_cpkWh": 12.629038383291775,
+      "above_upper_fraction": 0.21875,
+      "below_lower_fraction": 0.0
+    },
+    "15": {
+      "queries": 64,
+      "predicted": 64,
+      "mae_cpkWh": 5.459865847387398,
+      "empirical_interval_coverage": 0.78125,
+      "mean_interval_width_cpkWh": 12.930018103348136,
+      "above_upper_fraction": 0.21875,
+      "below_lower_fraction": 0.0
+    },
+    "16": {
+      "queries": 64,
+      "predicted": 64,
+      "mae_cpkWh": 5.969285423180328,
+      "empirical_interval_coverage": 0.75,
+      "mean_interval_width_cpkWh": 13.538076963160005,
+      "above_upper_fraction": 0.234375,
+      "below_lower_fraction": 0.015625
+    },
+    "17": {
+      "queries": 64,
+      "predicted": 64,
+      "mae_cpkWh": 6.561362422707807,
+      "empirical_interval_coverage": 0.796875,
+      "mean_interval_width_cpkWh": 14.891114104731155,
+      "above_upper_fraction": 0.1875,
+      "below_lower_fraction": 0.015625
+    },
+    "18": {
+      "queries": 64,
+      "predicted": 64,
+      "mae_cpkWh": 5.905808561745143,
+      "empirical_interval_coverage": 0.78125,
+      "mean_interval_width_cpkWh": 16.174365142180886,
+      "above_upper_fraction": 0.171875,
+      "below_lower_fraction": 0.046875
+    },
+    "19": {
+      "queries": 64,
+      "predicted": 64,
+      "mae_cpkWh": 5.383374442133141,
+      "empirical_interval_coverage": 0.8125,
+      "mean_interval_width_cpkWh": 16.655624539985084,
+      "above_upper_fraction": 0.15625,
+      "below_lower_fraction": 0.03125
+    },
+    "20": {
+      "queries": 64,
+      "predicted": 64,
+      "mae_cpkWh": 4.755415931229766,
+      "empirical_interval_coverage": 0.8125,
+      "mean_interval_width_cpkWh": 15.608420191231222,
+      "above_upper_fraction": 0.140625,
+      "below_lower_fraction": 0.046875
+    },
+    "21": {
+      "queries": 64,
+      "predicted": 64,
+      "mae_cpkWh": 3.747383807311191,
+      "empirical_interval_coverage": 0.859375,
+      "mean_interval_width_cpkWh": 12.701592003858881,
+      "above_upper_fraction": 0.109375,
+      "below_lower_fraction": 0.03125
+    },
+    "22": {
+      "queries": 64,
+      "predicted": 64,
+      "mae_cpkWh": 3.462104570718888,
+      "empirical_interval_coverage": 0.8125,
+      "mean_interval_width_cpkWh": 10.947410659405275,
+      "above_upper_fraction": 0.15625,
+      "below_lower_fraction": 0.03125
+    },
+    "23": {
+      "queries": 64,
+      "predicted": 64,
+      "mae_cpkWh": 2.923596799812242,
+      "empirical_interval_coverage": 0.84375,
+      "mean_interval_width_cpkWh": 9.026085686824594,
+      "above_upper_fraction": 0.125,
+      "below_lower_fraction": 0.03125
+    }
+  },
+  "by_horizon": {
+    "nan": {
+      "queries": 1535,
+      "predicted": 1535,
+      "mae_cpkWh": 4.348362091680667,
+      "empirical_interval_coverage": 0.8162866449511401,
+      "mean_interval_width_cpkWh": 11.860157112743408,
+      "above_upper_fraction": 0.16482084690553747,
+      "below_lower_fraction": 0.018892508143322474
+    }
+  },
+  "source_commit": "5d616945417c5220daaf420a99cbfbdd407d1213",
+  "dump_sha256": "add24954131355a32463029daf5a32a4709dabd61abe426dd57322f97588b132",
+  "command": "python scripts/hourly_analog.py backtest --diagnostic --start 2026-10-01 --end 2026-12-03T23:00:00Z --output /tmp/analog-replay.json"
+}

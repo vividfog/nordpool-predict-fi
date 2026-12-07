@@ -129,6 +129,13 @@ Examples:
 
 - **Check your chart**: `deploy/windpower.json` is similarly created for wind power predictions. Combining these with actual Nordpool data or your own usage data is up to you.
 
+## Hour-specific historical analog prototype
+
+An offline prototype searches matching historical Helsinki hours, returns explainable
+neighbors, and can correct forecasts using archived errors while tracking interval
+coverage. See [usage and data limitations](docs/hourly_analog/README.md) and
+[the first diagnostic experiment](docs/hourly_analog/RESULTS.md).
+
 ## How does the model work?
 
 Surprisingly for many, the model (or problem) is **not** a pure time-series forecast in the usual sense. Price "now" doesn't say much about price "next hour" in a direct ARIMA-like manner, because the intraday spikes often come from weather or external factors. Instead, we treat each hour's price as a function of weather, supply, demand, and calendar. That is, the model sees each hour in 2023–2024 as a separate data point with various features (wind speed, nuclear capacity, etc.). This approach is effective in normal circumstances, though outliers can always surprise the model.
