@@ -15,6 +15,14 @@
             "nominal_power": 1600.0,
             "production_resource_name": "Olkiluoto 3",
             "availability": 0.275
+        },
+        {
+            "start": "2026-12-16T05:30:00.000Z",
+            "end": "2026-12-16T16:00:00.000Z",
+            "avail_qty": 250,
+            "nominal_power": 496.0,
+            "production_resource_name": "Loviisa 2",
+            "availability": 0.5040322581
         }
     ]
 }
