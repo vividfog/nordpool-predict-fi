@@ -1,23 +1,21 @@
-*Price differences across the forecast period are significant: Thursday and Friday remain affordable, but Tuesday is clearly the most expensive day with peaks above 25 cents.*
+*Thursday offers the lowest prices, but toward the end of the forecast period, costs rise to Tuesday's 19-cent average as the cold intensifies and the wind weakens.*
 
-Olkiluoto 3 nuclear plant has a production deficit, which started on 6 December at 21:00 and is expected to end on 8 December at 18:00. The available capacity is 440 megawatts, or 27.5 percent of rated output.
+Olkiluoto 3 has a production shortfall. The plant's availability is 27.5 percent. The shortfall began on Sunday, December 6, at 21:00 and is expected to end on Tuesday, December 8, at 18:00.
 
-The forecast was updated on Tuesday at 08:56.
+The forecast was updated on Tuesday at 12:38.
 
-|               | avg<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | avg<br>temperature<br>°C |
-|:--------------|:----------------:|:----------------:|:-------------:|:-------------:|
-| **Wednesday** | 12.4             | 6.5 – 20.9       | 255 – 3816    | −1.0          |
-| **Thursday**  | 6.2              | 3.0 – 8.2        | 4020 – 5371   | −1.4          |
-| **Friday**    | 7.5              | 4.7 – 10.5       | 2608 – 4286   | −2.2          |
-| **Saturday**  | 7.4              | 5.6 – 9.9        | 2351 – 4221   | −4.1          |
-| **Sunday**    | 8.8              | 5.6 – 12.3       | 2268 – 3984   | −4.4          |
-| **Monday**    | 12.9             | 7.1 – 17.9       | 1739 – 2682   | −4.8          |
-| **Tuesday**   | 18.2             | 10.0 – 25.7      | 910 – 2394    | −5.4          |
+|  | avg<br>price<br>¢/kWh | min - max<br>¢/kWh | wind power<br>min - max<br>MW | avg<br>temp<br>°C |
+|:---|:---:|:---:|:---:|:---:|
+| **Wednesday** | 11.8 | 5.8–20.7 | 242–4411 | -1.0 |
+| **Thursday** | 4.9 | 1.6–6.9 | 3654–5866 | -1.4 |
+| **Friday** | 7.8 | 4.5–11.2 | 2249–3687 | -2.2 |
+| **Saturday** | 9.2 | 7.5–11.8 | 1714–3393 | -4.1 |
+| **Sunday** | 9.2 | 6.3–13.6 | 2153–3231 | -4.4 |
+| **Monday** | 14.0 | 5.5–18.4 | 1875–3568 | -4.8 |
+| **Tuesday** | 19.0 | 10.4–25.2 | 1119–2526 | -5.5 |
 
-The forecast period begins with an expensive **Wednesday**, whose average price rises to 12.4 cents. The morning's calm stretch, during which wind power drops momentarily to just 255 megawatts, pushes the maximum price to 20.9 cents and explains the spike. The spike risk falls between 07:00 and 09:00.
+The forecast period is twofold. **On Wednesday**, the price outlook is split: in the morning between 7:00 and 9:00 there is a risk of a price spike, and the day's maximum price climbs to 20.7 cents. After that, wind power strengthens, and **Thursday** becomes the most affordable day of the period, with an average price of 4.9 cents. **Friday**, **Saturday**, and **Sunday** hold steady at an average level of 7.8–9.2 cents.
 
-**Thursday** and **Friday** are clearly more affordable, as strong wind power keeps prices in the 3–8 cent range. Thursday's average price drops to just 6.2 cents, the lowest of the period. **Saturday** and **Sunday** prices remain moderate at 7–9 cents on average.
+**On Monday**, the price level rises again, and **Tuesday** is the most expensive day of the forecast period, with an average price of 19.0 cents. Tuesday's maximum price reaches 25.2 cents. On both days, wind power's minimum output falls below 2,000 megawatts, which partly explains the elevated maximum prices. On Tuesday, the price level is also pushed up by the intense cold, with the average temperature dropping to -5.5 degrees. Thursday's exceptionally low price is in turn explained by strong wind power, whose daily average exceeds 5,000 megawatts.
 
-**Monday** turns expensive again. Wind power weakens and the average price climbs to 12.9 cents. Next **Tuesday** is the most expensive day of the forecast period. The average price jumps to 18.2 cents and the maximum reaches 25.7 cents. The high price is driven by a clear drop in wind power – the daily average production is only 1,434 megawatts and the minimum falls to 910 megawatts. At the same time the average temperature drops to −5.4 degrees, increasing demand. Tuesday's low wind minimum explains the exceptionally high maximum price.
-
-*Sähkövatkain-Qwen3.8-27B read the wind map* 🌬️
+*Sähkövatkain-Qwen3.8-27B interpreted the numbers.* 🌬️
