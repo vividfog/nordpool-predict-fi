@@ -1,21 +1,21 @@
-_The forecast period begins very affordably on Tuesday, but Wednesday and Monday stand out as clearly the most expensive days with an average price, as wind power production drops significantly._
+*Thursday and Friday are the cheapest days of the forecast period, but on Tuesday electricity prices rise noticeably as wind power dwindles and the cold intensifies.*
 
-A production shortfall is ongoing at the Olkiluoto 3 nuclear plant, which started on 6 December at 21:00 and is forecast to end on 8 December at 09:00. During the shortfall, the plant's available output is around 440 megawatts, or just over 27 percent of rated capacity.
+A production deficit is ongoing at the Olkiluoto 3 nuclear power plant. The plant's available output is 440 megawatts out of a rated capacity of 1600 megawatts. The deficit began on December 6 at 21:00 and is expected to end on December 8 at 18:00.
 
-The forecast was updated on Monday at 20:56.
+The forecast has been updated on Tuesday at 02:56.
 
-|  | average<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | avg.<br>temperature<br>°C |
-|:-------------|:----------------:|:----------------:|:-------------:|:-------------:|
-| **Tuesday**  | 1.5 | 0.5 – 6.6 | 2748 – 6488 | 0.4 |
-| **Wednesday** | 11.9 | 5.9 – 21.6 | 267 – 4892 | −1.0 |
-| **Thursday**   | 6.2 | 1.8 – 8.4 | 3188 – 5367 | −1.4 |
-| **Friday** | 7.7 | 4.3 – 11.1 | 2084 – 4198 | −2.2 |
-| **Saturday**  | 6.6 | 4.6 – 8.8 | 2405 – 4301 | −4.1 |
-| **Sunday** | 9.1 | 6.8 – 12.5 | 2243 – 3455 | −4.4 |
-| **Monday** | 13.0 | 6.9 – 17.6 | 1740 – 2653 | −4.8 |
+|  | avg.<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | avg.<br>temp.<br>°C |
+|:---|:---:|:---:|:---:|:---:|
+| **Wednesday** | 12.2 | 6.3 – 21.4 | 231 – 4121 | -1.0 |
+| **Thursday** | 6.0 | 2.6 – 8.7 | 3680 – 5646 | -1.4 |
+| **Friday** | 7.6 | 4.7 – 10.0 | 2485 – 3929 | -2.2 |
+| **Saturday** | 7.5 | 5.9 – 10.1 | 2198 – 4292 | -4.1 |
+| **Sunday** | 8.4 | 5.5 – 11.5 | 2364 – 4062 | -4.4 |
+| **Monday** | 12.5 | 7.0 – 16.7 | 1666 – 2870 | -4.8 |
+| **Tuesday** | 17.9 | 10.2 – 25.5 | 1041 – 2574 | -5.4 |
 
-The forecast period begins very affordably on **Tuesday**, with the daily average price settling at 1.5 cents. Abundant wind power production, averaging over 5,400 megawatts, keeps prices low throughout the day. **Wednesday** brings a sharp change: average wind output collapses to below 1,700 megawatts, and the daily average price rises to 11.9 cents. During the morning hours, prices may climb to 21.6 cents, with the highest spike risk between 7 and 9 a.m. The very low minimum wind output – just 267 megawatts – explains the elevated maximum price.
+The forecast period begins on **Wednesday** with an average price of 12.2 cents, but **Thursday** and **Friday** are significantly cheaper. Thursday's average price falls to 6.0 cents, and during night hours the price drops to 2.6 cents. Wind power is abundant on these days, keeping prices low. **Saturday** and **Sunday** continue at moderate levels, but prices start to rise on **Monday**, when the average price climbs to 12.5 cents.
 
-On **Thursday**, wind power recovers quickly and the average price falls to 6.2 cents. **Friday** and **Saturday** settle at moderate average prices of 7.7 and 6.6 cents. **Sunday** sees prices rise to 9.1 cents, and **next Monday** the average jumps to 13.0 cents due to weakening wind. Monday's maximum price is 17.6 cents. The most expensive hours of the period fall on Wednesday morning and next Monday afternoon.
+The most expensive day of the period is **Tuesday**, with an average price soaring to 17.9 cents and a maximum price of 25.5 cents. Wind power is at a weak level at that time, averaging only 1,566 megawatts, and the biting cold, -5.4 degrees, increases demand pressure. A price spike is also seen on Wednesday between 7 and 9 a.m., when the price rises to 21.4 cents. Behind it is the wind power output dropping to the day's minimum of 231 megawatts, which explains the high maximum price.
 
-*Numbers crunched by Sähkövatkain-Qwen3.8-27B.* 🌬️
+*Sähkövatkain-Qwen3.8-27B read the frost numbers.* ❄️
