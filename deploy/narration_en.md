@@ -1,21 +1,21 @@
-*Thursday offers the lowest prices, but toward the end of the forecast period, costs rise to Tuesday's 19-cent average as the cold intensifies and the wind weakens.*
+*A production outage at Olkiluoto 3 is underway. It began on 6 December at 21:00 and is expected to end on 8 December at 23:00.*
 
-Olkiluoto 3 has a production shortfall. The plant's availability is 27.5 percent. The shortfall began on Sunday, December 6, at 21:00 and is expected to end on Tuesday, December 8, at 18:00.
+The forecast was updated on Tuesday at 14:56.
 
-The forecast was updated on Tuesday at 12:38.
-
-|  | avg<br>price<br>¢/kWh | min - max<br>¢/kWh | wind power<br>min - max<br>MW | avg<br>temp<br>°C |
+|  | average<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | average<br>temperature<br>°C |
 |:---|:---:|:---:|:---:|:---:|
-| **Wednesday** | 11.8 | 5.8–20.7 | 242–4411 | -1.0 |
-| **Thursday** | 4.9 | 1.6–6.9 | 3654–5866 | -1.4 |
-| **Friday** | 7.8 | 4.5–11.2 | 2249–3687 | -2.2 |
-| **Saturday** | 9.2 | 7.5–11.8 | 1714–3393 | -4.1 |
-| **Sunday** | 9.2 | 6.3–13.6 | 2153–3231 | -4.4 |
-| **Monday** | 14.0 | 5.5–18.4 | 1875–3568 | -4.8 |
-| **Tuesday** | 19.0 | 10.4–25.2 | 1119–2526 | -5.5 |
+| **Wednesday** | 20.1 | 4.3 – 32.5 | 247 – 4421 | -1.0 |
+| **Thursday** | 6.6 | 2.2 – 9.7 | 3653 – 5884 | -1.4 |
+| **Friday** | 8.7 | 6.6 – 11.4 | 2502 – 3691 | -2.2 |
+| **Saturday** | 8.4 | 5.5 – 12.1 | 2270 – 4020 | -4.1 |
+| **Sunday** | 10.0 | 6.6 – 14.3 | 2330 – 3579 | -4.4 |
+| **Monday** | 15.7 | 8.9 – 21.5 | 1849 – 2927 | -4.8 |
+| **Tuesday** | 20.8 | 11.2 – 28.0 | 1193 – 2575 | -5.5 |
 
-The forecast period is twofold. **On Wednesday**, the price outlook is split: in the morning between 7:00 and 9:00 there is a risk of a price spike, and the day's maximum price climbs to 20.7 cents. After that, wind power strengthens, and **Thursday** becomes the most affordable day of the period, with an average price of 4.9 cents. **Friday**, **Saturday**, and **Sunday** hold steady at an average level of 7.8–9.2 cents.
+The forecast period starts with an exceptionally expensive **Wednesday**, with an average price of 20.1 cents. The backdrop is very weak wind power, which drops to just 247 megawatts during the day. This explains the maximum price of 32.5 cents. The price rises sharply in the morning and falls toward the evening.
 
-**On Monday**, the price level rises again, and **Tuesday** is the most expensive day of the forecast period, with an average price of 19.0 cents. Tuesday's maximum price reaches 25.2 cents. On both days, wind power's minimum output falls below 2,000 megawatts, which partly explains the elevated maximum prices. On Tuesday, the price level is also pushed up by the intense cold, with the average temperature dropping to -5.5 degrees. Thursday's exceptionally low price is in turn explained by strong wind power, whose daily average exceeds 5,000 megawatts.
+**Thursday** and **Friday** see wind power strengthen to well over 3,000 megawatts, and prices fall to an average of 6.6 and 8.7 cents. **Saturday** and **Sunday** continue at more moderate levels, but Sunday's average rises to 10 cents as wind power weakens slightly.
 
-*Sähkövatkain-Qwen3.8-27B interpreted the numbers.* 🌬️
+Toward the end of the week, the price turns upward again. **Monday's** average is 15.7 cents and **Tuesday's** 20.8 cents. Tuesday's price is driven up particularly by hard frost, with the average temperature dropping to -5.5 degrees. Wind power is weak at that point, averaging only 1,562 megawatts. The production outage at Olkiluoto 3 continues throughout the entire period.
+
+*Sähkövatkain-Qwen3.8-27B crunched the numbers.* ⚡
