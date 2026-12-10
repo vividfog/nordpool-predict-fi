@@ -1,19 +1,19 @@
-_Sähkövatkain-Qwen3.8-27B: The forecast period starts affordably, but prices rise towards the end of the week as wind power weakens._
+*The forecast period starts with relatively low prices, but on Monday the average price rises above 16 cents. Towards the end of the week, prices ease slightly, with Thursday hovering around 10 cents.*
 
-The forecast has been updated on Wednesday at 20:57.
+The forecast was updated on Thursday at 02:57.
 
-| | average<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | average<br>temperature<br>°C |
-|:---|:---:|:---:|:---:|:---:|
-| **Thursday** | 5,9 | 3,9 – 7,6 | 4126 – 5664 | −1,4 |
-| **Friday** | 7,4 | 6,3 – 8,8 | 2853 – 4213 | −2,2 |
-| **Saturday** | 8,0 | 5,4 – 10,9 | 2854 – 4303 | −4,1 |
-| **Sunday** | 12,0 | 8,4 – 15,2 | 1568 – 2620 | −4,4 |
-| **Monday** | 17,3 | 11,6 – 21,9 | 1676 – 2582 | −4,8 |
-| **Tuesday** | 14,8 | 9,8 – 23,2 | 1059 – 3990 | −5,5 |
-| **Wednesday** | 13,8 | 8,4 – 19,0 | 1545 – 3593 | −3,7 |
+|           | avg.<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | avg.<br>temperature<br>°C |
+|:----------|:----------------:|:------------------:|:-------------------:|:------------------:|
+| **Friday**   | 8.1            | 6.3 – 10.0         | 2674 – 4354        | −2.2               |
+| **Saturday** | 8.5            | 5.3 – 11.6         | 2878 – 3540        | −4.1               |
+| **Sunday**   | 9.8            | 6.7 – 14.1         | 2367 – 3904        | −4.4               |
+| **Monday**   | 16.5           | 7.0 – 21.7         | 1495 – 3744        | −4.8               |
+| **Tuesday**  | 14.4           | 10.2 – 19.6        | 1175 – 4175        | −5.5               |
+| **Wednesday**| 15.6           | 8.7 – 21.6         | 1393 – 2882        | −3.7               |
+| **Thursday** | 10.0           | 6.9 – 15.5         | 1738 – 4188        | −2.4               |
 
-The forecast period begins on **Thursday** with affordable prices, as strong wind power keeps the average price below six cents. On **Friday** and **Saturday**, prices rise slightly but remain moderate. From **Sunday** onwards, the weather pattern changes significantly. Wind power output drops to an average of around 1,900 megawatts, with minimum output falling below 1,600 megawatts. This pushes prices up noticeably throughout the rest of the period.
+The forecast period opens on **Friday** and **Saturday** with comparatively moderate prices, where the average price stays at around eight cents. Strong wind power keeps price pressure in check, and the cheapest hours fall in the early Saturday night, when prices dip to just over five cents. On **Sunday**, the price level climbs and the peak price reaches above fourteen cents in the afternoon.
 
-On **Monday**, the average price climbs to 17.3 cents, with the day's most expensive hours exceeding 21 cents. On **Tuesday**, the maximum price is the highest of the entire forecast period, at 23.2 cents. On both days, low wind power minimum output explains the elevated peak prices. **Tuesday's** average temperature drops to −5.5 degrees, increasing electricity consumption and helping to keep prices high. On **Wednesday**, the price falls slightly but remains above the 13-cent average level.
+The most expensive day of the period is **Monday**, when the expected average price surges to 16.5 cents. Wind power is at a low level, and the intraday price range is unusually wide: at its cheapest, prices are around seven cents in the early morning, but they climb above 21 cents in the afternoon. **Tuesday** and **Wednesday** maintain high prices. Tuesday's average temperature drops to −5.5°C, which partly sustains demand pressure, and Wednesday's peak price is nearly 22 cents. On **Thursday**, conditions ease and the average price falls to ten cents as wind power strengthens and temperatures moderate.
 
-*Interpreted by Sähkövatkain-Qwen3.8-27B.* 💨
+*Sähkövatkain-Qwen3.8-27B decoded the numbers and the frost.* 🥶
