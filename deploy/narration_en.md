@@ -1,19 +1,19 @@
-*Electricity prices fluctuate significantly during the forecast period. Monday is the most expensive day, but abundant wind power drives prices down towards the weekend and Thursday.*
+*Monday's average price surges to 16.9 cents as wind power fades, but prices fall toward the end of the week, with Thursday the cheapest at 7.5 cents.*
 
-The forecast was updated on Thursday at 14:56.
+The forecast was updated on Thursday at 20:58.
 
-|           | Avg. price<br>¢/kWh | min – max<br>¢/kWh | Wind power<br>min – max<br>MW | Avg. temp.<br>°C |
-|:----------|:-------------------:|:------------------:|:----------------------------:|:-----------------:|
-| **Friday**    | 14.0 | 7.6 – 18.2 | 2937 – 4346 | –2.2 |
-| **Saturday**  | 8.2  | 5.4 – 11.7 | 3221 – 4946 | –4.1 |
-| **Sunday**    | 9.1  | 5.8 – 13.4 | 2674 – 4647 | –4.4 |
-| **Monday**    | 16.7 | 7.6 – 22.5 | 1692 – 2986 | –4.8 |
-| **Tuesday**   | 12.6 | 8.2 – 16.8 | 1426 – 4150 | –5.5 |
-| **Wednesday** | 12.6 | 6.8 – 17.3 | 1171 – 3568 | –3.7 |
-| **Thursday**  | 8.9  | 4.3 – 13.3 | 1767 – 5394 | –2.3 |
+|  | avg.<br>price<br>¢/kWh | min - max<br>¢/kWh | wind<br>min - max<br>MW | avg.<br>temp<br>°C |
+|:---|:---:|:---:|:---:|:---:|
+| **Friday** | 14.0 | 7.6 - 18.2 | 2926 - 4278 | -2.2 |
+| **Saturday** | 8.1 | 5.1 - 10.5 | 3215 - 4931 | -4.1 |
+| **Sunday** | 8.6 | 6.4 - 11.3 | 3053 - 4677 | -4.4 |
+| **Monday** | 16.9 | 9.1 - 23.5 | 1722 - 3031 | -4.8 |
+| **Tuesday** | 13.8 | 11.2 - 17.1 | 1473 - 3711 | -5.5 |
+| **Wednesday** | 10.3 | 7.2 - 15.3 | 1580 - 4298 | -3.7 |
+| **Thursday** | 7.5 | 4.5 - 10.3 | 2760 - 4737 | -2.3 |
 
-The most expensive day of the forecast period is **Monday**, with an expected average price of 16.7 cents per kilowatt-hour. The maximum price reaches 22.5 cents, the highest of the period. The cause is weak wind power: daily output drops at times to just 1,692 megawatts, and the low minimum output partly explains the high hourly prices. **Tuesday's** average temperature falls to −5.5 degrees, and the severe cold keeps the average price at 12.6 cents. Wind power is also occasionally low on Tuesday, but no price spikes are expected.
+Price differences across the forecast period are significant. **Friday's** average price is 14.0 cents, but on **Monday** it rises to 16.9 cents. Monday's maximum price climbs to 23.5 cents, the highest figure in the period. Monday's elevated price level is explained by weak wind power: generation averages just 2240 megawatts and drops to only 1722 megawatts at its lowest. **Tuesday** also sees sparse wind power, and the day's average temperature drops to -5.5 degrees, keeping the average electricity price at 13.8 cents.
 
-**Friday** is still relatively expensive at an average of 14.0 cents, but strong wind (averaging over 3,500 megawatts) keeps price differences in check. Saturday and Sunday are more affordable thanks to abundant wind power – Saturday's average price drops to 8.2 cents and Sunday's to 9.1 cents. Next **Thursday**, the wind strengthens further, and the average electricity price falls to 8.9 cents. At night, prices drop below five cents, and at its cheapest, electricity costs just 4.3 cents per kilowatt-hour.
+The cheapest days fall toward the end of the week. On **Wednesday**, the average price falls to 10.3 cents, and **Thursday** is the cheapest day in the period at 7.5 cents on average. Thursday's minimum price drops below five cents as wind generation strengthens to nearly 4700 megawatts. **Saturday** and **Sunday** hover around 8–9 cent average prices with abundant wind power.
 
-*Sähkövatkain-Qwen3.8-27B on the wind map.* 🌬️
+*Sähkövatkain-Qwen3.8-27B crunched the numbers.* ⚡
