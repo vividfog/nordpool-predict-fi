@@ -8,9 +8,13 @@ Kaksi kysymystä ohjaa työtä. Mitkä olosuhteet ovat aiemmin johtaneet tiettyy
 - [Ohje tutkimuksen jatkajalle](AGENTS.md) määrittelee kansiot, kokeiden kirjaamisen ja arvioinnin.
 - [Koeloki ja jatkosuunnitelma](EXPERIMENTS.md) erottaa toteutuneet kokeet avoimista hypoteeseista.
 
-## Ajo repositorion juuresta
+## Hintamallin vertailu
 
-Python 3.11, NumPy ja pandas riittävät. Testit toimivat ilman verkkoa. Ensimmäinen F001-ajo hakee historiatiedot ja seuraavat käyttävät samoja paikallisia vastauksia.
+[Vertailuajuri](features/benchmark/README.md) kouluttaa hintamallit uudelleen kullekin lähtöhetkelle. Se vaatii tuotannon Python-riippuvuudet. [Työsuunnitelma](EXPERIMENTS.md#työsuunnitelma) kertoo seuraavan kokeen.
+
+## Apumallin ajo repositorion juuresta
+
+Python 3.11, NumPy ja pandas riittävät. Kaikkien testien ajamiseen tarvitaan myös hintamallin riippuvuudet. Testit toimivat ilman verkkoa. Ensimmäinen F001-ajo hakee historiatiedot ja seuraavat käyttävät samoja paikallisia vastauksia.
 
 ```sh
 python -m unittest discover -s research/tests -v
@@ -24,4 +28,4 @@ Hilbert-esimerkki edellyttää paikallista alkuperäistä SQLite-skeemaa ja esim
 python research/hilbert/toisto.py data/prediction.db --raw
 ```
 
-Tuotannon pääohjelmaa ei käynnistetä. Tutkimus ei tarvitse ympäristömuuttujia, tunnuksia, GPU:ta eikä XGBoostia. Pidä paikallinen research/.cache pois versionhallinnasta. Välimuistin siirtäminen sivuun mahdollistaa uuden haun, jolloin palveluntarjoajien korjaukset voivat muuttaa tuloksia.
+Tuotannon pääohjelmaa ei käynnistetä. Apumallin ajo ei tarvitse ympäristömuuttujia, tunnuksia, GPU:ta eikä XGBoostia. Pidä paikallinen research/.cache pois versionhallinnasta. Välimuistin siirtäminen sivuun mahdollistaa uuden haun, jolloin palveluntarjoajien korjaukset voivat muuttaa tuloksia.

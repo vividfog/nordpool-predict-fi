@@ -2,7 +2,7 @@
 
 **Päätös 13.12.2026.** Pidä nykyinen tuotantomalli. Yksi uusi muuttuja, Ruotsin kulutus vähennettynä maatuulivoimalla, kasvatti Suomen hinnan keskimääräisen absoluuttisen virheen 5,72:sta 5,84 senttiin/kWh. Vähintään 25 sentin tunneista kumpikin malli löysi vain 12/78.
 
-[Apumallin koe](../README.md) mittaa megawatteja. Tämä jatkokoe mittaa hintavirhettä. Alla ovat aiemman ajon säilyneet koontitulokset. Tuntikohtaisia tulostiedostoja ja tilapäistä ajoskriptiä ei säilynyt. Tarkistusohjelma tarkistaa koontien keskinäisen johdonmukaisuuden. Täydellinen uusinta vaatii ajurin rakentamisen alla kuvatulla tavalla.
+[Apumallin koe](../README.md) mittaa megawatteja. Tämä jatkokoe mittaa hintavirhettä. Alla ovat aiemman ajon säilyneet koontitulokset. Tuntikohtaisia tulostiedostoja ja tilapäistä ajoskriptiä ei säilynyt. Tarkistusohjelma tarkistaa koontien keskinäisen johdonmukaisuuden. [Pysyvä vertailuajuri](../benchmark/README.md) on rakennettu jälkikäteen alla olevan reseptin mukaan. Alkuperäiset tulokset on säilytetty ennallaan.
 
 ## Mitä verrattiin?
 

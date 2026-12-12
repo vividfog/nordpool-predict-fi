@@ -10,16 +10,20 @@
 
 Suomen julkaistu vuorokausihinta keskimäärin 12,81 snt/kWh. [Ennen julkaisua tallennettu ennuste](https://github.com/vividfog/nordpool-predict-fi/blob/3e7c3a16bb9b01a870f1a1a0d5cf1bbd54a2486e/deploy/prediction.json) keskimäärin 8,88. Viimeiset kuusi tuntia 17,24 vs. 9,50. Tutki, erottavatko Ruotsin tuuli, kulutus ja ydinvoima nämä tunnit halvoista Suomen verrokeista. Tapaus tunnetaan jo. Käytä sitä regressiotarkistukseen ja varaa erilliset päivät riippumattomaan arviointiin.
 
-## Avoimet kokeet järjestyksessä
+## Työsuunnitelma
 
-1. F002 (suunniteltu). Kokeile ensin kuuden nykyisen Ruotsin pisteen lämpötiloja suoraan Suomen hintamallissa. Vertaa perusmalliin samoilla tunneilla. Lisää vasta sitten pisteitä yksi ryhmä kerrallaan.
-2. F003. Sovita kulutus ja tuuli erikseen. Tarkista virheiden kumoutuminen.
+1. **Vertailuajuri (toteutettu).** [Käyttö ja rajaukset](features/benchmark/README.md). Aluksi kuusi lukittua torstaita. Laajenna lähtöpäivien otosta ennen viikonpäivää tai ennustepituutta koskevia päätöksiä.
+2. F002 (suunniteltu). Kokeile ensin kuuden nykyisen Ruotsin pisteen lämpötiloja suoraan Suomen hintamallissa. Vertaa perusmalliin samoilla tunneilla. Lisää vasta sitten pisteitä yksi ryhmä kerrallaan.
 3. F004. Testaa Ruotsin ennakolta tiedossa oleva ydinvoiman saatavuus. Säilytä ilmoitusten versiot.
 4. F005. Lisää Suomen kulutus. Arvioi ennustehetken tietojen saatavuus.
-5. F006. Mittaa uusien muuttujien hyöty Suomen hinnalle etenevissä aikajaksoissa. Käytä vain koulutushistorian perusteella muodostettuja apuennusteita.
-6. F007. Mittaa >15 ja >25 snt/kWh osumat, väärät hälytykset sekä 3 ja 6 tunnin huippujaksojen virheet erikseen D+1–D+7.
-7. F008. Poista tarpeettomat muuttujat yksi ryhmä kerrallaan.
-8. F009. Mittaa Jetsonilla kokonaisaika ja muistihuippu. Tavoite alle 120 sekuntia lisäaikaa ilman uutta XGBoost-koulutusta.
-9. F010. Vertaa naapureiden hintahajontaa ja harvinaisten parvien erottuvuutta ennen ja jälkeen lisäysten.
+5. F006. Yhdistä vain erikseen hyödyllisiksi osoitetut piirteet. Vertaa myös parhaaseen yksittäiseen lisäykseen. Käytä ajallisesti erotettuja apuennusteita.
+
+## Muut avoimet kokeet
+
+- F003. Sovita kulutus ja tuuli erikseen. Tarkista virheiden kumoutuminen.
+- F007. Mittaa ≥15 ja ≥25 snt/kWh osumat, väärät hälytykset sekä 3 ja 6 tunnin huippujaksojen virheet erikseen D+1–D+7.
+- F008. Poista tarpeettomat muuttujat yksi ryhmä kerrallaan.
+- F009. Mittaa Jetsonilla kokonaisaika ja muistihuippu. Tavoite alle 120 sekuntia lisäaikaa ilman uutta XGBoost-koulutusta.
+- F010. Vertaa naapureiden hintahajontaa ja harvinaisten parvien erottuvuutta ennen ja jälkeen lisäysten.
 
 Kirjaa jokaisesta kokeesta hypoteesi, aineiston aikarajat ja saatavuus, toistokomento, vertailutaso, mittarit, vastaesimerkit, päätös ja avoimet kysymykset. Säilytä myös kielteiset tulokset.
