@@ -4,6 +4,7 @@
 
 - H001. Jäädytetty [opas ja esimerkkihaku](hilbert/README.md) kuvaavat tilannetta ennen tuloksen avaamista. Jälkiarvio pidetään erillään syötteestä. 10.11.2026 klo 19 arvio 37, toteuma 40,5393 ja virhe +3,5393 snt/kWh. Toinen alustava tapaus 16.11. klo 12 arvio 2, toteuma 5,8505 ja virhe +3,8505. Näistä kahdesta tapauksesta ei johdeta yleistä korjauskerrointa.
 - [F001](features/README.md). Ruotsin kuormituksen arvio yhdellä kevyellä matriisiratkaisulla. Vuorokauden sääennusteella 1 359 MW MAE.
+- [F001 · hintavaikutus](features/F001/README.md) (valmis). 906 tuntia, MAE 5,72 → 5,84 snt/kWh. Ei tuotantoon. Tarkista seuraavaksi F002 eri lähtöpäivillä.
 
 ## Tapaus 13.12.2026
 
@@ -11,7 +12,7 @@ Suomen julkaistu vuorokausihinta keskimäärin 12,81 snt/kWh. [Ennen julkaisua t
 
 ## Avoimet kokeet järjestyksessä
 
-1. F002. Lisää sääpisteitä yksi ryhmä kerrallaan. Vertaa samoilla tunneilla F001:een.
+1. F002 (suunniteltu). Kokeile ensin kuuden nykyisen Ruotsin pisteen lämpötiloja suoraan Suomen hintamallissa. Vertaa perusmalliin samoilla tunneilla. Lisää vasta sitten pisteitä yksi ryhmä kerrallaan.
 2. F003. Sovita kulutus ja tuuli erikseen. Tarkista virheiden kumoutuminen.
 3. F004. Testaa Ruotsin ennakolta tiedossa oleva ydinvoiman saatavuus. Säilytä ilmoitusten versiot.
 4. F005. Lisää Suomen kulutus. Arvioi ennustehetken tietojen saatavuus.

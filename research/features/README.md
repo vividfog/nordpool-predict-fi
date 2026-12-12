@@ -22,3 +22,7 @@ Tavoite on arvioida, paljonko Ruotsin kuormasta jää katettavaksi muilla lähte
 Hälytysraja ≥ 16 500 MW valittiin aiemman tapaustarkastelun perusteella. Vuorokauden ennusteelta jäi huomaamatta 143 ylitystä ja vääriä hälytyksiä syntyi 118. Seitsemän vuorokauden MAE parani kalenterista vain noin 7 %. Kynnys on tutkiva, eikä sen perusteella voi vielä tehdä hintakorjausta. Viereiset tunnit voivat kuulua samaan tapahtumaan.
 
 Arvioi seuraavaksi Suomen hinnan lisäarvo erikseen ja pidä koulutusrivien apuennusteet ajallisesti erillään niiden toteumista. Tuotantoajon nopeutta ei ole mitattu Jetsonilla.
+
+## Jatkokoe Suomen hinnalla
+
+[Kuuden XGBoost-ajon tulokset ja aineistoversiot](F001/README.md) osoittavat, miten apumallin lisääminen vaikutti hintavirheeseen.
