@@ -1,0 +1,24 @@
+# Koeloki
+
+## Toteutettu
+
+- H001. Jäädytetty [opas ja esimerkkihaku](hilbert/README.md) kuvaavat tilannetta ennen tuloksen avaamista. Jälkiarvio pidetään erillään syötteestä. 10.11.2026 klo 19 arvio 37, toteuma 40,5393 ja virhe +3,5393 snt/kWh. Toinen alustava tapaus 16.11. klo 12 arvio 2, toteuma 5,8505 ja virhe +3,8505. Näistä kahdesta tapauksesta ei johdeta yleistä korjauskerrointa.
+- [F001](features/README.md). Ruotsin kuormituksen arvio yhdellä kevyellä matriisiratkaisulla. Vuorokauden sääennusteella 1 359 MW MAE.
+
+## Tapaus 13.12.2026
+
+Suomen julkaistu vuorokausihinta keskimäärin 12,81 snt/kWh. [Ennen julkaisua tallennettu ennuste](https://github.com/vividfog/nordpool-predict-fi/blob/3e7c3a16bb9b01a870f1a1a0d5cf1bbd54a2486e/deploy/prediction.json) keskimäärin 8,88. Viimeiset kuusi tuntia 17,24 vs. 9,50. Tutki, erottavatko Ruotsin tuuli, kulutus ja ydinvoima nämä tunnit halvoista Suomen verrokeista. Tapaus tunnetaan jo. Käytä sitä regressiotarkistukseen ja varaa erilliset päivät riippumattomaan arviointiin.
+
+## Avoimet kokeet järjestyksessä
+
+1. F002. Lisää sääpisteitä yksi ryhmä kerrallaan. Vertaa samoilla tunneilla F001:een.
+2. F003. Sovita kulutus ja tuuli erikseen. Tarkista virheiden kumoutuminen.
+3. F004. Testaa Ruotsin ennakolta tiedossa oleva ydinvoiman saatavuus. Säilytä ilmoitusten versiot.
+4. F005. Lisää Suomen kulutus. Arvioi ennustehetken tietojen saatavuus.
+5. F006. Mittaa uusien muuttujien hyöty Suomen hinnalle etenevissä aikajaksoissa. Käytä vain koulutushistorian perusteella muodostettuja apuennusteita.
+6. F007. Mittaa >15 ja >25 snt/kWh osumat, väärät hälytykset sekä 3 ja 6 tunnin huippujaksojen virheet erikseen D+1–D+7.
+7. F008. Poista tarpeettomat muuttujat yksi ryhmä kerrallaan.
+8. F009. Mittaa Jetsonilla kokonaisaika ja muistihuippu. Tavoite alle 120 sekuntia lisäaikaa ilman uutta XGBoost-koulutusta.
+9. F010. Vertaa naapureiden hintahajontaa ja harvinaisten parvien erottuvuutta ennen ja jälkeen lisäysten.
+
+Kirjaa jokaisesta kokeesta hypoteesi, aineiston aikarajat ja saatavuus, toistokomento, vertailutaso, mittarit, vastaesimerkit, päätös ja avoimet kysymykset. Säilytä myös kielteiset tulokset.

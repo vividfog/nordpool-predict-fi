@@ -1,0 +1,25 @@
+# Sähkövatkaimen tutkimus
+
+Kaksi kysymystä ohjaa työtä. Mitkä olosuhteet ovat aiemmin johtaneet tiettyyn sähkön hintaan? Mitä ennakolta saatavaa tietoa puuttuu, kun samalta näyttävät tilanteet johtavat hyvin eri hintoihin?
+
+- [Hilbert ja olosuhdeparvet](hilbert/README.md) kuvaa sokkovertaillun tunnin, 84 koordinaattia ja hintaluokittaisen haun. [Tuntikohtainen agenttiohje](hilbert/agents.md) on jatkokokeen suunnitelma.
+- [F001 ja tulokset](features/README.md) käsittelee Ruotsin kulutuksen ja maatuulituotannon erotusta. Koe käyttää maksuttomia julkisia lähteitä.
+- [Koeloki ja jatkosuunnitelma](EXPERIMENTS.md) erottaa toteutuneet kokeet avoimista hypoteeseista.
+
+## Ajo repositorion juuresta
+
+Python 3.11, NumPy ja pandas riittävät. Testit toimivat ilman verkkoa. Ensimmäinen F001-ajo hakee historiatiedot ja seuraavat käyttävät samoja paikallisia vastauksia.
+
+```sh
+python -m unittest discover -s research/tests -v
+python -m research.features.run
+python -m research.features.run --offline
+```
+
+Hilbert-esimerkki edellyttää paikallista alkuperäistä SQLite-skeemaa ja esimerkkitunnin sisältävää tietokantaa. Ohjelma avaa kannan lukutilassa. Valitsin --raw tulostaa myös koordinaattierot.
+
+```sh
+python research/hilbert/toisto.py data/prediction.db --raw
+```
+
+Tuotannon pääohjelmaa ei käynnistetä. Tutkimus ei tarvitse ympäristömuuttujia, tunnuksia, GPU:ta eikä XGBoostia. Pidä paikallinen research/.cache pois versionhallinnasta. Välimuistin siirtäminen sivuun mahdollistaa uuden haun, jolloin palveluntarjoajien korjaukset voivat muuttaa tuloksia.
