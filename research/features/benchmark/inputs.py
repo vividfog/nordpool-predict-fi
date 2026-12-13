@@ -1,4 +1,5 @@
 """Frozen F001 forecast origins. Times are UTC, local dates are Finnish."""
+from functools import partial
 from urllib.request import urlopen
 
 import pandas as pd
@@ -6,6 +7,7 @@ import pandas as pd
 from ..F002 import temperature
 from ..F004.nuclear import f004a
 from ..F005 import demand
+from ..F006 import combined
 from ..sources import CACHE, POINTS, energy, fetch, weather
 from ..run import design, fit
 
@@ -85,3 +87,5 @@ def f005(issue, history, future, offline):
 
 
 CANDIDATES = {"F001": f001, "F002": f002, "F004a": f004a, "F005": f005}
+for variant in ("F006a", "F006b", "F006c"):
+    CANDIDATES[variant] = partial(combined.build, variant=variant, temperature=f002, forecast=forecast)

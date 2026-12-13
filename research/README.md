@@ -8,6 +8,7 @@ Kaksi kysymystä ohjaa työtä. Mitkä olosuhteet ovat aiemmin johtaneet tiettyy
 - [F002 · Ruotsin lämpötilat](features/F002/README.md) vertailee kuutta suoraa lämpötilapiirrettä perusmalliin.
 - [F004a · Ruotsin ydinvoima](features/F004/README.md) erottaa lähtöhetken tuotantotason, jälkianalyysin ja seisokkisuunnitelmat.
 - [F005 · Suomen kulutus ja lämmitystarve](features/F005/README.md) mittaa kulutusarvion vaikutusta Suomen hintaan.
+- [F006a–c · Ruotsin muuttujien yhdistelmät](features/F006/README.md) vertaa kolmea mallia perusmalliin ja F002:een.
 - [Ohje tutkimuksen jatkajalle](AGENTS.md) määrittelee kansiot, kokeiden kirjaamisen ja arvioinnin.
 - [Koeloki ja jatkosuunnitelma](EXPERIMENTS.md) erottaa toteutuneet kokeet avoimista hypoteeseista.
 
