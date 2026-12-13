@@ -4,6 +4,7 @@ from urllib.request import urlopen
 import pandas as pd
 
 from ..F002 import temperature
+from ..F004.nuclear import f004a
 from ..sources import CACHE, POINTS, energy, fetch, weather
 from ..run import design, fit
 
@@ -76,4 +77,4 @@ def f002(issue, history, future, offline):
     return temperature.build(issue, history, future, offline, forecast)
 
 
-CANDIDATES = {"F001": f001, "F002": f002}
+CANDIDATES = {"F001": f001, "F002": f002, "F004a": f004a}

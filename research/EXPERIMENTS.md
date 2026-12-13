@@ -6,6 +6,7 @@
 - [F001](features/README.md). Ruotsin kuormituksen arvio yhdellä kevyellä matriisiratkaisulla. Vuorokauden sääennusteella 1 359 MW MAE.
 - [F001 · hintavaikutus](features/F001/README.md) (valmis). 906 tuntia, MAE 5,72 → 5,84 snt/kWh. Ei tuotantoon. Vertaa F002:een samalla otoksella.
 - [F002 · Ruotsin lämpötilat](features/F002/README.md) (valmis). MAE 5,718 → 5,592. D+1–5 parani 9,3 %, D+6–7 heikkeni 7,1 %. Säilytä ehdokkaana. Ei tuotantoon.
+- [F004a · Ruotsin ydinvoima](features/F004/README.md) (valmis). Viimeisen tuotantotason jatkaminen, MAE 5,718 → 5,739. Ei tuotantoon. F004b odottaa varmennettua seisokkiaineistoa.
 
 ## Tapaus 13.12.2026
 
@@ -15,8 +16,8 @@ Suomen julkaistu vuorokausihinta keskimäärin 12,81 snt/kWh. [Ennen julkaisua t
 
 1. **Vertailuajuri (toteutettu).** [Käyttö ja rajaukset](features/benchmark/README.md). Aluksi kuusi lukittua torstaita. Laajenna lähtöpäivien otosta ennen viikonpäivää tai ennustepituutta koskevia päätöksiä.
 2. [F002](features/F002/README.md) (valmis). Kuusi lämpötilaa testattu. Varmista myöhemmin eri lähtöpäivillä.
-3. **F004 (seuraava).** Testaa Ruotsin ennakolta tiedossa oleva ydinvoiman saatavuus. Säilytä ilmoitusten versiot.
-4. F005. Lisää Suomen kulutus. Arvioi ennustehetken tietojen saatavuus.
+3. [F004a](features/F004/README.md) valmis. F004b (suunniteltu). Testaa Ruotsin ennakolta tiedossa oleva ydinvoiman saatavuus. Säilytä ilmoitusten versiot.
+4. **F005 (seuraava).** Lisää Suomen kulutus. Arvioi ennustehetken tietojen saatavuus.
 5. F006. Yhdistä vain erikseen hyödyllisiksi osoitetut piirteet. Vertaa myös parhaaseen yksittäiseen lisäykseen. Käytä ajallisesti erotettuja apuennusteita.
 
 ## Muut avoimet kokeet
