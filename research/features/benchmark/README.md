@@ -16,6 +16,8 @@ python -m research.features.benchmark --candidate F001 --offline
 
 Jokainen ajo kouluttaa mallit uudelleen. Offline-valinta estää aineistojen lataamisen ja keskeyttää ajon, jos paikallinen kopio puuttuu. Ensimmäinen lataus vaatii yli 100 Mt levytilaa. Käytä erillistä tutkimusympäristöä. Älä käynnistä tuotannon pääohjelmaa.
 
+Vaihda valitsimeksi `--candidate F002` [Ruotsin lämpötilakokeessa](../F002/README.md). Molemmat kokeet käyttävät samoja ennustehetkiä.
+
 ## Aineiston rajaus
 
 [Alkuperäinen F001-raportti](../F001/README.md) yksilöi aineistot, lisenssit, kaavat ja aiemmat tulokset. [inputs.py](inputs.py) lukitsee kuusi GitHub-versiota ja arviointijakson lopun. Viikoittainen lähtöhetki on torstai klo 04 UTC. Päivä D+1 alkaa seuraavana keskiyönä Suomen aikaa. Sen ensimmäinen tunti rajataan pisteytyksestä, kun hinta oli jo kopiossa. Pisteytys päättyy 13.12.2026 klo 23 Suomen aikaa. Kuudessa ajossa on 167 + 167 + 167 + 167 + 167 + 71 tuntia.

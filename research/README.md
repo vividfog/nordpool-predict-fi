@@ -5,6 +5,7 @@ Kaksi kysymystä ohjaa työtä. Mitkä olosuhteet ovat aiemmin johtaneet tiettyy
 - [Hilbert ja olosuhdeparvet](hilbert/README.md) kuvaa sokkovertaillun tunnin, 84 koordinaattia ja hintaluokittaisen haun. [Tuntikohtainen agenttiohje](hilbert/agents.md) on jatkokokeen suunnitelma.
 - [F001 ja tulokset](features/README.md) käsittelee Ruotsin kulutuksen ja maatuulituotannon erotusta. Koe käyttää maksuttomia julkisia lähteitä.
 - [F001 Suomen hintamallissa](features/F001/README.md) sisältää kuuden ennusteajon vertailun.
+- [F002 · Ruotsin lämpötilat](features/F002/README.md) vertailee kuutta suoraa lämpötilapiirrettä perusmalliin.
 - [Ohje tutkimuksen jatkajalle](AGENTS.md) määrittelee kansiot, kokeiden kirjaamisen ja arvioinnin.
 - [Koeloki ja jatkosuunnitelma](EXPERIMENTS.md) erottaa toteutuneet kokeet avoimista hypoteeseista.
 

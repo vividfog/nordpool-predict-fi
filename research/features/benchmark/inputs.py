@@ -3,6 +3,7 @@ from urllib.request import urlopen
 
 import pandas as pd
 
+from ..F002 import temperature
 from ..sources import CACHE, POINTS, energy, fetch, weather
 from ..run import design, fit
 
@@ -71,4 +72,8 @@ def f001(issue, history, future, offline):
     return y.reindex(history).to_frame(name), pd.DataFrame({name: pred}, index=future)
 
 
-CANDIDATES = {"F001": f001}
+def f002(issue, history, future, offline):
+    return temperature.build(issue, history, future, offline, forecast)
+
+
+CANDIDATES = {"F001": f001, "F002": f002}

@@ -4,7 +4,8 @@
 
 - H001. Jäädytetty [opas ja esimerkkihaku](hilbert/README.md) kuvaavat tilannetta ennen tuloksen avaamista. Jälkiarvio pidetään erillään syötteestä. 10.11.2026 klo 19 arvio 37, toteuma 40,5393 ja virhe +3,5393 snt/kWh. Toinen alustava tapaus 16.11. klo 12 arvio 2, toteuma 5,8505 ja virhe +3,8505. Näistä kahdesta tapauksesta ei johdeta yleistä korjauskerrointa.
 - [F001](features/README.md). Ruotsin kuormituksen arvio yhdellä kevyellä matriisiratkaisulla. Vuorokauden sääennusteella 1 359 MW MAE.
-- [F001 · hintavaikutus](features/F001/README.md) (valmis). 906 tuntia, MAE 5,72 → 5,84 snt/kWh. Ei tuotantoon. Tarkista seuraavaksi F002 eri lähtöpäivillä.
+- [F001 · hintavaikutus](features/F001/README.md) (valmis). 906 tuntia, MAE 5,72 → 5,84 snt/kWh. Ei tuotantoon. Vertaa F002:een samalla otoksella.
+- [F002 · Ruotsin lämpötilat](features/F002/README.md) (valmis). MAE 5,718 → 5,592. D+1–5 parani 9,3 %, D+6–7 heikkeni 7,1 %. Säilytä ehdokkaana. Ei tuotantoon.
 
 ## Tapaus 13.12.2026
 
@@ -13,8 +14,8 @@ Suomen julkaistu vuorokausihinta keskimäärin 12,81 snt/kWh. [Ennen julkaisua t
 ## Työsuunnitelma
 
 1. **Vertailuajuri (toteutettu).** [Käyttö ja rajaukset](features/benchmark/README.md). Aluksi kuusi lukittua torstaita. Laajenna lähtöpäivien otosta ennen viikonpäivää tai ennustepituutta koskevia päätöksiä.
-2. F002 (suunniteltu). Kokeile ensin kuuden nykyisen Ruotsin pisteen lämpötiloja suoraan Suomen hintamallissa. Vertaa perusmalliin samoilla tunneilla. Lisää vasta sitten pisteitä yksi ryhmä kerrallaan.
-3. F004. Testaa Ruotsin ennakolta tiedossa oleva ydinvoiman saatavuus. Säilytä ilmoitusten versiot.
+2. [F002](features/F002/README.md) (valmis). Kuusi lämpötilaa testattu. Varmista myöhemmin eri lähtöpäivillä.
+3. **F004 (seuraava).** Testaa Ruotsin ennakolta tiedossa oleva ydinvoiman saatavuus. Säilytä ilmoitusten versiot.
 4. F005. Lisää Suomen kulutus. Arvioi ennustehetken tietojen saatavuus.
 5. F006. Yhdistä vain erikseen hyödyllisiksi osoitetut piirteet. Vertaa myös parhaaseen yksittäiseen lisäykseen. Käytä ajallisesti erotettuja apuennusteita.
 
