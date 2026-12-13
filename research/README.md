@@ -10,6 +10,7 @@ Kaksi kysymystä ohjaa työtä. Mitkä olosuhteet ovat aiemmin johtaneet tiettyy
 - [F005 · Suomen kulutus ja lämmitystarve](features/F005/README.md) mittaa kulutusarvion vaikutusta Suomen hintaan.
 - [F006a–c · Ruotsin muuttujien yhdistelmät](features/F006/README.md) vertaa kolmea mallia perusmalliin ja F002:een.
 - [F007 · Hälytysrajat](features/F007/README.md) (valmis torstailähdöillä). F002 sai pienimmän MAE:n kummallakin jaksolla. Siirretyt rajat ylittivät budjetit. Ei tuotantoon.
+- [F008 · Ruotsin muuttujaryhmien poistot](features/F008/README.md) (valmis). F008a voitti viidellä viikolla kahdeksasta, mutta etu hävisi poistamalla 26.11. lähtö. F002 säilyy vertailutasona.
 - [H002 · Hintaparvet](hilbert/H002/README.md) (valmis). Sunnuntain lähin verrokki osui hyvin, mutta yhden päivän poisto käänsi iltojen järjestyksen. Ei automaattista hintakorjausta.
 - [Ohje tutkimuksen jatkajalle](AGENTS.md) määrittelee kansiot, kokeiden kirjaamisen ja arvioinnin.
 - [Koeloki ja jatkosuunnitelma](EXPERIMENTS.md) erottaa toteutuneet kokeet avoimista hypoteeseista.
