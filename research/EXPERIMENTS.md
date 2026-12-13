@@ -11,6 +11,7 @@
 - [F006a–c · Ruotsin yhdistelmät](features/F006/README.md) (valmis). Mikään ei voittanut F002:n koko otoksen MAE:ta. F006a pienensi huippuvirhettä ja lisäsi vääriä hälytyksiä. Ei tuotantoon.
 - [F007 · Hälytysrajat](features/F007/README.md) (valmis torstailähdöillä). F002 sai pienimmän MAE:n kummallakin jaksolla. Siirretyt rajat ylittivät budjetit. Ei tuotantoon.
 - [F008 · Ruotsin muuttujaryhmien poistot](features/F008/README.md) (valmis). F008a voitti viidellä viikolla kahdeksasta, mutta etu hävisi poistamalla 26.11. lähtö. F002 säilyy vertailutasona.
+- [F010 · Hintaparvien erottuvuus](features/F010/README.md) (valmis). F006a löysi oikean luokan kolmen parhaan joukkoon 1 073/1 336 kertaa. Testaa laajennustarvetta epävarmuuden mittarina.
 - [H002 · Hintaparvet](hilbert/H002/README.md) (valmis). Sunnuntain lähin verrokki osui hyvin, mutta yhden päivän poisto käänsi iltojen järjestyksen. Ei automaattista hintakorjausta.
 
 ## Tapaus 13.12.2026
@@ -30,7 +31,7 @@ Suomen julkaistu vuorokausihinta keskimäärin 12,81 snt/kWh. [Ennen julkaisua t
 ## Muut avoimet kokeet
 
 - F003. Sovita kulutus ja tuuli erikseen. Tarkista virheiden kumoutuminen.
-- **F009 (seuraava).** Mittaa Jetsonilla kokonaisaika ja muistihuippu. Tavoite alle 120 sekuntia lisäaikaa ilman uutta XGBoost-koulutusta.
-- F010. Vertaa naapureiden hintahajontaa ja harvinaisten parvien erottuvuutta ennen ja jälkeen lisäysten.
+- F009 (keskeytetty). Jetsonin ajoaika tarkistetaan mahdollisen käyttöönoton yhteydessä.
+- F011 (suunniteltu). Arvioi uudella aineistolla haun laajennustarpeen vaikutusta virheväleihin hintaluokittain.
 
 Kirjaa jokaisesta kokeesta hypoteesi, aineiston aikarajat ja saatavuus, toistokomento, vertailutaso, mittarit, vastaesimerkit, päätös ja avoimet kysymykset. Säilytä myös kielteiset tulokset.
