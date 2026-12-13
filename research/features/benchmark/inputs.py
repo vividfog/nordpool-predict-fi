@@ -22,8 +22,8 @@ SNAPSHOTS = {
 END = pd.Timestamp("2026-12-13T22:00Z")
 
 
-def snapshot(day, offline):
-    sha = SNAPSHOTS[day]
+def snapshot(day, offline, *, versions=SNAPSHOTS):
+    sha = versions[day]
     path = CACHE / (sha + ".csv")
     if not path.exists():
         if offline:

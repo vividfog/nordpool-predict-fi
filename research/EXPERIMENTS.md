@@ -9,6 +9,8 @@
 - [F004a · Ruotsin ydinvoima](features/F004/README.md) (valmis). Viimeisen tuotantotason jatkaminen, MAE 5,718 → 5,739. Ei tuotantoon. F004b odottaa varmennettua seisokkiaineistoa.
 - [F005 · Suomen kulutus](features/F005/README.md) (valmis). MAE 5,718 → 5,686. Hyöty hävisi ilman yhtä ajoa, ≥15 sentin osumat 63 → 57. Ei tuotantoon.
 - [F006a–c · Ruotsin yhdistelmät](features/F006/README.md) (valmis). Mikään ei voittanut F002:n koko otoksen MAE:ta. F006a pienensi huippuvirhettä ja lisäsi vääriä hälytyksiä. Ei tuotantoon.
+- [F007 · Hälytysrajat](features/F007/README.md) (valmis torstailähdöillä). F002 sai pienimmän MAE:n kummallakin jaksolla. Siirretyt rajat ylittivät budjetit. Ei tuotantoon.
+- [H002 · Hintaparvet](hilbert/H002/README.md) (valmis). Sunnuntain lähin verrokki osui hyvin, mutta yhden päivän poisto käänsi iltojen järjestyksen. Ei automaattista hintakorjausta.
 
 ## Tapaus 13.12.2026
 
@@ -21,12 +23,12 @@ Suomen julkaistu vuorokausihinta keskimäärin 12,81 snt/kWh. [Ennen julkaisua t
 3. [F004a](features/F004/README.md) valmis. F004b (suunniteltu). Testaa Ruotsin ennakolta tiedossa oleva ydinvoiman saatavuus. Säilytä ilmoitusten versiot.
 4. [F005](features/F005/README.md) (valmis). Suomen kulutus ja lämmitystarve.
 5. [F006a–c](features/F006/README.md) (valmis). Lämpötilat, eteläiset tuulipisteet ja ydinvoimatuotanto.
-6. **F007 (seuraava).** Vertaa piikkien tunnistusta samalla väärien hälytysten määrällä. Käytä eri viikonpäivien lähtöjä ja erota kynnysten valinta arvioinnista.
+6. [F007](features/F007/README.md) (valmis torstailähdöillä). Uusinta eri lähtöpäivillä odottaa aineistoa.
+7. **F008 (seuraava).** Poista muuttujia ryhmä kerrallaan ja vertaa F002:een.
 
 ## Muut avoimet kokeet
 
 - F003. Sovita kulutus ja tuuli erikseen. Tarkista virheiden kumoutuminen.
-- F008. Poista tarpeettomat muuttujat yksi ryhmä kerrallaan.
 - F009. Mittaa Jetsonilla kokonaisaika ja muistihuippu. Tavoite alle 120 sekuntia lisäaikaa ilman uutta XGBoost-koulutusta.
 - F010. Vertaa naapureiden hintahajontaa ja harvinaisten parvien erottuvuutta ennen ja jälkeen lisäysten.
 
