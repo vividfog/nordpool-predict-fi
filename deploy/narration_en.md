@@ -1,19 +1,19 @@
-*In Sähkövatkain's forecast, prices plunge after Monday as wind power strengthens, making Saturday the cheapest day.*
+*The week begins with high spot power prices, but wind power and warming weather toward the end bring prices down to affordable levels.*
 
-The forecast has been updated on Sunday at 11:56.
+The forecast was updated on Sunday at 14:57.
 
-|   | average<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | average<br>temperature<br>°C |
+|  | average<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | average<br>temperature<br>°C |
 |:-------------|:----------------:|:----------------:|:-------------:|:-------------:|
-| **Monday** | 19.1 | 11.5 – 28.3 | 511 – 2894 | −4.8 |
-| **Tuesday** | 13.8 | 10.0 – 18.5 | 519 – 5039 | −5.5 |
-| **Wednesday** | 10.2 | 5.3 – 16.0 | 2844 – 5140 | −3.7 |
-| **Thursday** | 6.5 | 3.4 – 11.6 | 2640 – 5415 | −2.3 |
-| **Friday** | 4.7 | 1.1 – 9.5 | 3580 – 5766 | −0.5 |
-| **Saturday** | 3.0 | 0.7 – 4.8 | 3579 – 5357 | 0.9 |
-| **Sunday** | 6.7 | 2.8 – 10.4 | 1792 – 4718 | 1.7 |
+| **Monday** | 28.1 | 12.6 – 45.3 | 509 – 2930 | −4.8 |
+| **Tuesday** | 15.3 | 9.0 – 20.7 | 520 – 5066 | −5.5 |
+| **Wednesday** | 10.6 | 7.7 – 15.7 | 2924 – 4662 | −3.7 |
+| **Thursday** | 11.3 | 7.5 – 16.4 | 2334 – 4003 | −2.3 |
+| **Friday** | 5.6 | 1.1 – 10.2 | 2850 – 5865 | −0.5 |
+| **Saturday** | 3.1 | 1.0 – 5.0 | 3465 – 5494 | 0.9 |
+| **Sunday** | 7.6 | 3.0 – 11.6 | 1820 – 4762 | 1.7 |
 
-The forecast period starts with an expensive **Monday**, when the average price rises to 19.1 cents. The daily maximum of 28.3 cents falls in the evening, when there is also a price spike risk between 6 and 8 p.m. The high price is driven by weak wind power, averaging below 1,800 megawatts and dropping to just 511 megawatts at its lowest. **On Tuesday** the price falls but still remains at an average of 13.8 cents. Wind power strengthens, yet the daily minimum output stays below 600 megawatts, keeping the maximum price at 18.5 cents. Tuesday's hard frost (−5.5 °C) adds slightly to demand.
+**Monday** stands out as an extremely expensive day during the forecast period. The average price is expected to be 28.1 cents per kilowatt-hour, and the price peaks at 45.3 cents in the afternoon. Weak wind power explains the surge: the daily average production stays at around 1,800 megawatts, and the minimum wind power output is only 509 megawatts. This low minimum clearly drives up the maximum price.
 
-**From Wednesday** onward, the price drops rapidly. Wind power is strong throughout the rest of the period, averaging over 3,500 megawatts, which pushes prices down. **On Thursday** the average price is 6.5 cents, **on Friday** 4.7 cents, and **on Saturday** just 3.0 cents. Saturday is the cheapest day of the period, with prices staying below five cents all day long. **On Sunday** wind power weakens and the average price rises to 6.7 cents.
+**Tuesday** remains expensive, even though wind power is on average abundant. The average price is 15.3 cents, and the high price level is sustained by severe frost: the average temperature is −5.5 degrees. Wind power fluctuates greatly, but it is not enough to offset the demand pressure from the cold. Toward the end of the week, prices fall. **Friday** and **Saturday** are affordable, and Saturday's average price drops to 3.1 cents thanks to abundant wind power. On **Sunday**, prices turn upward again, and the average price settles at 7.6 cents as wind power weakens.
 
-*Sähkövatkain-Qwen3.8-27B forecasts.* ⚡
+*Sähkövatkain-Qwen3.8-27B crunched the frosty week's numbers.* 🌡️
