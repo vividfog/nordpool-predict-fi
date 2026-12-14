@@ -1,19 +1,19 @@
-_Ennustejaksolla sähkön hinta vaihtelee voimakkaasti. Perjantaina hinta nousee jopa 30 senttiin, viikonloppuna hinnat painuvat alle viiden sentin, ja maanantai kääntyy uudelleen kalliimmaksi._
+*Ennustejakson kallein päivä on perjantai, jolloin pörssisähkön hinta voi nousta jopa 27,6 senttiin, mutta lauantai ja sunnuntai ovat selvästi edullisempia.*
 
-Ennuste on päivitetty maanantaina klo 11:56.
+Ennuste on päivitetty maanantaina klo 14:56.
 
-|  | keski-<br>hinta<br>¢/kWh | min – max<br>¢/kWh | tuulivoima<br>min – max<br>MW | keski-<br>lämpötila<br>°C |
-|:-------------|:----------------:|:----------------:|:-------------:|:-------------:|
-| **tiistai** | 15,0 | 11,7 – 20,4 | 700 – 5267 | –5,5 |
-| **keskiviikko** | 9,6 | 6,4 – 13,4 | 2807 – 5741 | –3,7 |
-| **torstai** | 11,5 | 6,8 – 16,8 | 2141 – 4032 | –2,3 |
-| **perjantai** | 17,4 | 8,4 – 29,9 | 420 – 3294 | –0,5 |
-| **lauantai** | 6,0 | 3,6 – 8,3 | 1519 – 3903 | 0,9 |
-| **sunnuntai** | 4,8 | 2,4 – 8,9 | 2422 – 4239 | 1,7 |
-| **maanantai** | 13,2 | 3,3 – 20,3 | 1847 – 3044 | 0,9 |
+|           | keski-<br>hinta<br>¢/kWh | min – max<br>¢/kWh | tuulivoima<br>min – max<br>MW | keski-<br>lämpötila<br>°C |
+|:----------|:------------------------:|:-------------------:|:-----------------------------:|:--------------------------:|
+| **tiistai**   | 11,4                    | 6,1 – 19,0          | 624 – 5284                    | –5,5                      |
+| **keskiviikko** | 9,0                     | 5,9 – 12,8          | 2830 – 5659                   | –3,7                      |
+| **torstai**   | 12,3                    | 8,1 – 16,2          | 2134 – 3570                   | –2,3                      |
+| **perjantai** | 15,1                    | 5,4 – 27,6          | 508 – 3170                    | –0,5                      |
+| **lauantai**  | 5,7                     | 3,8 – 10,1          | 2239 – 4519                   | 0,9                       |
+| **sunnuntai** | 5,3                     | 2,8 – 7,8           | 2130 – 3923                   | 1,7                       |
+| **maanantai** | 12,9                    | 3,4 – 19,9          | 1874 – 3064                   | 0,9                       |
 
-Ennustejakson selkeä hintapiikki ajoittuu **perjantaille**, jonka odotettu keskihinta kohoaa 17,4 senttiin kilowattitunnilta. Päivän sisällä hinta nousee iltapäivällä jopa 29,9 senttiin, ja hintapiikkiriski on olemassa kello 10–12. Taustalla on tuulivoiman jyrkkä romahtaminen: päivän minimituotanto jää vain 420 megawattiin, mikä selittää poikkeuksellisen korkeaa maksimihintaa.
+Ennustejakso jakautuu kahtia. **Perjantai** erottuu selvästi korkeimmalla keskihinnalla, 15,1 senttiä, ja maksimihinta kipuaa 27,6 senttiin. Päivälle on ennustettu hintapiikkiriski kello 9–11. Taustalla on tuulivoiman heikko tuotanto, jonka minimi jää vain 508 megawattiin. **Tiistaina** ja **maanantaina** maksimihinnat nousevat yli 19 sentin, ja molempina päivinä tuulivoiman minimituotanto on alle 2 000 megawatin. Tiistain kohdalla hintaa nostaa lisäksi kova pakkanen, joka painaa keskilämpötilan –5,5 asteeseen.
 
-**Tiistai** on toinen kallis päivä 15,0 sentin keskihinnalla. Hintatasoa selittää kireä pakkanen, keskilämpötilan ollessa –5,5 astetta. **Keskiviikko** ja **torstai** liikkuvat tavanomaisissa lukemissa. Viikonloppua kohti hinnat painuvat selvästi. **Lauantaina** keskihinta asettuu kuuteen senttiin ja **sunnuntaina** vain 4,8 senttiin. Sunnuntain vastaisena yönä sähkö on erittäin edullista, ja alin tuntihinta painuu 2,4 senttiin. **Ensi maanantai** kääntyy jälleen kalliimmaksi 13,2 sentin keskihinnalla, kun tuulivoiman keskituotanto laskee 2 303 megawattiin.
+**Lauantai** ja **sunnuntai** ovat jakson edullisimmat päivät. Sunnuntain keskihinta on vain 5,3 senttiä, ja hinta pysyttelee koko päivän alle kahdeksassa sentissä. Lauantaina tuulivoimaa on tarjolla runsaasti, keskimäärin yli 3 300 megawattia, mikä painaa hintoja alas. **Keskiviikko** ja **torstai** asettuvat hinnaltaan välimaastoon, eikä niiden osalta ole poikkeuksellisia tuulivoima- tai lämpötilatekijöitä.
 
-*Sähkövatkain-Qwen3.8-27B luki tuulen suuntaan.* 🌬️
+*Sähkövatkain-Qwen3.8-27B tuulisti ennusteen.* 🌬️

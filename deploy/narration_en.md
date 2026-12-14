@@ -1,19 +1,19 @@
-_During the forecast period, electricity prices fluctuate significantly. On Friday, prices rise to as much as 30 cents, over the weekend they drop below five cents, and Monday turns more expensive again._
+*The most expensive day of the forecast period is Friday, when market electricity prices can climb to as high as 27.6 cents, while Saturday and Sunday are noticeably cheaper.*
 
-The forecast has been updated on Monday at 11:56.
+The forecast has been updated on Monday at 14:56.
 
-|  | average<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | average<br>temperature<br>°C |
-|:-------------|:----------------:|:----------------:|:-------------:|:-------------:|
-| **Tuesday** | 15.0 | 11.7 – 20.4 | 700 – 5267 | –5.5 |
-| **Wednesday** | 9.6 | 6.4 – 13.4 | 2807 – 5741 | –3.7 |
-| **Thursday** | 11.5 | 6.8 – 16.8 | 2141 – 4032 | –2.3 |
-| **Friday** | 17.4 | 8.4 – 29.9 | 420 – 3294 | –0.5 |
-| **Saturday** | 6.0 | 3.6 – 8.3 | 1519 – 3903 | 0.9 |
-| **Sunday** | 4.8 | 2.4 – 8.9 | 2422 – 4239 | 1.7 |
-| **Monday** | 13.2 | 3.3 – 20.3 | 1847 – 3044 | 0.9 |
+|           | avg.<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | avg. temp.<br>°C |
+|:----------|:----------------------:|:------------------:|:----------------------------:|:----------------:|
+| **Tuesday**    | 11.4                  | 6.1 – 19.0         | 624 – 5284                   | –5.5             |
+| **Wednesday**  | 9.0                   | 5.9 – 12.8         | 2830 – 5659                  | –3.7             |
+| **Thursday**   | 12.3                  | 8.1 – 16.2         | 2134 – 3570                  | –2.3             |
+| **Friday**     | 15.1                  | 5.4 – 27.6         | 508 – 3170                   | –0.5             |
+| **Saturday**   | 5.7                   | 3.8 – 10.1         | 2239 – 4519                  | 0.9              |
+| **Sunday**     | 5.3                   | 2.8 – 7.8          | 2130 – 3923                  | 1.7              |
+| **Monday**     | 12.9                  | 3.4 – 19.9         | 1874 – 3064                  | 0.9              |
 
-The clear price spike of the forecast period falls on **Friday**, with an expected average price of 17.4 cents per kilowatt-hour. Within the day, the price rises to as much as 29.9 cents in the afternoon, and a price spike risk exists between 10 and 12. Behind this is a sharp collapse in wind power: the daily minimum production remains at just 420 megawatts, which explains the exceptionally high maximum price.
+The forecast period splits into two. **Friday** stands out with the highest average price, 15.1 cents, and the maximum price climbs to 27.6 cents. A price spike risk is forecast for the day between 9 and 11 o'clock. The reason is weak wind power production, with the minimum dropping to only 508 megawatts. On **Tuesday** and **Monday**, maximum prices rise above 19 cents, and on both days the minimum wind power production is below 2,000 megawatts. On Tuesday, severe frost also raises prices, pushing the average temperature down to –5.5 degrees.
 
-**Tuesday** is the other expensive day, with an average price of 15.0 cents. The price level is explained by the hard frost, with the average temperature at –5.5 degrees. **Wednesday** and **Thursday** move within ordinary figures. Heading towards the weekend, prices drop clearly. On **Saturday**, the average price settles at six cents, and on **Sunday** only 4.8 cents. During the night before Sunday, electricity is very cheap, and the lowest hourly price drops to 2.4 cents. **Next Monday** turns more expensive again with an average price of 13.2 cents, as the average wind power production falls to 2,303 megawatts.
+**Saturday** and **Sunday** are the cheapest days of the period. Sunday's average price is just 5.3 cents, and the price stays below eight cents all day. On Saturday, wind power is abundant, averaging over 3,300 megawatts, which pushes prices down. **Wednesday** and **Thursday** fall in between in terms of price, with no exceptional wind power or temperature factors.
 
-*Sähkövatkain-Qwen3.8-27B read the wind direction.* 🌬️
+*Numbers were interpreted today by Sähkövatkain-Qwen3.8-27B.* 💡
