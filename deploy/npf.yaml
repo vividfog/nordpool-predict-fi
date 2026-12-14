@@ -74,7 +74,7 @@ series:
     stroke_width: 0
     data_generator: |
       return entity.attributes.raw_tomorrow.map((entry) => {
-        return [new Date(entry.start), entry.value*125.5];
+        return [new Date(entry.start).getTime(), entry.value*125.5];
       });
     color: limegreen
     color_threshold:
