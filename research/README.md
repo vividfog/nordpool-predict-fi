@@ -14,6 +14,7 @@ Kaksi kysymystä ohjaa työtä. Mitkä olosuhteet ovat aiemmin johtaneet tiettyy
 - [F010 · Hintaparvien erottuvuus](features/F010/README.md) (valmis). F006a löysi oikean luokan kolmen parhaan joukkoon 1 073/1 336 kertaa. Testaa laajennustarvetta epävarmuuden mittarina.
 - [F011 · XGBoostin virheväli](features/F011/README.md) (valmis). 2 171 tuntia, H100 heikensi pisteytystä 0,44 %. Ei tuotantoon.
 - [H002 · Hintaparvet](hilbert/H002/README.md) (valmis). Sunnuntain lähin verrokki osui hyvin, mutta yhden päivän poisto käänsi iltojen järjestyksen. Ei automaattista hintakorjausta.
+- [H003 · Hintahypoteesien sokkokoe](hilbert/H003/README.md) (valmis). Lukittu arvio 18 snt/kWh alitti valitun piikin vähintään 12 sentillä. Ei tuotantoon.
 - [Ohje tutkimuksen jatkajalle](AGENTS.md) määrittelee kansiot, kokeiden kirjaamisen ja arvioinnin.
 - [Koeloki ja jatkosuunnitelma](EXPERIMENTS.md) erottaa toteutuneet kokeet avoimista hypoteeseista.
 
