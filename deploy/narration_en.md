@@ -1,21 +1,21 @@
-*Thursday's average price climbs to 18 cents due to weak wind power, but abundant production on Saturday pushes the price below four cents.*
+*Thursday's price spike climbs above 30 cents, while Saturday remains the cheapest day of the forecast period thanks to abundant wind power.*
 
-A production shortfall is underway at the Loviisa 2 nuclear plant. Availability is 50.4 percent of the rated output of 496 megawatts, meaning 250 megawatts are available. The shortfall began on 16 December at 07:00 and is expected to end the same day at 18:00.
+Loviisa 2's production shortfall began on Wednesday, December 16, at 07:00 and is expected to end on the same day at 18:00. The unit's availability is approximately 50 percent.
 
-The forecast was updated on Wednesday at 08:56.
+The forecast was updated on Wednesday at 11:56.
 
-|           | avg. price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | avg. temperature<br>°C |
-|:----------|:----------------:|:------------------:|:-----------------------------:|:------------------------:|
-| **Thursday**   | 18.3            | 10.3 – 32.6       | 443 – 2 325                  | −2.3                     |
-| **Friday**     | 13.0            | 4.9 – 19.0        | 699 – 3 078                  | −0.5                     |
-| **Saturday**   | 3.8             | 1.9 – 6.1         | 3 106 – 4 897                | 0.9                      |
-| **Sunday**     | 7.7             | 3.7 – 12.7        | 1 262 – 3 559                | 1.7                      |
-| **Monday**     | 8.9             | 4.2 – 13.4        | 1 575 – 4 073                | 0.9                      |
-| **Tuesday**    | 12.0            | 4.9 – 16.7        | 1 374 – 3 425                | 0.5                      |
-| **Wednesday**  | 8.8             | 3.3 – 13.8        | 1 390 – 3 381                | 1.0                      |
+|           | avg<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | avg<br>temp<br>°C |
+|:----------|:----------------:|:----------------:|:-------------:|:-------------:|
+| **Thursday**  | 17.5 | 10.3 – 33.4 | 425 – 1977 | -2.3 |
+| **Friday** | 13.2 | 3.8 – 19.4 | 600 – 3718 | -0.5 |
+| **Saturday**  | 3.6 | 1.6 – 5.4 | 3110 – 4862 | 0.9 |
+| **Sunday** | 7.7 | 3.7 – 12.0 | 1352 – 3450 | 1.7 |
+| **Monday** | 9.2 | 4.4 – 13.5 | 1443 – 3874 | 0.9 |
+| **Tuesday**   | 12.1 | 5.1 – 16.9 | 1355 – 3372 | 0.5 |
+| **Wednesday**| 8.7 | 3.2 – 13.6 | 1299 – 3490 | 1.0 |
 
-The forecast period begins with exceptionally high prices. **Thursday** stands out clearly from the rest: the average price is expected to rise to 18.3 cents, and in the afternoon the price could climb as high as 32.6 cents. Behind this is very weak wind power, with a daily average below 1,000 megawatts and a minimum of only 443 megawatts. This low minimum production explains Thursday's high peak prices. The risk of a price spike falls on Thursday at 18:00–20:00.
+On **Thursday**, electricity prices surge to exceptionally high levels. The expected average price is 17.5 cents per kilowatt-hour, and in the evening the price may climb as high as 33.4 cents. The risk of a price spike is concentrated between 17:00 and 19:00. The backdrop is very weak wind power production, which averages only 768 megawatts. Thursday evening is the most expensive time of the entire forecast period.
 
-**On Friday**, wind power begins to strengthen. **On Saturday**, production rises to an average of 3,853 megawatts, and the average electricity price drops to 3.8 cents. Saturday is the cheapest day of the forecast period, with prices ranging from 1.9 to 6.1 cents. **On Sunday**, the wind weakens, and the average price is 7.7 cents. **Monday's** average price is 8.9 cents. **On Tuesday**, wind power is weaker again, and the average price rises to 12.0 cents. **On Wednesday next**, the price settles at 8.8 cents, and the period ends with moderate figures.
+**Friday** brings stronger wind, and the average price drops to 13.2 cents, although individual hours still exceed 19 cents. **Saturday** is the cheapest day of the period: the average price falls to 3.6 cents, with prices ranging between 1.6 and 5.4 cents. Abundant wind power, averaging 3,726 megawatts, explains the low price level. **Sunday** and **Monday** prices settle around 7.7–9.2 cents. **Tuesday** sees prices rise to 12.1 cents, but **Wednesday** returns to 8.7 cents.
 
-*Sähkövatkain-Qwen3.8-27B read the numbers.* 🌬️
+*Numbers interpreted today by Sähkövatkain-Qwen3.8-27B.* ⚡
