@@ -1,19 +1,21 @@
-*The forecast period is split in two: Thursday is expensive due to low wind power, while Saturday and Sunday offer significantly cheaper electricity.*
+*Electricity prices will vary dramatically over the forecast period. Thursday will be the most expensive day, Saturday the cheapest. Wind power fluctuations explain the price differences.*
 
-The forecast has been updated on Tuesday at 20:56.
+A production shortfall is ongoing at the Loviisa 2 nuclear plant. The plant's availability is approximately 50 percent. The shortfall began on 16.12.2026 at 07:00 and is expected to end on the same day at 18:00.
 
-|  | avg. price<br>¢/kWh | min - max<br>¢/kWh | wind power<br>min - max<br>MW | avg. temp.<br>°C |
+The forecast was updated on Wednesday at 02:56.
+
+|  | avg. <br>price<br>¢/kWh | min - max<br>¢/kWh | wind power<br>min - max<br>MW | avg. <br>temperature<br>°C |
 |:-------------|:----------------:|:----------------:|:-------------:|:-------------:|
-| **Wednesday** | 9.7 | 6.2 - 13.9 | 2544 - 5492 | -3.7 |
-| **Thursday** | 17.5 | 10.8 - 28.5 | 498 - 2218 | -2.3 |
-| **Friday** | 12.9 | 4.7 - 19.8 | 1078 - 3192 | -0.5 |
-| **Saturday** | 2.8 | 0.4 - 4.3 | 2646 - 5150 | 0.9 |
-| **Sunday** | 5.9 | 2.6 - 9.7 | 2430 - 4162 | 1.7 |
-| **Monday** | 12.7 | 4.4 - 18.8 | 1558 - 2964 | 0.9 |
-| **Tuesday** | 14.5 | 9.8 - 18.6 | 1226 - 2216 | 0.5 |
+| **Thursday** | 18.0 | 11.0 - 31.7 | 390 - 2396 | -2.3 |
+| **Friday** | 13.6 | 4.4 - 19.9 | 621 - 3316 | -0.5 |
+| **Saturday** | 3.2 | 1.8 - 4.1 | 3191 - 5111 | 0.9 |
+| **Sunday** | 5.8 | 2.6 - 9.3 | 2380 - 4117 | 1.7 |
+| **Monday** | 12.8 | 4.5 - 19.0 | 1573 - 2936 | 0.9 |
+| **Tuesday** | 14.5 | 9.8 - 18.8 | 1171 - 2233 | 0.5 |
+| **Wednesday** | 13.8 | 8.3 - 18.8 | 993 - 1467 | 1.0 |
 
-The forecast period is split in two. **Thursday** stands out as the most expensive day, with the average price rising to 17.5 cents and individual hourly prices reaching 28.5 cents. Behind this is the collapse of wind power: production drops to only 498 megawatts during the day, which explains the high maximum price. The price spike risk is scheduled for Thursday between 17:00 and 19:00. **Wednesday**, **Friday**, **Monday** and **Tuesday** are also expensive in terms of average price, ranging from 9.7 to 14.5 cents.
+Price levels vary significantly across the forecast period. **Thursday** stands out clearly as the most expensive day, with an expected average price of 18.0 cents per kilowatt-hour and a peak hourly price of 31.7 cents. The risk of a price spike is concentrated in the afternoon between 17:00 and 19:00. This is driven by very weak wind power production, which drops to just 390 megawatts during the day.
 
-The weekend brings with it cheaper-than-usual electricity. **Saturday** is the cheapest day of the period: the average price drops to 2.8 cents, and the cheapest hours go as low as 0.4 cents. On **Sunday** the price remains moderate, with an average of 5.9 cents. On both days, wind power is plentiful, which partly pushes prices down. At the start of next week, prices return to a clearly higher level.
+**Saturday** is the most affordable day in the forecast period. The average price stays at 3.2 cents, and even the highest hourly price is only 4.1 cents. Strong wind power production, averaging over 4,100 megawatts, pushes prices down. **Sunday** prices remain affordable, although wind power weakens somewhat. **Monday**, **Tuesday**, and **Wednesday** settle at a clearly higher level, with average prices in the 12–15 cent range. Wind power production stays low on these days, averaging below 2,200 megawatts. A price spike risk is flagged for Wednesday morning between 8:00 and 10:00, but the day's average price will be slightly lower than Monday and Tuesday.
 
-*Interpreting the numbers today was Sähkövatkain-Qwen3.8-27B.* 🌬️
+*Forecast analyzed by Sähkövatkain-Qwen3.8-27B.* 🌬️
