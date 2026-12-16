@@ -1,23 +1,19 @@
-*Loviisa 2 nuclear power plant is experiencing a production deficit. It is expected to end on 16.12.2026 at 18:00, having started at 07:00.*
+*Sähkövatkain forecast: Saturday is the most affordable day of the period with an average price of 3.2 cents, but Thursday and the rest of the week will remain clearly higher.*
 
-The forecast was updated on Wednesday at 14:56.
+The forecast was updated on Wednesday at 20:56.
 
-|   | avg.<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | avg.<br>temperature<br>°C |
-|:-------------|:----------------:|:----------------:|:-------------:|:-------------:|
-| **Thursday** | 19,7 | 11,7 – 26,6 | 424 – 1946 | -2,3 |
-| **Friday** | 12,7 | 3,2 – 19,7 | 604 – 3748 | -0,5 |
-| **Saturday** | 3,5 | 2,1 – 5,6 | 3072 – 4993 | 0,9 |
-| **Sunday** | 7,6 | 3,5 – 12,1 | 1264 – 3618 | 1,7 |
-| **Monday** | 11,2 | 5,9 – 16,0 | 1383 – 3107 | 0,9 |
-| **Tuesday** | 14,3 | 8,9 – 18,2 | 935 – 1769 | 0,5 |
-| **Wednesday** | 9,5 | 4,3 – 14,0 | 1346 – 3399 | 1,1 |
+|           | avg.<br>price<br>¢/kWh | min - max<br>¢/kWh | wind power<br>min - max<br>MW | avg.<br>temp<br>°C |
+|:----------|:----------------:|:------------------:|:----------------------------:|:----------------:|
+| **Thursday**   | 19.7 | 11.7 - 26.6 | 489 - 1685 | -2.3 |
+| **Friday** | 13.1 | 3.6 - 18.9  | 602 - 3429 | -0.5 |
+| **Saturday**  | 3.2  | 0.5 - 5.1   | 3175 - 4846 | 0.9 |
+| **Sunday** | 7.2  | 1.4 - 12.9  | 1405 - 4428 | 1.7 |
+| **Monday** | 13.2 | 6.5 - 18.0  | 1656 - 2412 | 0.9 |
+| **Tuesday**   | 16.2 | 9.4 - 21.7  | 1156 - 1903 | 0.5 |
+| **Wednesday**| 16.0 | 10.3 - 21.7 | 958 - 1336  | 1.1 |
 
-**Thursday** is the most expensive day of the forecast period, with an expected average price of 19.7 cents per kilowatt-hour. This is due to extremely weak wind power, averaging only 773 megawatts. **Friday** remains costly at 12.7 cents on average, although prices begin to decline toward the evening. On **Saturday**, the situation changes completely as wind power strengthens to an average of 3,749 megawatts and the average price drops to an affordable 3.5 cents. On **Sunday**, the price rises modestly to 7.6 cents.
+The forecast period begins on **Thursday** with clearly higher electricity prices. Thursday's average price rises to 19.7 cents, with a maximum of 26.6 cents. The high price is driven by very weak wind power: the daily average generation drops to 767 megawatts, and at its lowest only 489 megawatts are produced. On **Friday**, prices fall but remain above normal at an average of 13.1 cents. Wind power is still low, averaging 2,075 megawatts. **Saturday** is the most affordable day of the period – the average price drops to 3.2 cents thanks to strong wind power. Saturday's average generation is 3,938 megawatts, and the lowest price reaches just 0.5 cents.
 
-**Monday** of the coming week will see an average price of 11.2 cents and **Tuesday** 14.3 cents, as wind power remains weak. **Wednesday** brings a slight recovery in wind power, bringing the average price down to 9.5 cents. No price spikes are expected during the forecast period. Temperatures hover around zero and do not significantly impact prices.
+On **Sunday**, the average price rises to 7.2 cents. **Monday** brings the price level back to 13.2 cents, and **Tuesday** already reaches 16.2 cents on average. Tuesday's average wind generation falls to 1,551 megawatts, which explains the increase. On **Wednesday**, the average price remains at 16.0 cents, and prices do not drop significantly with wind power averaging just 1,097 megawatts. In addition, Wednesday carries a risk of a price spike in the morning between 8 and 10 a.m. The most affordable hours of the forecast period fall on Saturday evening, when prices drop close to zero.
 
-*Sähkövatkain-Qwen3.8-27B interpreted the wind forecasts.* 🌬️
-
----
-
-*The forecast period begins with a very expensive Thursday, when wind power is extremely weak. Saturday brings a sharp drop as the wind strengthens. The following week settles at a normal price level.*
+*Interpreted by Sähkövatkain-Qwen3.8-27B.* 🌬️
