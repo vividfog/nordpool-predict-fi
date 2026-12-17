@@ -1,19 +1,21 @@
-*Sähkön hinta kääntyy jyrkkään nousuun loppuviikolla, kun tuulivoima hiipuu ja keskihinnat kohoavat yli 15 senttiin tiistaina ja keskiviikkona.*
+*Lauantai on ennustejakson edullisin päivä, mutta maanantain ja tiistain keskihinnat nousevat yli 11 sentin. Pyhäpäivä torstaina tuo helpotusta.*
 
-Ennuste on päivitetty torstaina klo 14:56.
+Ennuste on päivitetty torstaina klo 20:56.
 
-|           | keski-<br>hinta<br>¢/kWh | min - max<br>¢/kWh | tuulivoima<br>min - max<br>MW | keski-<br>lämpötila<br>°C |
-|:----------|:----------------:|:----------------:|:----------------:|:----------------:|
-| **perjantai**  | 8,5              | 3,4 – 13,6       | 607 – 3960       | −0,5             |
-| **lauantai**   | 2,9              | 1,9 – 5,3        | 3065 – 4220      | 0,9              |
-| **sunnuntai**  | 7,8              | 3,3 – 13,8       | 1220 – 2964      | 1,7              |
-| **maanantai**  | 11,3             | 5,8 – 16,5       | 1540 – 2799      | 0,9              |
-| **tiistai**    | 15,7             | 8,6 – 21,1       | 1171 – 1967      | 0,5              |
-| **keskiviikko**| 15,2             | 9,0 – 23,1       | 820 – 1611       | 1,1              |
-| **torstai**    | 10,0             | 5,1 – 16,0       | 833 – 3180       | −0,1             |
+|  | keski-<br>hinta<br>¢/kWh | min - max<br>¢/kWh | tuulivoima<br>min - max<br>MW | keski-<br>lämpötila<br>°C |
+|:-------------|:----------------:|:----------------:|:-------------:|:-------------:|
+| **perjantai** | 8,5 | 3,4 - 13,6 | 622 - 4174 | -0,5 |
+| **lauantai** | 2,8 | 1,6 - 4,2 | 2945 - 4253 | 0,9 |
+| **sunnuntai** | 7,0 | 3,5 - 11,4 | 1701 - 2798 | 1,7 |
+| **maanantai** | 11,6 | 4,9 - 17,8 | 1797 - 2902 | 0,9 |
+| **tiistai** | 14,1 | 8,3 - 19,6 | 1197 - 2654 | 0,5 |
+| **keskiviikko** | 12,9 | 5,3 - 17,9 | 1032 - 1874 | 1,1 |
+| **torstai** | 5,5 | 1,8 - 11,4 | 2086 - 4240 | -0,1 |
 
-Ennustejakso käynnistyy **perjantaina** maltillisella hintatasolla, ja **lauantai** on selvästi edullisin päivä. Lauantain keskihinta jää alle kolmen sentin, ja tuulivoimaa on tarjolla runsaasti, keskimäärin lähes 3 900 megawattia. Sunnuntain hinta kohoaa noin seitsemään senttiin, mutta pysyy vielä kohtuullisena.
+Ennustejakso alkaa **perjantaina** melko tavanomaisella hintatasolla, mutta **lauantaina** pörssisähkön hinta painuu erittäin edulliseksi. Lauantain keskihinta on vain 2,8 senttiä kilowattitunnilta, ja päivän kalleimmatkin tunnit jäävät alle 4,2 senttiin. Taustalla on voimakas tuulivoiman tuotanto, joka nousee keskimäärin lähes 3 900 megawattiin.
 
-**Maanantaista** alkaen hintaodotukset nousevat jyrkemmin. **Tiistai** ja **keskiviikko** ovat jakson kalleimmat päivät, ja niiden keskihinnat kipuavat yli 15 senttiin. Keskiviikon maksimihinta kipuaa 23,1 senttiin. Molempina päivinä tuulivoiman minimituotanto jää alle 1 200 megawatin, mikä selittää osaltaan korkeita tuntihintoja. Keskiviikolle on merkitty hintapiikkiriski kello 16–18. **Torstai** on pyhäpäivä, ja keskihinta painuu 10 senttiin, mutta aamuun kello 7–9 sisältyy edelleen hintapiikkiriski.
+**Sunnuntain** hinta kääntyy nousuun, ja ensi viikon alussa hinta nousee selvästi. **Maanantaina** keskihinta kipuaa 11,6 senttiin, ja **tiistai** on ennustejakson kallein päivä 14,1 sentin keskihinnalla. Tiistain maksimihinta kohoaa 19,6 senttiin, ja hinta pysyttelee kireänä lähes koko päivän. Kalleuden taustalla on tuulivoiman heikkeneminen: tuotanto jää tiistaina keskimäärin alle 1 900 megawatin, ja päivän minimissään tuulivoimaa on vain 1 197 megawattia. Tämä selittää päivän korkeita tuntihintoja. **Keskiviikkona** hinta laskee hieman, mutta pysyy yhä korkeahkona 12,9 sentin keskihinnalla, kun tuulivoima on edelleen heikkoa.
 
-*Sähkövatkain-Qwen3.8-27B seuloi sähkölukemat.* 🌬️
+**Torstai** on pyhäpäivä, ja sähkön kysyntä jää arkipäiviä matalammaksi. Tuulivoima voimistuu keskimäärin yli 3 000 megawattiin, mikä painaa torstain keskihinnan 5,5 senttiin. Jakson edullisimmat tunnit osuvat lauantain vastaiselle yölle, jolloin hinta laskee 1,6 senttiin, sekä torstain vastaiselle yölle, jolloin hinta käväisee 1,8 sentissä. Kalleimmat tunnit löytyvät tiistailta, jolloin illalla hinta nousee yli 19 senttiin.
+
+*Sähkövatkain-Qwen3.8-27B raportoi pörssisähkön liikkeistä.* ⚡
