@@ -1,19 +1,19 @@
-*Ennustejakso on kaksijakoinen: lauantaina sähkö on edullista runsaan tuulivoiman ansiosta, mutta tiistai ja keskiviikko ovat kalliita tuulivoiman vähyyden vuoksi.*
+*Sähkön hintaennuste vaihtelee 3,7 sentistä 16,4 senttiin; lauantai on edullisin ja tiistai sekä keskiviikko kalleimmat. Torstai on pyhäpäivä.*
 
-Ennuste on päivitetty torstaina klo 08:57.
+Ennuste on päivitetty torstaina klo 11:56.
 
-|  | keski-<br>hinta<br>¢/kWh | min – max<br>¢/kWh | tuulivoima<br>min – max<br>MW | keski-<br>lämpötila<br>°C |
-|:---|:---:|:---:|:---:|:---:|
-| **perjantai** | 11,1 | 3,2 – 17,4 | 547 – 4032 | −0,5 |
-| **lauantai** | 3,2 | 1,7 – 5,4 | 3596 – 4327 | 0,9 |
-| **sunnuntai** | 8,0 | 3,7 – 13,4 | 1209 – 3470 | 1,7 |
-| **maanantai** | 11,6 | 6,5 – 16,8 | 1616 – 2802 | 0,9 |
-| **tiistai** | 16,0 | 8,7 – 21,2 | 1179 – 2083 | 0,5 |
-| **keskiviikko** | 15,8 | 10,2 – 21,6 | 874 – 1625 | 1,1 |
-| **torstai** | 11,0 | 8,1 – 18,9 | 695 – 3689 | 0,2 |
+|             | keski-<br>hinta<br>¢/kWh | min - max<br>¢/kWh | tuulivoima<br>min - max<br>MW | keski-<br>lämpötila<br>°C |
+|:------------|:-----------------------:|:------------------:|:----------------------------:|:-------------------------:|
+| **perjantai**   |        11,3             |    3,1 – 17,9      |        587 – 3943            |          -0,5             |
+| **lauantai**    |         3,7             |    2,8 – 6,1       |       2931 – 4218            |           0,9             |
+| **sunnuntai**   |         8,3             |    4,1 – 14,2      |       1257 – 2826            |           1,7             |
+| **maanantai**   |        11,9             |    6,1 – 17,7      |       1699 – 2767            |           0,9             |
+| **tiistai**     |        16,4             |    8,8 – 21,9      |       1182 – 1964            |           0,5             |
+| **keskiviikko** |        15,7             |   10,0 – 22,0      |        916 – 1672            |           1,1             |
+| **torstai**     |        10,7             |    5,4 – 17,7      |        782 – 3321            |          -0,1             |
 
-Ennustejakso on kaksijakoinen. **Perjantaina** keskihinta on 11,1 senttiä, ja hinta vaihtelee 3,2–17,4 sentin välillä. Tuulivoiman tuotanto on aamuyöllä hyvin alhaalla, mikä nostaa päivän maksimihintaa. **Lauantai** on jakson edullisin päivä: keskihinta jää 3,2 senttiin tuulivoiman ollessa runsasta, keskimäärin yli 4 000 megawattia. **Sunnuntaista** alkaen hinnat nousevat, ja **tiistai** ja **keskiviikko** ovat hyvin kalliita, keskihintoineen 16,0 ja 15,8 senttiä. Syynä on tuulivoiman vähäisyys. Keskiviikon tuulivoiman keskiarvo on 1 255 megawattia, ja minimituotanto painuu 874 megawattiin, mikä selittää päivän 21,6 sentin maksimihintaa.
+Ennustejakso alkaa **perjantaista**, jolloin keskihinta on 11,3 senttiä ja hinta vaihtelee 3,1 ja 17,9 sentin välillä. **Lauantai** on poikkeuksellisen edullinen: keskihinta jää 3,7 senttiin tuulivoiman ollessa runsasta. **Sunnuntain** keskihinta nousee 8,3 senttiin. Ensi viikon alussa hinnat kohoavat: **maanantaina** keskihinta on 11,9 senttiä, **tiistaina** 16,4 senttiä ja **keskiviikkona** 15,7 senttiä. Keskiviikon maksimihinta kohoaa 22,0 senttiin. **Torstai** on pyhäpäivä, mikä voi vähentää kysyntää ja painaa keskihinnan 10,7 senttiin.
 
-Edullisinta sähkö on lauantaina, jolloin hinta pysyy koko päivän alle 6 sentissä. Kalleimmat tunnit osuvat tiistaille ja keskiviikolle, jolloin hinta kohoaa yli 20 sentin. **Keskiviikkona** on hintapiikkiriski kello 17–19. **Torstai** on pyhäpäivä, mikä pitää keskihinnan 11,0 sentissä tuulivoiman ollessa edelleen vähäistä. Torstaina hintapiikkiriski ajoittuu aamulle kello 7–9. Yksittäiset halvimmat tunnit löytyvät lauantain vastaiselta yöltä, jolloin hinta laskee 1,7 senttiin.
+Lauantain matalaa hintatasoa selittää tuulivoiman keskituotanto, joka nousee yli 3 800 megawatin. Tiistai ja keskiviikko ovat ennustejakson kalleimmat päivät, ja hintoja nostaa heikko tuulivoima, jonka keskituotanto jää noin 1 300–1 500 megawattiin. Keskiviikkona hintapiikin riski on kello 17–19, jolloin hinta voi ylittää 22 senttiä. Torstaina piikkiriski ajoittuu aamutunneille kello 7–9.
 
-*Sähkövatkain-Qwen3.8-27B puhalsi luvut.* 🌬️
+*Sähkövatkain-Qwen3.8-27B:n hintanäkymät.* 🔮

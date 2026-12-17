@@ -1,19 +1,19 @@
-*The forecast period is two-part: electricity is cheap on Saturday thanks to abundant wind power, but Tuesday and Wednesday are expensive due to low wind output.*
+*The electricity price forecast ranges from 3.7 to 16.4 cents; Saturday is the cheapest and Tuesday and Wednesday are the most expensive. Thursday is a public holiday.*
 
-The forecast has been updated on Thursday at 08:57.
+The forecast was updated on Thursday at 11:56.
 
-|  | avg.<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | avg.<br>temperature<br>°C |
-|:---|:---:|:---:|:---:|:---:|
-| **Friday** | 11.1 | 3.2 – 17.4 | 547 – 4032 | −0.5 |
-| **Saturday** | 3.2 | 1.7 – 5.4 | 3596 – 4327 | 0.9 |
-| **Sunday** | 8.0 | 3.7 – 13.4 | 1209 – 3470 | 1.7 |
-| **Monday** | 11.6 | 6.5 – 16.8 | 1616 – 2802 | 0.9 |
-| **Tuesday** | 16.0 | 8.7 – 21.2 | 1179 – 2083 | 0.5 |
-| **Wednesday** | 15.8 | 10.2 – 21.6 | 874 – 1625 | 1.1 |
-| **Thursday** | 11.0 | 8.1 – 18.9 | 695 – 3689 | 0.2 |
+|             | avg. price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | avg.<br>temperature<br>°C |
+|:------------|:------------------:|:------------------:|:----------------------------:|:-------------------------:|
+| **Friday**    |       11.3         |   3.1 – 17.9       |        587 – 3943            |          -0.5             |
+| **Saturday**  |        3.7         |   2.8 – 6.1        |       2931 – 4218            |           0.9             |
+| **Sunday**    |        8.3         |   4.1 – 14.2       |       1257 – 2826            |           1.7             |
+| **Monday**    |       11.9         |   6.1 – 17.7       |       1699 – 2767            |           0.9             |
+| **Tuesday**   |       16.4         |   8.8 – 21.9       |       1182 – 1964            |           0.5             |
+| **Wednesday** |       15.7         |  10.0 – 22.0       |        916 – 1672            |           1.1             |
+| **Thursday**  |       10.7         |   5.4 – 17.7       |        782 – 3321            |          -0.1             |
 
-The forecast period is two-part. On **Friday**, the average price is 11.1 cents, with prices ranging between 3.2 and 17.4 cents. Wind power output is very low in the early morning, which pushes the day's maximum price up. **Saturday** is the cheapest day of the period: the average price drops to 3.2 cents, as wind power is plentiful, averaging over 4,000 megawatts. From **Sunday** onwards, prices rise, and **Tuesday** and **Wednesday** are very expensive, with average prices of 16.0 and 15.8 cents. The reason is low wind output. Wednesday's average wind power is 1,255 megawatts, and the minimum output drops to 874 megawatts, which explains the day's 21.6-cent maximum price.
+The forecast period begins on **Friday**, with an average price of 11.3 cents and prices ranging between 3.1 and 17.9 cents. **Saturday** is exceptionally affordable: the average price drops to 3.7 cents as wind power is plentiful. **Sunday's** average price rises to 8.3 cents. At the start of next week, prices climb: on **Monday** the average is 11.9 cents, on **Tuesday** 16.4 cents, and on **Wednesday** 15.7 cents. Wednesday's maximum price reaches 22.0 cents. **Thursday** is a public holiday, which may reduce demand and push the average price down to 10.7 cents.
 
-The cheapest electricity is on Saturday, when the price stays below 6 cents all day. The most expensive hours fall on Tuesday and Wednesday, when the price climbs above 20 cents. **Wednesday** carries a price spike risk between 5 and 7 p.m. **Thursday** is a public holiday, which keeps the average price at 11.0 cents despite wind power still being scarce. On Thursday, the price spike risk is in the morning between 7 and 9 a.m. The single cheapest hours are found on the night before Saturday, when the price drops to 1.7 cents.
+Saturday's low price level is explained by average wind power production exceeding 3,800 megawatts. Tuesday and Wednesday are the most expensive days of the forecast period, and weak wind power, with an average production of around 1,300–1,500 megawatts, pushes prices higher. On Wednesday, there is a risk of a price spike between 5 p.m. and 7 p.m., when prices may exceed 22 cents. On Thursday, the spike risk is in the morning hours between 7 a.m. and 9 a.m.
 
-*Sähkövatkain-Qwen3.8-27B blew the numbers out.* 🌬️
+*Price outlook by Sähkövatkain-Qwen3.8-27B.* 🔮
