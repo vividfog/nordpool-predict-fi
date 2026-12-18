@@ -1,19 +1,19 @@
-*The forecast period sees prices rise in the early days, but they fall toward the end thanks to wind power and public holidays.*
+*The forecast period splits in two – early-week prices climb above 12 cents, while later in the week wind power brings prices back down to more affordable levels.*
 
-The forecast was updated on Friday at 15:02.
+The forecast was updated on Friday at 20:56.
 
-|           | average<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | average<br>temperature<br>°C |
-|:----------|:----------------:|:------------------:|:------------------:|:------------------:|
-| **Saturday**   | 4.6 | 2.1 – 8.0 | 2974 – 4077 | 0.9 |
-| **Sunday**  | 7.7 | 3.8 – 12.0 | 1032 – 2802 | 1.7 |
-| **Monday**  | 11.5 | 6.6 – 17.6 | 1199 – 3215 | 0.9 |
-| **Tuesday**    | 14.2 | 8.7 – 19.0 | 1269 – 1766 | 0.5 |
-| **Wednesday**| 10.8 | 4.2 – 16.0 | 1444 – 2674 | 1.1 |
-| **Thursday**    | 6.3 | 0.8 – 10.8 | 2119 – 4811 | −0.1 |
-| **Friday**  | 8.7 | 2.8 – 17.6 | 734 – 3922 | 0.3 |
+|  | avg. price<br>¢/kWh | min - max<br>¢/kWh | wind power<br>min - max<br>MW | avg. temp.<br>°C |
+|:---|:---:|:---:|:---:|:---:|
+| **Saturday** | 4.6 | 2.1 – 8.0 | 2950 – 4010 | 0.9 |
+| **Sunday** | 7.5 | 3.7 – 12.1 | 1107 – 2766 | 1.7 |
+| **Monday** | 12.3 | 6.5 – 17.5 | 1191 – 2364 | 0.9 |
+| **Tuesday** | 12.7 | 5.3 – 18.8 | 1055 – 2702 | 0.5 |
+| **Wednesday** | 4.7 | 1.7 – 8.2 | 2594 – 4394 | 1.1 |
+| **Thursday** | 5.8 | 1.9 – 8.6 | 2029 – 3913 | -0.1 |
+| **Friday** | 9.1 | 4.1 – 13.7 | 994 – 2998 | 0.3 |
 
-The forecast period begins on **Saturday** at affordable levels, but prices rise sharply from **Sunday** onwards. **Tuesday** is the most expensive day of the period with an average price of 14.2 cents, and the hourly price briefly spikes to 19.0 cents. Behind this is weak wind power, which remains at 1269–1766 megawatts all day. **Monday**'s average price settles at 11.5 cents, and the maximum price rises to 17.6 cents. On **Wednesday**, prices fall slightly but remain above 10 cents.
+The forecast period starts off affordably on **Saturday**, and **Sunday**'s average price rises slightly above seven cents. On **next Monday** and **next Tuesday**, prices climb significantly. Monday's average price is 12.3 and Tuesday's 12.7 cents, making them the most expensive days of the period. On both days, wind power's minimum output stays below 2,000 megawatts, which explains the high maximum prices – Tuesday's forecast even shows an hour at 18.8 cents.
 
-The cheapest electricity of the period is offered on **Thursday**, when wind power strengthens to an average of 3243 megawatts. The day is a public holiday, which may partially reduce demand, and the average price drops to 6.3 cents. At night, the price falls to less than one cent. **Friday** is also a public holiday, but wind power production collapses to 734 megawatts during the day, which pushes the maximum price up to 17.6 cents. A price spike risk has been issued for Friday between 10:00 and 12:00. The cheapest moment of the period falls on Thursday night, and the most expensive single hour is in Tuesday morning.
+**Next Wednesday** sees prices drop back to affordable levels as wind power strengthens to an average of over 3,500 megawatts. **Thursday** is a public holiday, and its price remains moderate, even though wind power is slightly less than on Wednesday. **Next Friday** is also a public holiday, but the weakening of wind power pushes the average price to nine cents. Within the day, the price fluctuates strongly: in the morning it approaches 14 cents, but drops below five cents towards the evening.
 
-*Sähkövatkain-Qwen3.8-27B's interpretation today.* 🌬️
+*Sähkövatkain-Qwen3.8-27B sifted through the electric numbers.* 🌬️
