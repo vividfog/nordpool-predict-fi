@@ -1,19 +1,19 @@
-*The electricity price forecast splits in two: early-week prices rise due to weak wind power, while end-week prices drop significantly.*
+*In the early part of the forecast period, prices are high, but they drop significantly toward the end of the week as wind power increases; Saturday's average price is only 3.8 cents.*
 
-The forecast was updated on Saturday at 12:36.
+The forecast was updated on Saturday at 14:56.
 
-|           | average<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | average<br>temperature<br>°C |
-|:----------|:-----------------------:|:------------------:|:----------------------------:|:-------------------------:|
-| **Sunday**  | 8.2                    | 3.2 – 14.7         | 886 – 2667                   | 1.7                       |
-| **Monday**  | 13.0                   | 6.7 – 17.4         | 742 – 1656                   | 0.9                       |
-| **Tuesday**    | 14.3                   | 7.5 – 24.1         | 656 – 2298                   | 0.5                       |
-| **Wednesday** | 7.6                    | 2.5 – 11.2         | 1847 – 3737                  | 1.1                       |
-| **Thursday**    | 3.9                    | 1.0 – 7.4          | 3045 – 4813                  | −0.1                      |
-| **Friday**  | 8.2                    | 2.9 – 16.6         | 733 – 3116                   | 0.3                       |
-| **Saturday**   | 3.3                    | 2.0 – 4.8          | 2681 – 4607                  | 1.6                       |
+| | average<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | average<br>temperature<br>°C |
+|:---|:---:|:---:|:---:|:---:|
+| **Sunday** | 12.4 | 7.6 – 14.4 | 885 – 2679 | 1.7 |
+| **Monday** | 14.4 | 8.9 – 18.2 | 744 – 1670 | 0.9 |
+| **Tuesday** | 16.9 | 10.7 – 24.0 | 596 – 1795 | 0.5 |
+| **Wednesday** | 11.6 | 8.7 – 17.1 | 1638 – 3134 | 1.1 |
+| **Thursday** | 11.5 | 7.3 – 14.8 | 1114 – 2005 | -0.1 |
+| **Friday** | 9.4 | 3.2 – 17.9 | 800 – 3118 | 0.3 |
+| **Saturday** | 3.8 | 2.1 – 5.5 | 2622 – 4684 | 1.6 |
 
-The forecast period is two-fold. **Sunday**, **Monday**, and **Tuesday** see clearly elevated average prices above eight cents, with Tuesday's expected average of 14.3 cents being the highest in the period. Behind this is weak wind power: Monday's average production stays around 1,200 megawatts and Tuesday's around 1,250 megawatts. On Tuesday, wind power's minimum drops to 656 megawatts, which explains the day's expected maximum price of 24.1 cents. Sunday evening, the risk of a price spike falls between 5–7 p.m., when the price could climb close to 15 cents. Tuesday morning between 8–10 a.m., the risk of a price spike is greater, and the hourly forecast suggests even hours above 24 cents.
+At the start of the forecast period, electricity prices are at their highest, as wind power remains weak. **On Sunday**, the average price is 12.4 cents, but **on Monday** and especially **on Tuesday**, prices rise further. Tuesday's average price is expected to be 16.9 cents, and within the day, prices could climb to 24 cents in the morning. Wind power's average production falls below one thousand megawatts on Tuesday, which explains the high price level. Wind power is also scarce on Monday, and the day's maximum price rises to 18.2 cents. There is a price spike risk on Monday at 18–20 and on Tuesday at 08–10.
 
-From **Wednesday** onwards, the situation changes. Wind power strengthens clearly, and **Thursday**, **Friday**, and **Saturday** are public holidays, which keeps demand below normal. Thursday's average price settles at 3.9 cents and Saturday's at 3.3 cents — both the most affordable days of the period. Thursday's price stays below eight cents all day and drops below one cent at night. Friday's average price is 8.2 cents, but there is significant variation within the day: in the morning, the price briefly rises to 16.6 cents with a price spike risk, and then drops rapidly toward the afternoon. Saturday is the most even day of the period — prices move in a narrow range of 2–4.8 cents.
+**On Wednesday**, wind power strengthens, and the average price drops to 11.6 cents. **Thursday** and **Friday** are public holidays, during which demand is lower than usual. Thursday's average price is 11.5 cents, and on Friday, prices fall further to 9.4 cents. Friday's price spike risk falls in the morning at 08–10, but toward the evening, prices drop well below five cents. **On Saturday**, wind power is very abundant, with an average production of over 3,900 megawatts, and the average price is just 3.8 cents. Individual hours fall below three cents, and even the most expensive hour stays below 5.5 cents. The end of the week is therefore clearly more affordable than the beginning of the period.
 
-*Analysis compiled by Sähkövatkain-Qwen3.8-27B.* 🌬️
+*Sähkövatkain-Qwen3.8-27B's electric analysis.* ⚡️
