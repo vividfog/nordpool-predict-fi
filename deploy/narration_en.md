@@ -1,19 +1,19 @@
-*The forecast period starts with high prices – Tuesday's average climbs to 17 cents – but by the end of the week, stronger wind power pushes prices well below five cents.*
+*The forecast period shows large price differences: Tuesday is very expensive, but abundant wind power drives prices significantly lower towards the end of the week.*
 
-The forecast was updated on Sunday at 11:56.
+The forecast was updated on Sunday at 14:56.
 
-|            | average<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | average<br>temperature<br>°C |
-|:-----------|:----------------------:|:------------------:|:---------------------------:|:------------------------:|
-| **Monday**    |        12.3          |  7.5 – 15.9   |  1 147 – 2 489   |         0.9          |
-| **Tuesday**   |        17.3          | 10.6 – 28.1   |    300 – 1 150   |         0.5          |
-| **Wednesday** |         9.9          |  6.9 – 12.1   |   944 – 2 533   |         1.1          |
-| **Thursday**  |        10.2          |  4.6 – 14.5   | 1 352 – 2 578   |        −0.1          |
-| **Friday**    |         6.4          |  2.5 – 11.4   | 1 630 – 3 832   |         0.3          |
-| **Saturday**  |         2.7          |  0.9 – 4.9    | 3 444 – 4 911   |         1.6          |
-| **Sunday**    |         4.5          |  2.5 – 6.9    | 2 811 – 5 053   |         1.8          |
+|  | avg.<br>price<br>¢/kWh | min - max<br>¢/kWh | wind power<br>min - max<br>MW | avg.<br>temperature<br>°C |
+|:-------------|:----------------:|:----------------:|:-------------:|:-------------:|
+| **Monday** | 12.1 | 10.8 – 14.0 | 1126 – 2460 | 0.9 |
+| **Tuesday** | 16.6 | 10.6 – 26.7 | 284 – 1143 | 0.5 |
+| **Wednesday** | 9.9 | 7.1 – 12.8 | 922 – 2555 | 1.1 |
+| **Thursday** | 9.7 | 4.9 – 13.6 | 1188 – 2178 | -0.1 |
+| **Friday** | 4.6 | 1.5 – 9.7 | 1386 – 4684 | 0.3 |
+| **Saturday** | 3.2 | 0.8 – 4.6 | 3239 – 4929 | 1.6 |
+| **Sunday** | 4.4 | 2.1 – 7.2 | 2853 – 5081 | 1.8 |
 
-The forecast period begins with elevated prices. **Tuesday** stands out as a very expensive day: the average price rises to 17.3 cents and the maximum reaches 28.1 cents. Behind this is exceptionally low wind power, averaging only 717 megawatts. The low minimum wind output explains the day's high peak price. There is also a price spike risk for Tuesday between 15:00 and 17:00. **Monday's** average is 12.3 cents and **Wednesday's** 9.9 cents, with wind power remaining at a low level on both days. **Thursday** is a public holiday, yet prices stay above 10 cents.
+The forecast period splits in two. **Monday** and **Wednesday** hover around 10–12 cents in average price, which is an expensive level. **Tuesday** stands out as the most expensive day of the period with an average price of 16.6 cents. Wind power production is very low on Tuesday, averaging only 705 megawatts, with the minimum dropping to 284 megawatts. The low minimum wind power output explains the high maximum price of 26.7 cents for the day. In addition, there is a price spike risk on Tuesday between 4 p.m. and 6 p.m.
 
-From **Friday** onwards, prices drop significantly. **Friday's** average is 6.4 cents, and **Saturday's** and **Sunday's** prices are very affordable at 2.7 and 4.5 cents respectively. The low prices are driven by strong wind power, which averages over 4 300 megawatts, combined with lower demand on the public holidays.
+**Thursday** is a public holiday, which brings prices down even though wind power remains low. The average price settles at 9.7 cents. **Friday** and **Saturday** are public holidays, and wind power strengthens significantly. Friday's average price drops to 4.6 cents and Saturday's to 3.2 cents. On Saturday, the price reaches as low as 0.8 cents at its lowest. **Sunday** sees wind power staying strong, with an average price of 4.4 cents. The affordable prices towards the end of the week are largely due to abundant wind power, which rises above 4,000 megawatts.
 
-*Sähkövatkain-Qwen3.8-27B interpreted the forecast today.* 🌬️
+*Sähkövatkain-Qwen3.8-27B read the wind numbers today.* 🌬️
