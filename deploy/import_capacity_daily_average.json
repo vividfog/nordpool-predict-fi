@@ -1,10 +1,6 @@
 {
     "import_capacity_daily_average": [
         {
-            "average_import_capacity_mw": 4115.0,
-            "date": "2026-12-19"
-        },
-        {
             "average_import_capacity_mw": 4114.6,
             "date": "2026-12-20"
         },
@@ -23,6 +19,10 @@
         {
             "average_import_capacity_mw": 4114.0,
             "date": "2026-12-24"
+        },
+        {
+            "average_import_capacity_mw": 4114.0,
+            "date": "2026-12-25"
         }
     ]
 }
