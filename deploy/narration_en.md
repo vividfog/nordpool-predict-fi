@@ -1,21 +1,19 @@
-*The forecast period begins expensively, but as wind power strengthens, prices plummet to very affordable levels from Friday onward, when average prices stay below two cents.*
+*The early part of the forecast period is more expensive, but as wind power strengthens, prices drop to very low levels from Friday through Sunday. Monday and Tuesday remain moderate.*
 
-The forecast was updated on Monday at 20:57.
+The forecast was updated on Tuesday at 02:57.
 
-|           | average<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | average<br>temperature<br>°C |
-|:----------|:----------------:|:----------------:|:-------------:|:-------------:|
-| **Tuesday**   | 14.6 | 9.9 – 18.9 | 194 – 1546 | 0.5 |
-| **Wednesday** | 8.9  | 6.7 – 11.7 | 727 – 2698 | 1.1 |
-| **Thursday**  | 9.8  | 2.8 – 17.8 | 584 – 3856 | −0.1 |
-| **Friday**    | 1.6  | −0.6 – 3.2 | 3258 – 4822 | 0.3 |
-| **Saturday**  | 2.1  | 1.0 – 3.7 | 3638 – 5090 | 1.6 |
-| **Sunday**    | 1.8  | 0.3 – 3.7 | 4056 – 5735 | 1.8 |
-| **Monday**    | 3.5  | 1.0 – 5.1 | 4074 – 4826 | 0.8 |
+|  | avg. price<br>¢/kWh | min - max<br>¢/kWh | wind power<br>min - max<br>MW | avg.<br>temp<br>°C |
+|:-------------|:----------------:|:----------------:|:-------------:|:-------------:|
+| **Wednesday** | 9.2 | 7.2 – 11.4 | 749 – 2690 | 1.1 |
+| **Thursday** | 8.8 | 4.1 – 12.6 | 1225 – 2989 | -0.1 |
+| **Friday** | 2.0 | -0.1 – 3.6 | 3088 – 4915 | 0.3 |
+| **Saturday** | 1.9 | 0.7 – 3.3 | 3534 – 4972 | 1.6 |
+| **Sunday** | 1.7 | 0.1 – 3.8 | 4079 – 5809 | 1.8 |
+| **Monday** | 3.6 | 1.6 – 5.2 | 4013 – 4880 | 0.8 |
+| **Tuesday** | 3.9 | 1.2 – 6.2 | 2911 – 4783 | 0.6 |
 
-The forecast period splits into two clearly different phases. **Tuesday's** average price rises to around 14.6 cents per kilowatt-hour, the highest of the period. Behind this is a very weak wind power situation: the average output stays below one thousand megawatts and drops to as low as 194 megawatts. This keeps the price level high, with intraday prices ranging between 9.9 and 18.9 cents.
+The forecast period begins **Wednesday** and **Thursday** at higher prices, but quickly turns very affordable. Wednesday's expected average price is 9.2 cents and Thursday's 8.8 cents. On Wednesday, wind power's minimum output drops to just 749 megawatts, which explains the day's 11.4-cent maximum price. Thursday is a public holiday, but wind power's low minimum output of 1,225 megawatts pushes the maximum price to 12.6 cents.
 
-**Wednesday** brings stronger winds, but they remain at an average of just over 2,100 megawatts, so the price level does not yet drop significantly. **Thursday** is a public holiday, yet the average price forecast still comes in at 9.8 cents. The day's maximum price spikes to 17.8 cents, and the risk of a price peak is concentrated in the evening between 16:00 and 18:00. Behind this is a temporary lull in wind power – at its lowest, output falls to 584 megawatts, which explains the elevated maximum price. After 21:00, wind power picks up and prices drop below three cents.
+From **Friday** onwards, wind power strengthens significantly and prices fall sharply. Friday and **Saturday** have average prices of 2.0 and 1.9 cents, and both days are public holidays, which partially keeps demand low. On the night before Friday, the price drops even 0.1 cents below zero. **Sunday** has an average wind power output of over 5,000 megawatts, and the average price falls to 1.7 cents – the cheapest figure in the period. Next **Monday** and **Tuesday** rise slightly, but average prices remain at 3.6 and 3.9 cents.
 
-From **Friday** onward, the weather pattern shifts. Wind power surges above 3,000 megawatts, and price forecasts fall to very affordable levels. **Friday's** average price is only 1.6 cents, and during the night hours the price briefly dips slightly negative. **Saturday's** and **Sunday's** average prices remain in the 1.6–2.1 cent range, with no individual price spikes. Sunday sees the largest daily fluctuation in wind power of the period, with output climbing above 5,700 megawatts. Next **Monday**, prices turn to a moderate rise, with the average settling at 3.5 cents, even though wind power stays strong.
-
-*Numbers churned by Sähkövatkain-Qwen3.8-27B.* 🌬️
+*Sähkövatkain-Qwen3.8-27B blew the numbers clean.* 🌬️
