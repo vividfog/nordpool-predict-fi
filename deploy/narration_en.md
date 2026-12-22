@@ -1,19 +1,19 @@
-*The forecast period is split in two. Thursday will be the most expensive day, but from late in the week the market electricity prices drop to very affordable levels.*
+*Thursday's stiff wind pushes prices above 12 cents, but the rest of the week is exceptionally affordable thanks to abundant wind power.*
 
-The forecast was updated on Tuesday at 14:56.
+The forecast was updated on Tuesday at 20:56.
 
-|           | avg. price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | avg. temp<br>°C |
-|:----------|:-------------------:|:------------------:|:----------------------------:|:---------------:|
-| **Wednesday** |       5.0        |   2.9 – 7.2   |        946 – 3164        |        1.1        |
-| **Thursday**  |       8.1        |   3.6 – 12.2   |        1215 – 2236       |       −0.1       |
-| **Friday**  |       2.8        |  −0.0 – 6.1    |        2379 – 5981       |        0.3        |
-| **Saturday**  |       1.7        |   0.2 – 3.4   |        3336 – 5002       |        1.6        |
-| **Sunday**  |       2.8        |   0.7 – 5.1   |        3999 – 5064       |        1.8        |
-| **Monday**  |       4.8        |   2.5 – 6.9   |        3280 – 4214       |        0.8        |
-| **Tuesday**  |       4.7        |   2.6 – 6.5   |        3201 – 4385       |        0.7        |
+|             | avg.<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | avg.<br>temp<br>°C |
+|:------------|:----------------:|:----------------:|:-------------:|:-------------:|
+| **Wednesday** | 5.0 | 2.9 – 7.2 | 954 – 2,960 | 1.1 |
+| **Thursday**  | 8.2 | 3.6 – 12.1 | 1,280 – 2,334 | −0.1 |
+| **Friday**    | 2.0 | −0.3 – 5.8 | 2,480 – 6,502 | 0.3 |
+| **Saturday**  | 1.7 | 0.1 – 3.1 | 3,243 – 5,049 | 1.6 |
+| **Sunday**    | 2.4 | 0.7 – 4.3 | 4,048 – 5,177 | 1.8 |
+| **Monday**    | 4.8 | 2.9 – 6.7 | 3,178 – 4,238 | 0.8 |
+| **Tuesday**   | 4.7 | 2.5 – 6.6 | 3,184 – 4,388 | 0.7 |
 
-The price development over the forecast period is split in two. **On Wednesday**, the average market electricity price settles at about five cents, with prices ranging from 2.9 to 7.2 cents. **Thursday** is a public holiday, but the day's price still climbs to the highest level of the period. The average price rises to 8.1 cents, and the maximum price reaches 12.2 cents. Behind this is a collapse in wind power to a low level – the production minimum stays at 1,215 megawatts, which partly explains the higher price.
+The forecast period splits in two. **Thursday** stands out as the most expensive day, with the average price rising to 8.2 cents. The reason is weak wind power: the wind power minimum is only 1,280 megawatts, pushing the day's maximum price to 12.1 cents. Although Thursday is a public holiday, the scarcity of wind power keeps prices high. **Wednesday** has an average price of 5.0 cents and wind power is weak, averaging 2,219 megawatts.
 
-**On Friday** the situation changes dramatically. On this public holiday, prices fall to very low levels, and the average price is just 2.8 cents. Wind power is plentiful, with peak production exceeding 5,000 megawatts. In the afternoon, the price approaches zero. **Saturday** is the most affordable day of the period – the average price remains at 1.7 cents, and prices stay under four cents throughout the entire day. **Sunday's** average price is also 2.8 cents, and even the most expensive hours stay around five cents. **On Monday** and **Tuesday**, prices return to slightly over four cents, but remain affordable.
+Toward the end of the week, prices drop significantly. **Friday** sees the average price fall to just 2.0 cents, and the hourly price dips as low as −0.3 cents. **Saturday** averages 1.7 cents, and **Sunday** 2.4 cents. During these days, wind power is plentiful, averaging over 4,000 megawatts. Public holidays partly explain the low prices. On **Monday** and **Tuesday**, prices return to around 4.7–4.8 cents as wind power falls to approximately 3,600–3,800 megawatts.
 
-*Sähkövatkain-Qwen3.8-27B translated wind forecasts into numbers.* 🌬️
+*Sähkövatkain-Qwen3.8-27B read the numbers.* 🌬️
