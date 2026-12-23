@@ -1,21 +1,21 @@
-*In the forecast period, fluctuating wind power swings prices from −1.5 cents to over 20 cents — Friday is exceptionally cheap, Wednesday the most expensive.*
+*Thursday and next Wednesday stand out as expensive days, but the weekend offers exchange power at an average of less than three cents.*
 
-The forecast was updated on Wednesday at 08:56.
+The forecast was updated on Wednesday at 11:56.
 
-|  | avg. price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | avg.<br>temperature<br>°C |
-|:-------------|:----------------:|:----------------:|:-------------:|:-------------:|
-| **Thursday** | 9.7 | 4.5 – 14.3 | 608 – 1835 | −0.1 |
-| **Friday** | 2.1 | −1.5 – 7.7 | 1982 – 6740 | 0.3 |
-| **Saturday** | 2.7 | 0.4 – 4.0 | 2362 – 6177 | 1.6 |
-| **Sunday** | 3.0 | 1.3 – 4.6 | 3061 – 5297 | 1.8 |
-| **Monday** | 6.1 | 3.9 – 8.9 | 3160 – 4125 | 0.8 |
-| **Tuesday** | 7.1 | 3.7 – 9.7 | 2469 – 3918 | 0.7 |
-| **Wednesday** | 10.9 | 4.6 – 20.8 | 591 – 2862 | −0.6 |
+|  | average<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | average<br>temperature<br>°C |
+|:---|:---:|:---:|:---:|:---:|
+| **Thursday** | 10.6 | 4.7 – 15.6 | 434 – 1269 | -0.1 |
+| **Friday** | 3.7 | 0.3 – 9.9 | 1408 – 6292 | 0.3 |
+| **Saturday** | 2.8 | 2.0 – 3.8 | 3257 – 5652 | 1.6 |
+| **Sunday** | 2.4 | 0.4 – 4.3 | 3233 – 5393 | 1.8 |
+| **Monday** | 5.2 | 3.2 – 7.3 | 3170 – 4268 | 0.8 |
+| **Tuesday** | 6.5 | 3.0 – 9.1 | 2537 – 3922 | 0.7 |
+| **Wednesday** | 10.8 | 4.4 – 20.4 | 561 – 2795 | -0.6 |
 
-The forecast period is unusually split in terms of price variation. **Thursday** is a public holiday, but the average price rises to 9.7 cents, as wind power is extremely weak — daily production averages 914 megawatts and dips to just 608 megawatts at its lowest. This pushes the maximum price to 14.3 cents, with a spike risk falling between 08:00 and 10:00.
+**Thursday** is the most expensive day of the forecast period, with an expected average price of 10.6 cents. This is due to exceptionally weak wind power, whose average output remains at just 686 megawatts. Within the day, the price peaks at 15.6 cents, and the price spike risk is concentrated in the morning between 8 and 10. Thursday is a public holiday, but this is not enough to push the price down when the wind is virtually absent.
 
-**Friday** and **Saturday** are also public holidays, and wind power is simultaneously very abundant. Friday's average production is 4,686 megawatts and Saturday's 4,396 megawatts, which brings the average price down to 2.1–2.7 cents. During the night before Friday, the price even turns negative, at −1.5 cents per kilowatt-hour. **Sunday** remains cheap at 1.3–4.6 cents, with strong wind power.
+**From Friday** onwards, the situation changes. Wind power strengthens rapidly and remains above 4,000 megawatts for the rest of the week. At the same time, **Friday**, **Saturday**, and **Sunday** are public holidays, which reduces electricity demand. The average price drops to 3.7 cents on Friday, 2.8 cents on Saturday, and 2.4 cents on Sunday. On Sunday, the price stays below two cents for most of the day, reaching a low of 0.4 cents.
 
-**Monday** and **Tuesday** bring slightly higher prices with the return of the workweek, at 6.1 and 7.1 cents, even though wind power production stays above 3,000 megawatts. **Wednesday** sees a sharp change: wind power plunges to an average of 1,509 megawatts and drops to just 591 megawatts at its lowest. This pushes the maximum price to 20.8 cents, with a spike risk between 09:00 and 11:00.
+**Next Monday** and **Tuesday** see a slight rise in price, but it remains modest. **On Wednesday**, wind power collapses again: average output falls to 1,657 megawatts and drops to just 561 megawatts at its lowest. This pushes the average price to 10.8 cents. Within the day, the price climbs to 20.4 cents in the morning, and the price spike risk falls between 8 and 10. The low minimum wind power output explains the high maximum price.
 
-*Sähkövatkain-Qwen3.8-27B interpreted the numbers.* 🌬️
+*Interpreted by Sähkövatkain-Qwen3.8-27B.* 💨
