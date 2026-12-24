@@ -1,19 +1,19 @@
-*Ennustejakso alkaa korkeilla hinnoilla, mutta pyhäpäivät painavat ne alas. Loppuviikolla hinnat nousevat uudelleen, ja keskiviikolle ennustetaan hintapiikkiriskiä.*
+*Pyhäpäivien ansiosta jakso käynnistyy edullisissa merkeissä, mutta hinta nousee loppua kohti voimakkaasti tuulivoiman vähenemisen myötä. Torstai on selvästi kallein.*
 
-Ennuste on päivitetty keskiviikkona klo 20:57.
+Ennuste on päivitetty torstaina klo 02:57.
 
-|  | keski-<br>hinta<br>¢/kWh | min – max<br>¢/kWh | tuulivoima<br>min – max<br>MW | keski-<br>lämpötila<br>°C |
+|  | keski-<br>hinta<br>¢/kWh | min - max<br>¢/kWh | tuulivoima<br>min - max<br>MW | keski-<br>lämpötila<br>°C |
 |:---|:---:|:---:|:---:|:---:|
-| **torstai** | 8,7 | 4,9 – 13,4 | 358 – 1236 | -0,1 |
-| **perjantai** | 3,0 | 0,2 – 6,7 | 1427 – 6294 | 0,3 |
-| **lauantai** | 3,0 | 1,8 – 4,1 | 3078 – 5658 | 1,6 |
-| **sunnuntai** | 3,9 | 2,5 – 5,5 | 3243 – 4702 | 1,8 |
-| **maanantai** | 4,6 | 2,8 – 6,6 | 2860 – 4313 | 0,8 |
-| **tiistai** | 6,4 | 2,6 – 9,5 | 2564 – 4065 | 0,7 |
-| **keskiviikko** | 10,1 | 4,5 – 19,7 | 617 – 2935 | -0,6 |
+| **perjantai** | 3,3 | 0,6 – 7,5 | 1307 – 6742 | 0,3 |
+| **lauantai** | 2,8 | 1,8 – 4,0 | 3286 – 6287 | 1,6 |
+| **sunnuntai** | 3,5 | 2,1 – 4,8 | 3621 – 6528 | 1,8 |
+| **maanantai** | 4,3 | 2,4 – 5,8 | 3338 – 4048 | 0,8 |
+| **tiistai** | 5,1 | 2,5 – 7,6 | 3271 – 4302 | 0,7 |
+| **keskiviikko** | 8,4 | 3,1 – 13,2 | 1795 – 3382 | -0,6 |
+| **torstai** | 12,9 | 7,2 – 16,7 | 1159 – 2024 | -0,7 |
 
-Ennustejakso alkaa **torstaina**, jolloin tuulivoimaa on tarjolla keskimäärin vain 603 megawattia. Heikko tuulitilanne pitää päivän keskihinnan 8,7 sentissä, mikä on ennustejakson toiseksi korkein lukema. **Perjantai** ja **lauantai** ovat pyhäpäiviä, ja molempina päivinä tuulivoima voimistuu huomattavasti. Perjantaina tuulivoiman odotetaan nousevan jopa yli 6 000 megawatin, mikä painaa keskihinnan noin kolmeen senttiin. Päivän sisällä hinta voi painua erittäin alas; halvimmillaan sähkön hinta on **perjantaina** iltapäivällä, jolloin se laskee 0,2 senttiin kilowattitunnilta. Lauantain hintataso pysyttelee niin ikään noin kolmessa sentissä.
+Ennustejakso alkaa **perjantaina**, joka on pyhäpäivä, ja **lauantai** on niin ikään pyhäpäivä. Näiden päivien alhainen kulutus ja runsas tuulivoima pitävät sähkön hinnan matalana. Perjantain keskihinta jää 3,3 senttiin ja päivän halvimmat tunnit painuvat alle puoleen senttiin kilowattitunnilta. Lauantaina hinta pysyy tasaisesti 1,8–4,0 sentin välillä. **Sunnuntainakin** tuulivoimaa on tarjolla runsaasti, joten keskihinta on edelleen 3,5 senttiä.
 
-**Sunnuntai** ja **maanantai** jatkuvat edullisina, mutta hinnat kohoavat asteittain loppua kohti. **Tiistain** keskihinta nousee 6,4 senttiin. Jakson kallein päivä on **keskiviikko**, jolloin tuulivoiman keskituotanto romahtaa 1 674 megawattiin ja käy alimmillaan vain 617 megawatissa. Tämä selittää päivän korkeaa 19,7 sentin maksimihintaa. Keskiviikolle ennustetaan hintapiikkiriskiä aamutunneille kello 8–10, jolloin hinnat voivat nousta selvästi päivän keskitasoa korkeammiksi.
+**Maanantaina** ja **tiistaina** hinnat nousevat hienoisesti, mutta pysyvät vielä kohtuullisina. **Keskiviikkona** tuulivoima heikkenee ja keskihinta kohoaa 8,4 senttiin. Päivän maksimihinta 13,2 senttiä selittyy tuulivoiman minimituotannon jäämisellä alle 2 000 megawatin. **Torstai** on ennustejakson kallein päivä: keskihinta on 12,9 senttiä ja hinta nousee paikoin 16,7 senttiin. Myös torstaina tuulivoiman minimi on matala, mikä osaltaan nostaa maksimihintaa. Jakson edullisimmat tunnit osuvat perjantaille ja lauantaille, jolloin sähkön hinta voi laskea alle sentin.
 
-*Sähkövatkaimen datasta tulkitsi Qwen3.8-27B.* 🌬️
+*Sähkövatkain-Qwen3.8-27B tulkitsi luvut.* 🍃
