@@ -1,19 +1,19 @@
-*The forecast begins with affordable prices but rises noticeably toward the end as wind power declines.*
+*The forecast begins with low prices thanks to the holidays, but as wind power weakens toward the end of the period, prices rise clearly – Thursday's average is 9.7 cents and the peak 13.6 cents.*
 
-The forecast was updated on Thursday at 08:57.
+The forecast was updated on Thursday at 11:57.
 
-|  | average<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | average<br>temperature<br>°C |
-|:-------------|:----------------:|:----------------:|:-------------:|:-------------:|
-| **Friday** | 3.5 | 0.6 – 7.5 | 1239 – 6456 | 0.3 |
-| **Saturday** | 2.8 | 1.7 – 3.9 | 3089 – 6269 | 1.6 |
-| **Sunday** | 2.8 | 1.1 – 5.1 | 3243 – 6509 | 1.8 |
-| **Monday** | 3.6 | 1.8 – 4.9 | 3750 – 4500 | 0.8 |
-| **Tuesday** | 5.1 | 2.5 – 7.3 | 3096 – 4105 | 0.7 |
-| **Wednesday** | 9.0 | 3.7 – 12.2 | 996 – 2921 | −0.6 |
-| **Thursday** | 10.0 | 5.6 – 13.3 | 1784 – 2378 | −0.7 |
+|             | average<br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | average<br>temperature<br>°C |
+|:------------|:------------------------:|:------------------:|:----------------------------:|:---------------------------:|
+| **Friday**   | 2.8                      | −0.3 – 7.1        | 1245 – 6612                  | 0.3                         |
+| **Saturday** | 2.4                      | 1.5 – 3.3         | 3399 – 5567                  | 1.6                         |
+| **Sunday**   | 2.7                      | 0.7 – 4.4         | 3831 – 5858                  | 1.8                         |
+| **Monday**   | 4.3                      | 1.8 – 6.2         | 3651 – 4421                  | 0.8                         |
+| **Tuesday**  | 4.3                      | 2.3 – 5.9         | 3409 – 4277                  | 0.7                         |
+| **Wednesday**| 8.4                      | 2.5 – 12.3        | 1208 – 3320                  | −0.6                        |
+| **Thursday** | 9.7                      | 5.3 – 13.6        | 1632 – 2345                  | −0.6                        |
 
-The beginning of the forecast period is affordable for electricity users. **Friday** and **Saturday** are public holidays, and the average price on both days stays below four cents. Wind power is plentiful, keeping prices low. **Sunday** and **Monday** maintain the same price level, with wind power averaging over 4,000 megawatts on both days.
+The forecast period opens with affordable prices. **Friday** and **Saturday** are public holidays, which pushes prices noticeably below normal levels. **Friday's** average price settles at 2.8 cents, and the price briefly dips to −0.3 cents. **Saturday's** and **Sunday's** average prices are 2.4 and 2.7 cents, respectively. Strong wind power keeps prices low throughout the weekend.
 
-**Tuesday** marks a slight increase, yet prices remain moderate. From **Wednesday** onward, the situation shifts as wind power weakens considerably. Wednesday's average price rises to 9.0 cents, and **Thursday** reaches 10.0 cents. Wednesday's maximum price is 12.2 cents and Thursday's is 13.3 cents. On both days, the minimum wind output falls below 2,000 megawatts, which explains the elevated maximum prices. A price spike risk has also been noted for Wednesday between 7 a.m. and 9 a.m. The most affordable hours of the period fall on the night before Sunday, when the price drops to 1.1 cents.
+Weekday prices rise after the holiday period. On **Monday** and **Tuesday** the average price is 4.3 cents, which remains moderate. On **Wednesday** and **Thursday**, wind power weakens sharply, with average output falling below 2,000 megawatts. This lifts the average prices significantly: 8.4 cents on Wednesday and 9.7 cents on Thursday. Peak prices also climb – 12.3 cents on **Wednesday** and 13.6 cents on **Thursday**. Wind power's minimum output is below 2,000 megawatts on both days, which partly explains the elevated peak prices. The most expensive hours fall in **Thursday's** afternoon, when the price can exceed 13 cents.
 
-*Sähkövatkain-Qwen3.8-27B blew the numbers.* 🌬️
+*Sähkövatkain-Qwen3.8-27B crunched the numbers.* ⚡

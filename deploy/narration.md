@@ -1,19 +1,19 @@
-*Ennustejakson alkupuoli on edullinen, mutta hinnat nousevat merkittävästi loppua kohti tuulivoiman heikentyessä.*
+*Ennustejakso käynnistyy edullisena pyhäpäivien ansiosta, mutta loppupuolella tuulivoiman heikkeneminen nostaa hinnat selvästi – torstaina keskihinta 9,7 senttiä ja maksimi 13,6 senttiä.*
 
-Ennuste on päivitetty torstaina klo 08:57.
+Ennuste on päivitetty torstaina klo 11:57.
 
-|  | keski-<br>hinta<br>¢/kWh | min - max<br>¢/kWh | tuulivoima<br>min - max<br>MW | keski-<br>lämpötila<br>°C |
-|:-------------|:----------------:|:----------------:|:-------------:|:-------------:|
-| **perjantai** | 3,5 | 0,6 – 7,5 | 1239 – 6456 | 0,3 |
-| **lauantai** | 2,8 | 1,7 – 3,9 | 3089 – 6269 | 1,6 |
-| **sunnuntai** | 2,8 | 1,1 – 5,1 | 3243 – 6509 | 1,8 |
-| **maanantai** | 3,6 | 1,8 – 4,9 | 3750 – 4500 | 0,8 |
-| **tiistai** | 5,1 | 2,5 – 7,3 | 3096 – 4105 | 0,7 |
-| **keskiviikko** | 9,0 | 3,7 – 12,2 | 996 – 2921 | −0,6 |
-| **torstai** | 10,0 | 5,6 – 13,3 | 1784 – 2378 | −0,7 |
+|             | keski-<br>hinta<br>¢/kWh | min – max<br>¢/kWh | tuulivoima<br>min – max<br>MW | keski-<br>lämpötila<br>°C |
+|:------------|:------------------------:|:------------------:|:----------------------------:|:-------------------------:|
+| **perjantai**  | 2,8                      | −0,3 – 7,1        | 1245 – 6612                  | 0,3                       |
+| **lauantai**   | 2,4                      | 1,5 – 3,3         | 3399 – 5567                  | 1,6                       |
+| **sunnuntai**  | 2,7                      | 0,7 – 4,4         | 3831 – 5858                  | 1,8                       |
+| **maanantai**  | 4,3                      | 1,8 – 6,2         | 3651 – 4421                  | 0,8                       |
+| **tiistai**    | 4,3                      | 2,3 – 5,9         | 3409 – 4277                  | 0,7                       |
+| **keskiviikko**| 8,4                      | 2,5 – 12,3        | 1208 – 3320                  | −0,6                      |
+| **torstai**    | 9,7                      | 5,3 – 13,6        | 1632 – 2345                  | −0,6                      |
 
-Ennustejakson alku on sähkönkäyttäjille edullinen. **Perjantai** ja **lauantai** ovat pyhäpäiviä, ja molempina päivinä keskihinta jää alle neljään senttiin. Tuulivoimaa on tarjolla runsaasti, mikä pitää hinnat matalina. **Sunnuntain** ja **maanantain** hintaodotukset pysyvät samalla tasolla, ja tuulivoiman keskimääräinen tuotanto yltää molempina päivinä yli 4 000 megawatin.
+Ennustejakso käynnistyy edullisissa merkeissä. **Perjantai** ja **lauantai** ovat pyhäpäiviä, mikä painaa hintoja selvästi tavanomaista matalammalle. **Perjantaina** keskihinta jää 2,8 senttiin, ja hinta käy alimmillaan jopa −0,3 sentissä. **Lauantain** ja **sunnuntain** keskihinnat ovat 2,4 ja 2,7 senttiä. Voimakas tuulivoima pitää hinnat kurissa erityisesti viikonloppuna.
 
-**Tiistaina** hinta kääntyy hienoiseen nousuun, mutta pysyy vielä kohtuullisena. **Keskiviikosta** alkaen tilanne muuttuu, kun tuulivoima heikkenee selvästi. Keskiviikon keskihinta kipuaa 9,0 senttiin ja **torstaina** 10,0 senttiin. Keskiviikon maksimihinta on 12,2 senttiä ja torstain 13,3 senttiä. Molempina päivinä tuulivoiman minimituotanto jää alle 2 000 megawatin, mikä selittää kohonneita maksimihintoja. Keskiviikolle on lisäksi merkitty hintapiikkiriski kello 7–9. Jakson edullisimmat tunnit osuvat sunnuntain vastaiselle yölle, jolloin hinta painuu 1,1 senttiin.
+Alkuviikon arkipäivinä hintataso nousee. **Maanantaina** ja **tiistaina** keskihinta on 4,3 senttiä, mikä on vielä kohtuullinen. **Keskiviikkona** ja **torstaina** tuulivoima heikkenee jyrkästi, ja keskituotanto jää alle 2 000 megawatin. Tämä nostaa keskihinnat selvästi: keskiviikkona 8,4 senttiin ja torstaina 9,7 senttiin. Myös maksimihinnat kohoavat – **keskiviikkona** 12,3 senttiin ja **torstaina** 13,6 senttiin. Tuulivoiman minimituotanto on molempina päivinä alle 2 000 megawatin, mikä selittää osaltaan korkeita maksimihintoja. Kalleimmat tunnit ajoittuvat **torstain** iltapäivään, jolloin hinta voi nousta yli 13 sentin.
 
-*Sähkövatkain-Qwen3.8-27B tuulensi luvut.* 🌬️
+*Sähkövatkain-Qwen3.8-27B summasi luvut.* ⚡
