@@ -1,19 +1,19 @@
-*Electricity prices will remain low at the start of the week, but will rise from **Wednesday** onwards as wind power declines – **Thursday** will be the most expensive day of the forecast period.*
+*The forecast period starts very affordably, but prices rise noticeably on Wednesday as wind power weakens.*
 
-The forecast was updated on Thursday at 15:19.
+The forecast was updated on Thursday at 20:57.
 
-|  | avg. price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | avg.<br>temperature<br>°C |
-|:--|:--|:--|:--|:--|
-| **Friday** | 2.3 | 1.3 – 6.2 | 1240 – 6628 | 0.3 |
-| **Saturday** | 2.6 | 1.5 – 3.6 | 3384 – 5518 | 1.6 |
-| **Sunday** | 3.2 | 1.3 – 5.0 | 3307 – 5851 | 1.8 |
-| **Monday** | 5.4 | 2.6 – 8.2 | 3074 – 4004 | 0.8 |
-| **Tuesday** | 5.2 | 3.8 – 6.5 | 3167 – 3948 | 0.7 |
-| **Wednesday** | 8.4 | 2.3 – 12.1 | 1082 – 3045 | –0.6 |
-| **Thursday** | 9.5 | 5.2 – 13.5 | 1578 – 2446 | –0.6 |
+|             | avg. <br>price<br>¢/kWh | min – max<br>¢/kWh | wind power<br>min – max<br>MW | avg. <br>temperature<br>°C |
+|:------------|:----------------------:|:------------------:|:----------------------------:|:-------------------------:|
+| **Friday**   | 2.3                    | 1.3 – 6.2          | 1240 – 6560                  | 0.3                       |
+| **Saturday** | 2.9                    | 1.0 – 4.3          | 3073 – 5353                  | 1.6                       |
+| **Sunday**   | 4.0                    | 1.5 – 5.8          | 3347 – 5697                  | 1.8                       |
+| **Monday**   | 4.8                    | 3.2 – 6.6          | 2905 – 4328                  | 0.8                       |
+| **Tuesday**  | 5.6                    | 3.5 – 7.1          | 2948 – 3791                  | 0.7                       |
+| **Wednesday**| 8.6                    | 3.0 – 12.0         | 1168 – 2992                  | −0.6                      |
+| **Thursday** | 4.7                    | 2.7 – 6.4          | 2008 – 4059                  | −0.6                      |
 
-The forecast period begins with very affordable prices. **Friday** and **Saturday** are public holidays, which reduces electricity demand and pushes prices down. In addition, wind power is abundant in the early days, keeping average prices at around two to three cents per kilowatt-hour. **Sunday** remains equally affordable, although wind power eases off slightly. The cheapest hours fall between Friday and Saturday, when the price dips to just over one cent per kilowatt-hour.
+The beginning of the forecast period is highly affordable. **Friday** and **Saturday** are public holidays, which keeps electricity demand lower than usual. At the same time, wind power is abundant – on both days the average output exceeds 4,000 megawatts – pushing prices down. Friday's expected average price is just 2.3 cents and Saturday's 2.9 cents per kilowatt-hour. **Sunday** sees a slight increase, but prices remain under five cents.
 
-**Monday** and **Tuesday** see a slight price increase, but levels stay moderate – average prices settle at about five cents. Wind power remains fairly plentiful. **Wednesday** marks a turning point as wind power output drops significantly. The minimum wind output on both **Wednesday** and **Thursday** falls below 2,000 megawatts, which explains the noticeably higher peak prices on both days. On Wednesday the price reaches 12.1 cents, and on Thursday 13.5 cents. Thursday is the most expensive day of the forecast period with an average of 9.5 cents. The cheapest hours are still found during the early-week public holidays, while the most expensive hours fall on Thursday's afternoon and early evening.
+**Monday's** and **Tuesday's** price expectations are moderate, with average prices of 4.8 and 5.6 cents. **Wednesday** stands out as the most expensive day of the period. The average price climbs to 8.6 cents, with a maximum of 12.0 cents. Behind this is a clear weakening of wind power: average output drops to 2,128 megawatts, with a low of just 1,168 megawatts. This low minimum wind output explains the higher peak price. **Thursday** brings prices back down to around 4.7 cents as wind power strengthens again.
 
-*Numbers decoded by Sähkövatkain-Qwen3.8-27B.* 📊
+*Sähkövatkain-Qwen3.8-27B checked the wind numbers.* ⚡️
