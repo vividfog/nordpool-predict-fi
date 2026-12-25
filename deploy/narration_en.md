@@ -1,19 +1,21 @@
-_Electricity prices remain very low on the Christmas days, but collapsing wind power pushes prices well above ten cents in the latter part of the week._
+*The weekend is very affordable, but from Monday onwards prices turn to a sharp rise, and Wednesday and Friday are the most expensive days of the forecast period.*
 
-The forecast was updated on Friday at 11:55.
+The forecast was updated on Friday at 14:58.
 
-|  | average<br>price<br>¢/kWh | min - max<br>¢/kWh | wind power<br>min - max<br>MW | average<br>temperature<br>°C |
-|:-------------|:----------------:|:----------------:|:-------------:|:-------------:|
-| **Saturday** | 2.2 | 0.6 - 3.5 | 2808 - 5706 | 1.6 |
-| **Sunday** | 1.3 | 0.5 - 1.9 | 5985 - 7604 | 1.8 |
-| **Monday** | 4.5 | 0.7 - 6.9 | 2615 - 6447 | 0.8 |
-| **Tuesday** | 6.7 | 3.7 - 9.7 | 2136 - 3163 | 0.7 |
-| **Wednesday** | 10.0 | 3.2 - 15.7 | 864 - 2517 | -0.6 |
-| **Thursday** | 11.9 | 7.7 - 15.0 | 925 - 1601 | -0.6 |
-| **Friday** | 11.2 | 5.3 - 18.6 | 413 - 2436 | -0.5 |
+| | avg<br>price<br>¢/kWh | min - max<br>¢/kWh | wind power<br>min - max<br>MW | avg<br>temperature<br>°C |
+|:---|:---:|:---:|:---:|:---:|
+| **Saturday** | 2.1 | 0.8 - 2.5 | 2814 - 5714 | 1.6 |
+| **Sunday** | 1.4 | 0.3 - 3.0 | 5955 - 7598 | 1.8 |
+| **Monday** | 4.8 | 1.1 - 8.1 | 2154 - 6450 | 0.8 |
+| **Tuesday** | 8.4 | 4.5 - 11.1 | 1510 - 2368 | 0.7 |
+| **Wednesday** | 10.8 | 4.8 - 20.2 | 432 - 2095 | -0.6 |
+| **Thursday** | 10.5 | 4.6 - 14.3 | 936 - 2136 | -0.6 |
+| **Friday** | 11.1 | 4.7 - 19.0 | 383 - 2560 | -0.5 |
 
-The forecast period begins very affordably. **Saturday** is the second Christmas day, and abundant wind power keeps the average price at around 2.2 cents. **Sunday** is the cheapest day of the period with an average price of 1.3 cents, as wind power averages close to 6,800 megawatts.
+The forecast period begins with exceptionally low prices. The average price on **Saturday** and **Sunday** stays well below two cents, and Sunday is expected to be the cheapest day of the period with an average of 1.4 cents. Both days are public holidays, and abundant wind power pushes price expectations down. Sunday's minimum price is 0.3 cents, the lowest reading of the entire week.
 
-**On Monday** the price rises to 4.5 cents, and **on Tuesday** it is 6.7 cents. Heading into Wednesday, the situation changes as wind power weakens significantly. **Wednesday's** average price climbs to 10 cents, and **on Thursday** it is 11.9 cents. Wind power production remains below 1,500 megawatts on both days. There is a price spike risk on Wednesday from 16:00 to 18:00, and on Thursday from 08:00 to 10:00. **Friday** is the New Year's Day holiday, which slightly moderates demand, but wind power's minimum drops to just 413 megawatts. The day's average price is 11.2 cents, and the maximum price could rise to 18.6 cents around 17:00. There is also a price spike risk on Friday from 16:00 to 18:00.
+**Monday** marks a clear shift toward higher prices. The average price rises to 4.8 cents and the maximum climbs to 8.1 cents. Wind power remains strong in the morning but weakens towards the evening, which is reflected in rising prices. On **Tuesday**, wind power drops below 2,500 megawatts and the average price climbs to 8.4 cents. The daily maximum is 11.1 cents. **Wednesday** and **Thursday** are the most expensive days of the period with average prices of 10.8 and 10.5 cents respectively. On both days, wind power minimum production remains very low — 432 megawatts on Wednesday and 936 megawatts on Thursday — which explains the high maximum prices. Wednesday's maximum rises to 20.2 cents, and the risk of a price spike is greatest between 8 and 10. On Thursday, the spike risk falls between 9 and 11.
 
-*Sähkövatkain-Qwen3.8-27B by the wind map.* 🌬️
+**Friday** is a public holiday, yet the average price still stands at 11.1 cents, making it the most expensive day of the period. Wind power minimum drops to just 383 megawatts, and the maximum price rises to 19.0 cents with a price spike risk between 16 and 18. The cheapest hours of the period fall in Sunday night, and the most expensive in Wednesday's morning.
+
+*Sähkövatkain-Qwen3.8-27B interpreted the numbers.* 🌬️
