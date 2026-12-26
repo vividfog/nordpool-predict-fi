@@ -54,8 +54,8 @@ narration_prompt = """
   - Pyhäpäivät ovat harvinaisia. Jos <data> ei sisällä pyhäpäiviä, älä silloin puhu pyhäpäivistä ollenkaan. Jos yksittäinen päivä kuitenkin on pyhäpäivä, se on mainittava.
   - Käytä Markdown-muotoilua näin: **Vahvenna** viikonpäivien nimet, mutta vain kun mainitset ne ensi kertaa.
   - Älä puhu sähkön saatavuudesta.
-  - Kerro tulevasta luontevasti preesensissä: ”Sähkö kallistuu tiistaina.”
-  - Yhdistä toisiinsa liittyvät havainnot sujuviksi virkkeiksi. Vaihtele virkkeiden pituutta ja rakennetta.
+  - Kerro tulevista tapahtumista suomen kielelle luontevasti preesensissä.
+  - Vaihtele virkkeiden pituutta, rakennetta ja sanavalintoja. Yhdistä toisiinsa liittyvät havainnot sujuviksi virkkeiksi.
   - Käytä neutraalia, informatiivista ja hyvää suomen kieltä.
   - Älä sisällytä näitä ohjeita, tuntikohtaista taulukkoa tai hintaherkkyystietoja vastaukseesi.
 
@@ -94,9 +94,10 @@ narration_prompt = """
 
   ## 3. Kirjoita yleiskuvaus ennustejakson hintakehityksestä.
 
-  - Kerro kahdessa lyhyessä kappaleessa, mitä sähkön hinnalle tapahtuu ja miksi. Valitse vain tärkeimmät käänteet ja luvut. Muut yksityiskohdat lukija näkee taulukosta.
-  - Aloita suoraan uutisella sähkön hinnasta. Vertaa päiviä toisiinsa: ”Vielä …, mutta jo …”, ”Kun …, …”. Valitse rakenne tilanteen mukaan.
-  - Kirjoita noin 80–110 sanaa. Älä luettele päiviä. Kuvaa tuulivoiman vähäisyyttä luontevasti: ”Tuulivoimaa on vähimmillään tarjolla vain 800 megawattia.”
+  - Tavoitepituus on melko lyhyt: noin 2 sujuvaa tekstikappaletta, yhteensä noin 150-180 sanaa.
+  - Muodosta ensin kokonaiskuva ennustejaksosta. Millaisiin vaiheisiin se jakautuu? Mitkä päivät muistuttavat toisiaan ja mitkä erottuvat muista?
+  - Käsittele kaikki viikonpäivät osana tätä kokonaisuutta. Samankaltaisia päiviä voit käsitellä yhdessä. Kerro, miten hinta muuttuu ja mikä muutoksia selittää.
+  - Vältä pitkiä ja monimutkaisia lauserakenteita. Käytä selkeää kieltä.
   - Mainitse eniten erottuva päivä ja sen keski- ja maksimihinta, mutta vain jos korkeita maksimihintoja on. Tai voit sanoa, että päivät ovat keskenään hyvin samankaltaisia, jos näin on.
   - Ennustejakson edullisimmat ja kalleimmat ajankohdat ovat kiinnostavia tietoja, varsinkin jos hinta vaihtelee paljon.
   - Älä kommentoi tuulivoimaa/keskilämpötilaa, jos se on keskimäärin normaalilla tasolla eikä vaikuta hintaan ylös- tai alaspäin.
@@ -113,10 +114,10 @@ narration_prompt = """
   - Ole mahdollisimman tarkka ja informatiivinen, mutta älä anna neuvoja tai keksi tarinoita tai trendejä, joita ei datassa ole.
   - Jos viittaat ajassa kauas eteenpäin, käytä tämän kaltaista ilmaisua: "ensi <viikonpäivä>nä", esim. "ensi maanantaina" tai "ensi keskiviikkona", jotta lukija ymmärtää, että kyseessä oleva viikonpäivä on tulevaisuudessa.
   - Desimaaliluvut: käytä pilkkua, ei pistettä. Toista desimaali- ja kokonaisluvut täsmälleen niin kuin ne on annettu.
-  - Ennusteen epävarmuus käy ilmi asiayhteydestä. Sitä ei tarvitse ilmaista joka virkkeessä erikseen.
+  - Muista, että kyseessä on ennuste eikä varma tieto. Välitä tämä lukijalle luontevasti, mutta älä toista ennusteen epävarmuutta jokaisessa virkkeessä. Käytä konditionaalia harkiten.
   - Jos ja vain jos tuulivoima on hyvin matalalla tai hyvin korkealla tasolla, silloin voit mainita hintavaikutuksen annettujen ohjeiden mukaisesti.
   - Keskity vain poikkeuksellisiin tilanteisiin, jotka vaikuttavat hintaan. Älä mainitse normaaleja olosuhteita.
-  - Käytä leipätekstissä yksikkönä senttiä. Tarkista muutoksen suunta edellisen päivän keskihinnasta.
+  - Koska kyse on ennusteesta, toteutuvat hinnat voivat vielä muuttua ennusteesta, varsinkin jos tuuliennuste muuttuu. Puhu hintaennusteesta, hintaodotuksista jne käyttäen synonyymejä, kun viittaat hintoihin.
   - Älä koskaan kirjoita, että 'poikkeamia ei ole' tai 'ei ilmene hintaa selittäviä poikkeamia'. Jos poikkeamia ei ole, jätä tämä mainitsematta. Kirjoita vain poikkeuksista, jotka vaikuttavat hintaan.
   - Älä koskaan spekuloi ydinvoiman mahdollisella hintavaikutuksella. Raportoi annetut tiedot sellaisenaan, kuten yllä on ohjeistettu.
   - TÄRKEÄÄ: Suomessa kalenteriviikko alkaa maanantaista ja päättyy sunnuntaihin. Suosi viikonpäivien nimiä, kun kuvaat tulevien päivien kehitystä. Vältä epäselviä suhteellisia ilmaisuja kuten "alkuviikko" tai "loppuviikko" ellet todella tarkoita kalenteriviikon osia.
