@@ -1,19 +1,19 @@
-*The electricity price forecast remains exceptionally low on Sunday, but on the other days of the forecast period average prices rise to a clearly higher level and hourly price fluctuations increase.*
+*According to the forecast, electricity prices will be lowest on Sunday and highest on Wednesday, when the day’s average price will be the highest of the entire period at 12.7 cents.*
 
-The forecast was updated on Saturday at 02:56.
+The forecast was updated on Saturday at 08:56.
 
-|  | average-<br>price<br>¢/kWh | min - max<br>¢/kWh | wind power<br>min - max<br>MW | average-<br>temperature<br>°C |
+|          | average<br>price<br>¢/kWh | min - max<br>¢/kWh | wind power<br>min - max<br>MW | average<br>temperature<br>°C |
 |:-------------|:----------------:|:----------------:|:-------------:|:-------------:|
-| **Sunday** | 1.4 | 0.3 - 2.4 | 6086 - 7558 | 1.8 |
-| **Monday** | 5.8 | 1.1 - 9.4 | 2113 - 6821 | 0.8 |
-| **Tuesday** | 9.0 | 5.8 - 11.8 | 1390 - 2180 | 0.7 |
-| **Wednesday** | 11.0 | 4.7 - 22.0 | 424 - 2326 | -0.6 |
-| **Thursday** | 6.1 | 3.3 - 9.6 | 2015 - 4572 | -0.6 |
-| **Friday** | 10.1 | 3.4 - 17.7 | 537 - 3536 | -0.5 |
-| **Saturday** | 9.4 | 6.4 - 13.6 | 555 - 1843 | -0.7 |
+| **Sunday** | 1.2 | 0.3 - 2.3 | 6047 - 7611 | 1.8 |
+| **Monday** | 4.9 | 1.0 - 7.9 | 2030 - 6864 | 0.8 |
+| **Tuesday** | 8.3 | 4.8 - 11.1 | 1589 - 2637 | 0.7 |
+| **Wednesday** | 12.7 | 7.7 - 21.6 | 326 - 1727 | -0.6 |
+| **Thursday** | 8.1 | 5.4 - 10.0 | 1208 - 3497 | -0.6 |
+| **Friday** | 10.0 | 4.0 - 17.3 | 423 - 3885 | -0.5 |
+| **Saturday** | 9.3 | 6.3 - 13.3 | 825 - 2039 | -0.7 |
 
-The lowest average price of the forecast period, 1.4 cents, is expected on **Sunday**. Hourly prices in the forecast range between 0.3 and 2.4 cents, and abundant wind power explains the low price level. The lowest hourly price, 0.3 cents, is expected at night. On **Monday**, the average price rises to 5.8 cents, and the highest hourly price is expected to be 9.4 cents. On **Tuesday**, the average price rises to 9.0 cents, and weak wind power raises the price somewhat. On **Thursday**, the average price is expected to be 6.1 cents. Hourly prices are expected to range between 3.3 and 9.6 cents.
+On **Sunday**, the average price will remain at 1.2 cents and the day’s prices will stay low because the forecast shows exceptionally abundant wind power. The day’s price expectations will range from 0.3 to 2.3 cents, and the lowest price is expected overnight. On **Monday**, the average price will rise to 4.9 cents, and price expectations will range from 1.0 to 7.9 cents. On **Tuesday**, the average price will rise to 8.3 cents, and price expectations will range from 4.8 to 11.1 cents. Later, average prices will remain at or above 8.1 cents. On **Friday**, which is a public holiday, energy demand may be lower than normal and the price may fall. Friday’s average price will nevertheless rise to 10.0 cents.
 
-The highest average and maximum prices are expected on **Wednesday**. The average price is expected to be 11.0 cents and the maximum price 22.0 cents. Low minimum wind power production of 424 MW explains the high maximum price. The highest hourly price is expected between 09:00 and 10:00, and the price spike risk is expected between 08:00 and 10:00. **Friday** is a public holiday. Energy demand may be lower than normal, which would lower the price. The average price is expected to be 10.1 cents and the maximum price 17.7 cents. The minimum wind power production, 537 MW, also explains the high maximum price. The price spike risk is expected between 16:00 and 18:00. On **Saturday**, the average price is expected to be 9.4 cents. The minimum wind power production, 555 MW, explains the high maximum price of 13.6 cents. The price spike risk is expected between 15:00 and 17:00.
+On **Wednesday**, the forecast period’s highest average price, 12.7 cents, and highest hourly price, 21.6 cents, are expected. The higher maximum price is explained by low minimum wind power production, which remains at 326 MW. Average wind power remains at only 974 MW, which clearly raises the average price. Wednesday’s highest prices are expected in the morning, and the price spike risk applies between 7:00 and 9:00 a.m. The average wind power on **Friday** and **Saturday** will also remain below 2,500 MW, which may raise average prices somewhat. Friday’s maximum price will rise to 17.3 cents in the afternoon, and the price spike risk applies between 4:00 and 6:00 p.m. Saturday’s average price will remain at 9.3 cents and its maximum price at 13.3 cents. Saturday’s price spike risk applies between 4:00 and 6:00 p.m.
 
-*Mistral 5 Nano, watching prices.* ⚡
+*Mistral 5 Nano – price figures.* 📈
