@@ -1,19 +1,19 @@
-*Ennusteen mukaan sähkö on sunnuntaina selvästi edullisinta, kun taas keskiviikko ja perjantai muodostavat ennustejakson kalleimmat päivät.*
+*Sunnuntaina hinnat jäävät lähes nolliin, mutta ennustejakson aikana ne nousevat selvästi ja keskiviikko on sen kallein päivä.*
 
-Ennuste on päivitetty lauantaina klo 11:56.
+Ennuste on päivitetty lauantaina klo 14:57.
 
-|              | keski-<br>hinta<br>¢/kWh | min - max<br>¢/kWh | tuulivoima<br>min - max<br>MW | keski-<br>lämpötila<br>°C |
+|            | keski-<br>hinta<br>¢/kWh | min - max<br>¢/kWh | tuulivoima<br>min - max<br>MW | keski-<br>lämpötila<br>°C |
 |:-------------|:----------------:|:----------------:|:-------------:|:-------------:|
-| **sunnuntai** | 1,2 | 0,3 - 2,2 | 5687 - 7706 | 1,8 |
-| **maanantai** | 4,0 | 1,0 - 6,9 | 2882 - 7022 | 0,8 |
-| **tiistai** | 7,9 | 4,5 - 10,8 | 1611 - 2800 | 0,7 |
-| **keskiviikko** | 12,3 | 7,7 - 20,3 | 387 - 1874 | -0,6 |
-| **torstai** | 8,2 | 5,3 - 9,9 | 1354 - 3546 | -0,6 |
-| **perjantai** | 10,0 | 4,6 - 17,0 | 422 - 3710 | -0,5 |
-| **lauantai** | 8,3 | 5,8 - 11,6 | 1121 - 2314 | -0,7 |
+| **sunnuntai** | 0,2 | 0,0 - 0,3 | 5696 - 7719 | 1,8 |
+| **maanantai** | 4,0 | 0,3 - 6,4 | 2908 - 7046 | 0,8 |
+| **tiistai** | 7,4 | 4,0 - 10,4 | 1242 - 2822 | 0,7 |
+| **keskiviikko** | 10,9 | 5,1 - 19,6 | 560 - 2468 | -0,6 |
+| **torstai** | 9,9 | 5,3 - 13,6 | 1148 - 2716 | -0,6 |
+| **perjantai** | 10,1 | 4,6 - 16,4 | 452 - 2602 | -0,5 |
+| **lauantai** | 8,1 | 5,6 - 10,7 | 1121 - 2165 | -0,7 |
 
-**Sunnuntaina** odotetaan ennustejakson matalimpia hintoja. Päivän keskihintaa ennakoidaan 1,2 senttiä ja tuntihintoja 0,3–2,2 senttiä. Runsaan tuulivoiman odotetaan tukevan matalaa hintatasoa. **Maanantaina** keskihintaa ennakoidaan 4,0 senttiä ja tuntihintoja 1,0–6,9 senttiä. Tuulivoiman odotetaan vähenevän aamupäivällä, ja tuntihintojen odotetaan alkavan kohota. Maanantain korkeimman tuntihinnan odotetaan osuvan iltaan. **Tiistaina** keskihintaa ennakoidaan 7,9 senttiä ja minimihintaa 4,5 senttiä. Tuntihintojen odotetaan kohoavan enimmillään 10,8 senttiä, ja matalan tuulivoiman odotetaan tukevan keskitason nousua.
+**Sunnuntaina** odotetaan lähes nolla sentin hintoja. Päivän keskihinta jää 0,2 senttiin. Runsaasti tarjolla oleva tuulivoima selittää matalaa hintaa. **Maanantaina** keskihinta nousee 4,0 senttiin ja maksimihinta 6,4 senttiin. **Tiistaina** keskihinta nousee 7,4 senttiin ja maksimihinta 10,4 senttiin. Huippuhinta osuu kello 14:00. **Keskiviikkona** keskihinta nousee 10,9 senttiin ja maksimihinta 19,6 senttiin. Nämä ovat ennustejakson korkeimmat luvut. Huippuhinta osuu kello 09:00. Tuulivoiman vähimmäistuotanto jää keskiviikkona 560 megawattiin. Alhainen taso selittää korkeampaa maksimihintaa. Keskiviikon keskimääräinen tuulivoima jää 1341 megawattiin, mikä voi nostaa keskihintaa jonkin verran. Keskiviikon hintapiikkiriski ennustetaan klo 8–10.
 
-**Keskiviikolle** ennakoidaan ennustejakson korkeinta keski- ja maksimihintaa, 12,3 senttiä ja 20,3 senttiä. Tuulivoiman minimituotannoksi ennakoidaan vain 387 MW, ja alhaisen tuulivoiman odotetaan selittävän poikkeuksellisen korkean maksimihinnan. **Torstaina** ja **lauantaina** keskihintoja ennakoidaan 8,2 ja 8,3 senttiä. Lauantain tuntihintojen odotetaan vaihtelevan välillä 5,8–11,6 senttiä. **Perjantaina** vietetään pyhäpäivää. Pyhäpäivän energian kysyntä voi olla normaalia alhaisempi, mikä saattaa pudottaa hintaa. Perjantain keskihintaa ennakoidaan 10,0 senttiä ja maksimihintaa 17,0 senttiä. Tuulivoiman minimituotannoksi ennakoidaan 422 MW, ja alhaisen tuulivoiman odotetaan selittävän korkeaa maksimihintaa. Hintapiikkiriskiä ennakoidaan keskiviikolle klo 8–10 ja perjantaille klo 16–18.
+**Torstaina** keskihinta nousee 9,9 senttiin ja maksimihinta 13,6 senttiin. Huippuhinta osuu kello 11:00. **Perjantai** on pyhäpäivä. Energian kysyntä voi olla normaalia alhaisempi. Tämä saattaa pudottaa hintaa. Perjantain keskihinta nousee 10,1 senttiin ja maksimihinta 16,4 senttiin. Perjantain maksimihinta on ennustejakson toiseksi korkein ja osuu kello 17:00. Alhainen tuulivoiman vähimmäistuotanto, 452 megawattia, selittää perjantain korkeampaa maksimihintaa. Perjantain hintapiikkiriski ennustetaan klo 16–18. **Lauantaina** keskihinta jää 8,1 senttiin. Päivän hintahaitari pysyy 5,6–10,7 sentissä.
 
-*Mistral 5 Nano ennusti.* ⚡
+*Mistral 5 Nano laskee.* 📈
