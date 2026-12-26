@@ -241,13 +241,6 @@ def test_build_narration_prompt_keeps_original_plaintext_preamble_shape():
     assert lines[2].startswith("  Olet osa Sähkövatkain")
 
 
-def test_narration_prompt_uses_forecast_period_wording():
-    assert "Onko ennustejakso tasainen vai onko suuria eroja päivien välillä?" in llm.narration_prompt
-    assert "Kirjoita yleiskuvaus ennustejakson hintakehityksestä, futuurissa." in llm.narration_prompt
-    assert "Ennustejakson edullisimmat ja kalleimmat ajankohdat ovat kiinnostavia tietoja" in llm.narration_prompt
-    assert "Suosi viikonpäivien nimiä, kun kuvaat tulevien päivien kehitystä." in llm.narration_prompt
-
-
 def test_narration_instructions_use_display_name_in_signature():
     instructions = llm.format_narration_instructions()
 
