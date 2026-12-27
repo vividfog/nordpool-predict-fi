@@ -108,7 +108,7 @@ describe('deploy/js/windpower.js', () => {
     const base = Date.UTC(2025, 0, 1);
     stubHelsinkiMidnights(base);
     const localizedWindPower = getLocalizedText('windPower');
-    const localizedPrice = `${getLocalizedText('price')} (¢/kWh)`;
+    const localizedPrice = `${getLocalizedText('price')} (c/kWh)`;
     window.appStorage.set(storageKey, {
       [localizedWindPower]: false,
       [localizedPrice]: true,

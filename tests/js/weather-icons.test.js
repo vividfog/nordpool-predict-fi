@@ -145,8 +145,8 @@ describe('deploy/js/weather-icons.js', () => {
     expect(tooltip.textContent).toContain('Yleissääselkeää');
     expect(tooltip.textContent).toContain('Lämpötila, keskiarvo12,5 °C');
     expect(tooltip.textContent).toContain('Tuulivoimaennusteerittäin vähäinen');
-    expect(tooltip.textContent).toContain('keskiarvo1 267,3 ¢/kWh');
-    expect(tooltip.textContent).toContain('min–max1 234,5–1 300,0 ¢/kWh');
+    expect(tooltip.textContent).toContain('keskiarvo1 267,3 c/kWh');
+    expect(tooltip.textContent).toContain('min–max1 234,5–1 300,0 c/kWh');
     expect(tooltip.textContent).toContain('keskiarvo1 250 MW');
     expect(mark.getAttribute('aria-describedby')).toBe('npWeatherTooltip');
 
@@ -166,7 +166,7 @@ describe('deploy/js/weather-icons.js', () => {
     expect(tooltip.textContent).toContain('General weatherrain');
     expect(tooltip.textContent).toContain('Temperature, average12.5 °C');
     expect(tooltip.textContent).toContain('Wind-power outlookhigh');
-    expect(tooltip.textContent).toContain('average1,267.3 ¢/kWh');
+    expect(tooltip.textContent).toContain('average1,267.3 c/kWh');
   });
 
   it('aggregates actual-first price, wind power, and station temperatures by electricity day', () => {

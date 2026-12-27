@@ -501,7 +501,7 @@ function getLocalizedText(key) {
             ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'] :
             ['su', 'ma', 'ti', 'ke', 'to', 'pe', 'la'],
         'cheapest_column_duration': isEnglish ? 'Length' : 'Pituus',
-        'cheapest_column_average': isEnglish ? 'Average ¢/kWh' : 'Keskihinta ¢/kWh',
+        'cheapest_column_average': isEnglish ? 'Average c/kWh' : 'Keskihinta c/kWh',
         'cheapest_column_countdown': isEnglish ? 'Countdown' : 'Alkuun',
         'cheapest_column_start': isEnglish ? 'Starts' : 'Alkaa',
         'cheapest_waiting': isEnglish ? 'Waiting for data' : 'Odottaa tietoja',
@@ -755,7 +755,7 @@ function createBaseChartOptions(config) {
         },
         yAxis: {
             type: 'value',
-            name: config.yAxisName || '¢/kWh',
+            name: config.yAxisName || 'c/kWh',
             nameLocation: 'end',
             nameGap: 20,
             max: config.yAxisMax || (value => Math.ceil(value.max / 10) * 10),

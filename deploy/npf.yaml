@@ -30,7 +30,7 @@ all_series_config:
   show:
     offset_in_name: true
 header:
-  title: Nordpool spot FI ¢/kWh, VAT
+  title: Nordpool spot FI c/kWh, VAT
   show: true
   show_states: true
   colorize_states: true
@@ -38,7 +38,7 @@ span:
   start: day
 series:
   - entity: sensor.nordpool_kwh_fi_eur_3_10_0
-    name: Today ¢/kWh
+    name: Today c/kWh
     type: column
     float_precision: 1
     stroke_width: 0
@@ -66,11 +66,11 @@ series:
       - value: 30
         color: purple
   - entity: sensor.nordpool_kwh_fi_eur_3_10_0
-    name: Tomorrow ¢/kWh
+    name: Tomorrow c/kWh
     type: column
     float_precision: 1
     opacity: 1
-    unit: ¢/kWh
+    unit: c/kWh
     stroke_width: 0
     data_generator: |
       return entity.attributes.raw_tomorrow.map((entry) => {
@@ -95,12 +95,12 @@ series:
       in_header: false
       extremas: true
   - entity: sensor.nordpool_kwh_fi_eur_3_10_0
-    name: Prediction ¢/kWh
+    name: Prediction c/kWh
     type: column
     float_precision: 1
     stroke_width: 0
     opacity: 1
-    unit: ¢/kWh
+    unit: c/kWh
     show:
       in_header: false
       legend_value: false

@@ -352,9 +352,9 @@ def llm_generate(df_daily, df_intraday, helsinki_tz, deploy=False, commit=False)
         if row["holiday_any"]:
             prompt += "  - Tämä on pyhäpäivä. Energian kysyntä voi olla normaalia alhaisempi, mikä saattaa pudottaa hintaa.\n"
         prompt += (
-            f"  - Pörssisähkön odotettu hinta ¢/kWh: {row['PricePredict_cpkWh_min']} - "
+            f"  - Pörssisähkön odotettu hinta c/kWh: {row['PricePredict_cpkWh_min']} - "
             f"{row['PricePredict_cpkWh_max']}, "
-            f"päivän odotettu keskihinta {row['PricePredict_cpkWh_mean']} ¢/kWh.\n"
+            f"päivän odotettu keskihinta {row['PricePredict_cpkWh_mean']} c/kWh.\n"
         )
         prompt += (
             f"  - Tuulivoima MW: {row['WindPowerMW_min']} - "

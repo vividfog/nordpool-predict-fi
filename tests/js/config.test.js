@@ -237,7 +237,7 @@ describe('deploy/js/config.js', () => {
   });
 
   it('formats tooltips and axis labels', () => {
-    const formatter = createTooltipFormatter({ Nordpool: '¢/kWh' });
+    const formatter = createTooltipFormatter({ Nordpool: 'c/kWh' });
     const result = formatter([{
       axisValue: Date.UTC(2025, 0, 1, 12),
       seriesName: 'Nordpool',
@@ -245,7 +245,7 @@ describe('deploy/js/config.js', () => {
       value: [Date.UTC(2025, 0, 1, 12), 13.4],
       marker: '*'
     }]);
-    expect(result).toContain('13,4 ¢/kWh');
+    expect(result).toContain('13,4 c/kWh');
 
     setPathname('/index_en.html');
     expect(formatter([{
@@ -254,7 +254,7 @@ describe('deploy/js/config.js', () => {
       seriesType: 'line',
       value: [Date.UTC(2025, 0, 1, 12), 13.4],
       marker: '*'
-    }])).toContain('13.4 ¢/kWh');
+    }])).toContain('13.4 c/kWh');
 
     const axisFormatter = createXAxisFormatter(true);
     expect(axisFormatter(Date.UTC(2025, 0, 2))).toBe('2.1.');

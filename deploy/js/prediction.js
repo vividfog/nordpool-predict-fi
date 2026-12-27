@@ -309,7 +309,7 @@ function processPredictionPayload(npfData, scaledPriceData, sahkotinCsv) {
                 return null;
             }
             var localTime = new Date(parsedTime).toString();
-            console.log(`Sähkötin timestamp: ${localTime}, Price: ${numericPrice} ¢/kWh`);
+            console.log(`Sähkötin timestamp: ${localTime}, Price: ${numericPrice} c/kWh`);
             return [parsedTime, numericPrice];
         })
         .filter(item => Array.isArray(item));
@@ -338,7 +338,7 @@ function processPredictionPayload(npfData, scaledPriceData, sahkotinCsv) {
     // Debug logs
     npfSeriesData.forEach(item => {
         var localTime = new Date(item[0]).toString();
-        console.log(`Prediction timestamp: ${localTime}, Price: ${item[1]} ¢/kWh`);
+        console.log(`Prediction timestamp: ${localTime}, Price: ${item[1]} c/kWh`);
     });
 
     // Create a map of timestamps to predicted prices for later reference

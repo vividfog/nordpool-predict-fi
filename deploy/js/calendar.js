@@ -298,7 +298,7 @@
             minimumFractionDigits: 1,
             maximumFractionDigits: 1
         });
-        let tooltip = `${stamp}<br/>${rounded} ¢/kWh`;
+        let tooltip = `${stamp}<br/>${rounded} c/kWh`;
 
         if (Array.isArray(detail) && detail.length > 1) {
             const tzNameFormatter = new Intl.DateTimeFormat(locale, {
@@ -327,7 +327,7 @@
                         minimumFractionDigits: 1,
                         maximumFractionDigits: 1
                     });
-                    tooltip += `<br/>${label}: ${localizedPrice} ¢/kWh`;
+                    tooltip += `<br/>${label}: ${localizedPrice} c/kWh`;
                 });
         }
 
@@ -340,7 +340,7 @@
         }
         const minFinite = Number.isFinite(band.min) ? band.min : null;
         const maxFinite = Number.isFinite(band.max) ? band.max : null;
-        const unit = '¢/kWh';
+        const unit = 'c/kWh';
 
         if (minFinite === null && maxFinite === null) {
             return '';

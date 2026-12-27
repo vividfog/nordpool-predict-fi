@@ -45,8 +45,8 @@ series:
     stroke_width: 0
     opacity: 0.33
     fill_raw: 'null'
-    unit: ¢/kWh
-    name: Nordpool ¢/kWh
+    unit: c/kWh
+    name: Nordpool c/kWh
     show:
       in_header: false
       legend_value: false
@@ -85,8 +85,8 @@ series:
     float_precision: 3
     stroke_width: 2
     opacity: 1
-    unit: ¢/kWh
-    name: Nordpool ¢/kWh Prediction
+    unit: c/kWh
+    name: Nordpool c/kWh Prediction
     color_threshold:
       - value: 0
         color: dodgerblue

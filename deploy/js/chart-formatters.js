@@ -72,7 +72,7 @@
                         maximumFractionDigits: 1
                     })
                     : '-';
-                const unitLabel = seriesNameMappings[item.seriesName] || '¢/kWh';
+                const unitLabel = seriesNameMappings[item.seriesName] || 'c/kWh';
                 result += `${item.marker} ${item.seriesName}: ${valueRounded} ${unitLabel}<br/>`;
             });
 

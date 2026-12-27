@@ -258,7 +258,7 @@ function loadWindPowerData(token) {
                 .map(item => [item[0], item[1]])
                 .filter(item => item[0] > overlapThreshold);
 
-            const localizedPrice = getLocalizedText('price') + ' (¢/kWh)';
+            const localizedPrice = getLocalizedText('price') + ' (c/kWh)';
             const localizedWindPower = getLocalizedText('windPower');
 
             const barColor = getWindBarColor();

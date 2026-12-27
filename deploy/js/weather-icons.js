@@ -270,8 +270,8 @@
         const children = [heading, createDescriptionList(contextRows)];
         if (summary?.price) {
             children.push(createMetricSection(copy.tooltip.price, [
-                [copy.tooltip.average, `${formatNumber(summary.price.average, 1)} ¢/kWh`],
-                [copy.tooltip.range, `${formatNumber(summary.price.min, 1)}–${formatNumber(summary.price.max, 1)} ¢/kWh`]
+                [copy.tooltip.average, `${formatNumber(summary.price.average, 1)} c/kWh`],
+                [copy.tooltip.range, `${formatNumber(summary.price.min, 1)}–${formatNumber(summary.price.max, 1)} c/kWh`]
             ]));
         }
         if (summary?.windPower) {
