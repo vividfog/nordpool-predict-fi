@@ -5,9 +5,6 @@ export default defineConfig({
     environment: 'jsdom',
     setupFiles: ['tests/js/setup.js'],
     globals: true,
-    fakeTimers: {
-      enableGlobally: false
-    },
     include: ['tests/js/**/*.test.{js,ts}'],
     coverage: {
       provider: 'v8',

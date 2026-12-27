@@ -10,6 +10,11 @@ const baseDependencies = [
 ];
 
 export function loadScript(relativePath, options = {}) {
+  // A fresh page bootstrap must not inherit subscribers from an earlier page.
+  if (relativePath === 'deploy/js/config.js') {
+    loadedScripts.delete('deploy/js/prediction-store.js');
+    delete window.latestPredictionData;
+  }
   if (!baseDependencies.includes(relativePath)) {
     for (const dependency of baseDependencies) {
       if (!loadedScripts.has(dependency)) {

@@ -248,7 +248,6 @@ def update_windpower(df, fingrid_api_key):
 
     try:
         ws_model = train_windpower_xgb(df_training)
-        trained_columns = list(df_training.columns)  # Save the trained column order
     except Exception as e:
         logger.error(f"XGBoost training failed: {e}", exc_info=True)
         raise RuntimeError("XGBoost training for a wind power model failed.")
@@ -272,9 +271,7 @@ def update_windpower(df, fingrid_api_key):
 
         X_missing_df = pd.DataFrame(features)
         if not X_missing_df.empty:
-            # Filter trained_columns to only include columns present in X_missing_df
-            trained_columns = [col for col in trained_columns if col in X_missing_df.columns]
-            X_missing_df = X_missing_df[sorted(trained_columns)]  # Reorder columns to match training
+            X_missing_df = X_missing_df[sorted(X_missing_df.columns)]
 
             # Predict with XGB via the booster API to avoid CPU/GPU device mismatch warnings.
             # Using booster_predict bypasses the wrapper's inplace_predict path that triggers the

@@ -10,9 +10,7 @@ Functions:
 import os
 import sys
 import json
-import numpy as np
 import pandas as pd
-from typing import Tuple
 from sklearn.model_selection import train_test_split
 import xgboost as xgb
 from .logger import logger
@@ -20,61 +18,31 @@ from .xgb_utils import configure_cuda
 
 pd.options.mode.copy_on_write = True
 
-def preprocess_data(df: pd.DataFrame) -> Tuple[np.ndarray, np.ndarray]:
-    # logger.info(f"Preprocess: Starting data preprocessing")
+def preprocess_data(df: pd.DataFrame) -> tuple[pd.DataFrame, pd.Series]:
+    for column in ('WindPowerCapacityMW', 'WindPowerMW'):
+        if column not in df.columns:
+            logger.error(f"'{column}' column not found.")
+            sys.exit(1)
 
-    df['timestamp'] = pd.to_datetime(df['timestamp'])
-    df['hour'] = df['timestamp'].dt.hour
-    df['hour_sin'] = np.sin(2 * np.pi * df['hour'] / 24)
-    df['hour_cos'] = np.cos(2 * np.pi * df['hour'] / 24)
+    wind = df[[col for col in df.columns if col.startswith(('ws_', 'eu_ws_'))]]
+    temperatures = df[[col for col in df.columns if col.startswith('t_')]]
+    capacity = df['WindPowerCapacityMW'].ffill()
+    target = 'WindProductionPercent'
+    training = pd.concat([
+        wind,
+        temperatures,
+        capacity,
+        wind.mean(axis=1).rename('Avg_WindSpeed'),
+        wind.var(axis=1).rename('WindSpeed_Variance'),
+        (df['WindPowerMW'] / capacity).rename(target),
+    ], axis=1).dropna()
 
-    if 'WindPowerCapacityMW' in df.columns:
-        df['WindPowerCapacityMW'] = df['WindPowerCapacityMW'].ffill()
-    else:
-        logger.error("'WindPowerCapacityMW' column not found.", exc_info=True)
-        sys.exit(1)
-
-    if 'WindPowerMW' in df.columns and 'WindPowerCapacityMW' in df.columns:
-        df['WindProductionPercent'] = df['WindPowerMW'] / df['WindPowerCapacityMW']
-    else:
-        logger.error("'WindPowerMW' or 'WindPowerCapacityMW' column not found.", exc_info=True)
-        sys.exit(1)
-
-    ws_cols = [col for col in df.columns if col.startswith("ws_") or col.startswith("eu_ws_")]
-    t_cols = [col for col in df.columns if col.startswith("t_")]
-
-    if not all(col in df.columns for col in ws_cols):
-        missing_ws_cols = [col for col in ws_cols if col not in df.columns]
-        raise KeyError(f"[ERROR] Missing wind speed columns: {missing_ws_cols}")
-    df['Avg_WindSpeed'] = df[ws_cols].mean(axis=1)
-    df['WindSpeed_Variance'] = df[ws_cols].var(axis=1)
-
-    feature_columns = ws_cols + t_cols + [
-        # 'hour_sin', 'hour_cos', # 2025-01-01: Consider adding these later
-        'WindPowerCapacityMW',
-        'Avg_WindSpeed',
-        'WindSpeed_Variance'
-    ]
-
-    target_col = 'WindProductionPercent'
-
-    missing_cols = [col for col in feature_columns if col not in df.columns]
-    if missing_cols:
-        raise KeyError(f"[ERROR] Missing feature columns: {missing_cols}")
-
-    if target_col not in df.columns:
-        raise KeyError(f"[ERROR] Target column '{target_col}' not found in dataframe.")
-
-    initial_count = df.shape[0]
-    df.dropna(subset=feature_columns + [target_col], inplace=True)
-    dropped_count = initial_count - df.shape[0]
-    if dropped_count > 0:
+    dropped_count = len(df) - len(training)
+    if dropped_count:
         logger.info(f"Dropped {dropped_count} rows with NaN values.")
 
-    X = df[feature_columns]
-    y = df[target_col]
-
-    return X, y
+    y = training.pop(target)
+    return training, y
 
 def train_windpower_xgb(df: pd.DataFrame):
     # logger.info(f"Train model: Reading hyperparameters")
@@ -119,7 +87,8 @@ def train_windpower_xgb(df: pd.DataFrame):
     logger.info(f"WS model features: {', '.join(X_features.columns)}")
     
     # Print tail of the training data
-    logger.info(f"Training with Fingrid wind power data up to {df['timestamp'].max()}, with tail:")
+    last_timestamp = df.loc[X_features.index, 'timestamp'].max()
+    logger.info(f"Training with Fingrid wind power data up to {last_timestamp}, with tail:")
     print(X_features.tail())
     
     # Train the model
