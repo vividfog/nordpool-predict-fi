@@ -1,19 +1,19 @@
-*Monday is clearly the most affordable day of the forecast period; from Tuesday to Sunday, average prices range from 7.5 to 9.8 cents, with Sunday standing out at the highest level.*
+*Abundant wind power keeps Monday's prices unusually low, but forecast average prices remain high on the other days, with Sunday standing out for its peak prices.*
 
-The forecast was updated on Sunday at 14:56.
+The forecast was updated on Sunday at 21:30.
 
-|             | average-<br>price<br>¢/kWh | min - max<br>¢/kWh | wind power<br>min - max<br>MW | average<br>temperature<br>°C |
+|  | average<br>price<br>¢/kWh | min - max<br>¢/kWh | wind power<br>min - max<br>MW | average<br>temperature<br>°C |
 |:-------------|:----------------:|:----------------:|:-------------:|:-------------:|
-| **Monday** | 2.4 | 0.3 - 3.9 | 2994 - 6171 | 0.8 |
-| **Tuesday** | 7.5 | 2.4 - 11.3 | 852 - 2817 | 0.7 |
-| **Wednesday** | 9.2 | 6.9 - 13.3 | 816 - 2533 | -0.6 |
-| **Thursday** | 9.6 | 5.2 - 13.3 | 1362 - 2168 | -0.6 |
-| **Friday** | 9.3 | 4.7 - 12.5 | 1008 - 2328 | -0.5 |
-| **Saturday** | 8.1 | 6.1 - 10.0 | 1696 - 3019 | -0.7 |
-| **Sunday** | 9.8 | 7.2 - 15.0 | 653 - 2433 | -0.6 |
+| **Monday** | 2.4 | 0.3 - 3.9 | 3502 - 6098 | 0.8 |
+| **Tuesday** | 7.6 | 2.4 - 10.8 | 852 - 3268 | 0.7 |
+| **Wednesday** | 10.5 | 7.4 - 13.3 | 840 - 2631 | -0.6 |
+| **Thursday** | 9.3 | 7.1 - 12.6 | 1042 - 2603 | -0.6 |
+| **Friday** | 7.7 | 4.2 - 11.1 | 851 - 2696 | -0.5 |
+| **Saturday** | 8.4 | 6.1 - 10.2 | 1177 - 2046 | -0.7 |
+| **Sunday** | 10.4 | 7.4 - 15.3 | 550 - 1786 | -0.6 |
 
-Prices are initially low in the forecast period. On **Monday**, average wind power is 4,880 MW, and strong winds explain the low prices. The day's average price is 2.4 ¢/kWh, and hourly prices remain within 0.3–3.9 cents. On **Tuesday**, the average price rises to 7.5 cents as average wind power falls to just 1,750 MW. The day's minimum production is 852 MW, which explains the maximum price of 11.3 cents. On **Wednesday** and **Thursday**, average prices are 9.2 and 9.6 ¢/kWh. Average wind power is 1,545 MW on Wednesday and 1,698 MW on Thursday. Low minimum production explains both days' maximum price of 13.3 cents.
+The price forecast has one clearly standout day. On **Monday**, the expected average price is 2.4 cents, and hourly prices remain between 0.3 and 3.9 cents. Abundant wind power explains the low price level. The lowest individual price is on Monday at 00:00, at 0.3 cents. On **Tuesday**, the average price rises to 7.6 cents, and on **Wednesday** to 10.5 cents. Average wind power production is lower than on Monday and remains at a low level on the other days, supporting the higher price levels. After Tuesday and Wednesday, the price level remains high, but there are differences between individual days.
 
-**Friday** is a public holiday, which may reduce energy demand and the price. However, the forecast average price is 9.3 ¢/kWh and the maximum is 12.5 cents. Average wind power is 1,548 MW, and the day's minimum wind power is only 1,008 MW. Low minimum production explains the maximum price of 12.5 cents. **Saturday** has an average price of 8.1 cents, and hourly prices remain within 6.1–10.0 cents. **Sunday**'s average price rises to 9.8 cents and its maximum price to 15.0 cents. Sunday's minimum wind power is only 653 MW, which explains the highest maximum price. Price spike risks apply on Tuesday between 18:00 and 20:00 and on Sunday between 9:00 and 11:00.
+On **Thursday**, the average price is 9.3 cents, close to Wednesday's level. **Friday** is a public holiday, so energy demand may be lower than usual and the price may fall; the expected average price is 7.7 cents. On **Saturday**, the average price is 8.4 cents. **Sunday** stands out from the other days with the highest maximum price: the average price is 10.4 cents and the maximum is 15.3 cents at 10:00. Sunday's minimum wind power production is only 550 megawatts, which explains the higher maximum price. On Sunday morning prices rise clearly, and in the afternoon the price remains above 10 cents, so there is clear variation within the day. Price spike risks are marked for Friday from 16:00–18:00 and for Sunday from 09:00–11:00.
 
-*Interpreted by Mistral 5 Nano.* ⚡
+*Interpreted by Mistral 5 Nano.* 📈
