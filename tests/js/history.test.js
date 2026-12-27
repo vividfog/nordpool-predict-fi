@@ -11,7 +11,11 @@ describe('deploy/js/history.js', () => {
 
     document.body.innerHTML = `
       <div id="historyChart"></div>
-      <div class="history-toggle"><button data-period="3"></button></div>
+      <div class="history-toggle">
+        <button data-period="0"></button>
+        <button data-period="3"></button>
+        <button data-period="6"></button>
+      </div>
       <select id="pruneDropdown"></select>
     `;
 
@@ -95,10 +99,7 @@ describe('deploy/js/history.js', () => {
     expect(applied.series.length).toBeGreaterThan(0);
   });
 
-  it('adds Sahkotin data and applies averaging', () => {
-    const chartOptions = window.historyChart.getOption();
-    chartOptions.series.push({ name: 'Nordpool', data: [] });
-    window.historyChart.getOption.mockReturnValue(chartOptions);
+  it('preserves individual hourly Sahkotin prices by default', () => {
 
     const sahkotinSeries = [
       [Date.UTC(2025, 0, 1), 5],
@@ -106,7 +107,7 @@ describe('deploy/js/history.js', () => {
     ];
     addSahkotinDataToChart(sahkotinSeries);
     const updated = window.historyChart.setOption.mock.calls.at(-1)[0];
-    expect(updated.series.some(series => series.name === 'Nordpool')).toBe(true);
+    expect(updated.series.at(-1)).toMatchObject({ name: 'Nordpool', data: sahkotinSeries });
   });
 
   it('guards refreshes behind prediction token changes', async () => {

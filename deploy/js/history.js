@@ -71,7 +71,7 @@ const historicalUrls = dateStrings.map(date => `${baseUrl}/prediction_snapshot_$
 
 // Variables to store original chart data
 let originalData = [];
-let currentAveragePeriod = 3;
+let currentAveragePeriod = 0;
 let currentPruneOption = '120'; // Default to 5-day lookahead
 let sahkotinOriginalData = [];
 const historyStorage = window.appStorage && window.appStorage.enabled ? window.appStorage : null;
