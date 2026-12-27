@@ -1,19 +1,19 @@
-*The week's electricity price forecast shows Monday with the lowest prices, prices rising midweek, and Friday's holiday standing out with its highest hourly prices.*
+*The electricity price forecast shows low prices on Monday, a rise to a high level later, and a peak above 18 cents on Friday.*
 
-The forecast was updated on Sunday at 08:57.
+The forecast was updated on Sunday at 11:56.
 
-|  | average<br>price<br>¢/kWh | min - max<br>¢/kWh | wind power<br>min - max<br>MW | average<br>temperature<br>°C |
+|              | average<br>price<br>¢/kWh | min - max<br>¢/kWh | wind power<br>min - max<br>MW | average<br>temperature<br>°C |
 |:-------------|:----------------:|:----------------:|:-------------:|:-------------:|
-| **Monday** | 3.2 | 0.2 - 5.8 | 3174 - 5884 | 0.8 |
-| **Tuesday** | 7.9 | 3.8 - 11.0 | 1042 - 2950 | 0.7 |
-| **Wednesday** | 9.9 | 6.4 - 17.2 | 652 - 2665 | -0.6 |
-| **Thursday** | 8.7 | 4.2 - 14.4 | 1014 - 3557 | -0.6 |
-| **Friday** | 9.7 | 4.6 - 17.8 | 332 - 2281 | -0.5 |
-| **Saturday** | 7.4 | 5.0 - 9.5 | 1980 - 3438 | -0.7 |
-| **Sunday** | 9.3 | 6.8 - 12.8 | 863 - 2574 | -0.5 |
+| **Monday** | 3.2 | -0.0 - 5.9 | 3001 - 6165 | 0.8 |
+| **Tuesday** | 8.0 | 3.6 - 11.5 | 857 - 2823 | 0.7 |
+| **Wednesday** | 9.9 | 6.8 - 13.3 | 754 - 2480 | -0.6 |
+| **Thursday** | 8.9 | 4.3 - 15.6 | 917 - 3640 | -0.6 |
+| **Friday** | 9.9 | 4.9 - 18.7 | 325 - 2164 | -0.5 |
+| **Saturday** | 7.8 | 5.1 - 10.3 | 1996 - 3398 | -0.7 |
+| **Sunday** | 9.8 | 7.2 - 14.9 | 695 - 2452 | -0.6 |
 
-On the upcoming **Monday**, the price is clearly at its lowest in the forecast period: the average price is 3.2 ¢/kWh, with an overnight minimum of 0.2 ¢/kWh. Average wind power is 4731 MW, which explains the low price level. During the day, the price rises to 5.8 ¢/kWh. On **Tuesday**, the average price is 7.9 ¢/kWh. The minimum wind power output of 1042 MW explains the day's maximum price of 11.0 ¢/kWh. On **Wednesday**, the average price is 9.9 ¢/kWh, the highest in the forecast period. The day's low minimum wind power output of 652 MW explains the higher maximum price of 17.2 ¢/kWh. The risk of price spikes applies on Wednesday from 8–10.
+According to the forecast, the price level is clearly lowest on **Monday**, with an average price of 3.2 cents. Strong wind power explains this low level, and overnight prices fall to around zero; the lowest price, -0.0 cents, occurs at 02:00. On **Tuesday**, the average price rises to 8.0 cents and the maximum price to 11.5 cents, with a price spike risk between 18:00 and 20:00. On **Wednesday**, the average price is 9.9 cents and the maximum price 13.3 cents. Low average wind power generation on Tuesday and Wednesday supports the high price level. Their minimum generation below 2,000 MW explains the high maximum prices.
 
-On **Thursday**, the average price is 8.7 ¢/kWh. The minimum wind power output of 1014 MW explains the maximum price of 14.4 ¢/kWh. **Friday** is also a public holiday. Energy demand may be lower than normal, which could reduce the price. Friday's average price is 9.7 ¢/kWh, and its maximum of 17.8 ¢/kWh is the highest in the forecast period. Its minimum wind power output of 332 MW also explains the high maximum price. The risk of price spikes applies on Friday from 10–12. On **Saturday**, the average price falls to 7.4 ¢/kWh and the maximum is 9.5 ¢/kWh, but on **Sunday** the average price rises to 9.3 ¢/kWh. Sunday's minimum wind power output of 863 MW explains the maximum price of 12.8 ¢/kWh, and the risk of price spikes applies from 9–11.
+On **Thursday**, the average price is 8.9 cents, the maximum price 15.6 cents, and the price spike risk is between 18:00 and 20:00. **Friday** is a public holiday: its average price of 9.9 cents and maximum price of 18.7 cents stand out in the forecast. Demand on the public holiday may be lower than normal and reduce the price, but Friday’s very low minimum wind power, 325 MW, explains the highest maximum price. Friday’s peak occurs at 10:00, and the price spike risk is between 09:00 and 11:00. On **Saturday**, the average price falls to 7.8 cents and the maximum price is 10.3 cents. On **Sunday**, it rises to 9.8 cents, the maximum price is 14.9 cents, and the price spike risk is between 09:00 and 11:00. Low average wind power generation on Thursday, Friday and Sunday supports the high price level. Their minimum generation below 2,000 MW explains the high maximum prices.
 
-*Prices interpreted by Mistral 5 Nano.* ⚡
+*Mistral 5 Nano, cent reader.* ⚡
