@@ -1,19 +1,19 @@
-*Sähkön hinta nousee viikonloppuna ja kallistuu ensi maanantaina selvästi, keskihintaan 13,0 senttiä koko ennustejakson korkeimmalle tasolle.*
+*Sähkön keskihinnat vaihtelevat ennustejaksolla paljon, 3,9 ja 12,7 sentin välillä; perjantai on edullisin ja ensi maanantai selvästi kallein päivä.*
 
-Ennuste on päivitetty maanantaina klo 12:01.
+Ennuste on päivitetty maanantaina klo 15:00.
 
 |  | keski-<br>hinta<br>c/kWh | min - max<br>c/kWh | tuulivoima<br>min - max<br>MW | keski-<br>lämpötila<br>°C |
 |:-------------|:----------------:|:----------------:|:-------------:|:-------------:|
-| **tiistai** | 7,5 | 2,4 - 11,3 | 1263 - 3802 | 0,7 |
-| **keskiviikko** | 10,1 | 5,8 - 13,5 | 944 - 1842 | -0,6 |
-| **torstai** | 6,6 | 3,8 - 8,3 | 1470 - 4016 | -0,6 |
-| **perjantai** | 7,9 | 4,2 - 10,5 | 873 - 2588 | -0,5 |
-| **lauantai** | 8,3 | 6,1 - 10,4 | 1274 - 2131 | -0,7 |
-| **sunnuntai** | 9,7 | 6,6 - 12,7 | 1123 - 1857 | -0,6 |
-| **maanantai** | 13,0 | 7,2 - 17,7 | 1085 - 1869 | -1,5 |
+| **tiistai** | 4,7 | 1,8 - 7,2 | 1278 - 3745 | 0,7 |
+| **keskiviikko** | 9,7 | 5,4 - 13,8 | 931 - 1816 | -0,6 |
+| **torstai** | 6,4 | 5,3 - 8,7 | 1975 - 3905 | -0,6 |
+| **perjantai** | 3,9 | 1,0 - 5,9 | 2794 - 5043 | -0,5 |
+| **lauantai** | 7,7 | 5,4 - 10,2 | 1311 - 2809 | -0,7 |
+| **sunnuntai** | 9,3 | 6,2 - 12,5 | 1111 - 1974 | -0,6 |
+| **maanantai** | 12,7 | 7,4 - 17,3 | 1104 - 1791 | -1,5 |
 
-Ennustejakso alkaa **tiistaina**, jonka keskihinta on 7,5 senttiä ja alin tuntihinta 2,4 senttiä klo 00:00. Se on jakson edullisin ajankohta. Päivän tuulivoiman keskimääräinen tuotanto on 2362 MW, mikä voi nostaa keskihintaa jonkin verran. **Keskiviikkona** keskihinta nousee 10,1 senttiin ja maksimihinta 13,5 senttiin. Hintapiikkiriski on klo 7–9, ja tuulivoiman minimituotanto 944 MW selittää korkeamman maksimihinnan. **Torstaina** keskihinta laskee 6,6 senttiin. **Perjantaina** on pyhäpäivä: energian kysyntä voi olla normaalia alhaisempi, mikä saattaa pudottaa hintaa. Päivän keskihinta on 7,9 senttiä. **Lauantaina** keskihinta on 8,3 senttiä ja päivän alin tuntihinta 6,1 senttiä.
+**Tiistain** ja **perjantain** keskihinnat jäävät jakson matalimmiksi, 4,7 ja 3,9 c/kWh. Perjantai on pyhäpäivä, jolloin energian kysyntä voi olla normaalia alhaisempi ja hinta painua alemmas. Jakson alin hinta, 1,0 c/kWh, osuu perjantain varhaisiin aamutunteihin. Perjantain ja **torstain** keskimääräinen tuulivoimantuotanto on yli 3000 MW, mikä tukee matalaa hintatasoa; torstaina keskihinta on 6,4 c/kWh. Tiistain aamun ja keskipäivän hinnat pysyvät alhaisina, vaikka heikko tuulivoima nostaa päivän keskihintaa jonkin verran.
 
-**Sunnuntaina** keskihinta nousee 9,7 senttiin, alin tuntihinta on 6,6 senttiä klo 01:00 ja maksimihinta 12,7 senttiä klo 18:00. **Ensi maanantaina** keskihinta on jakson korkein, 13,0 senttiä, ja maksimihinta 17,7 senttiä klo 10:00. Tuulivoiman keskimääräinen tuotanto on 1348 MW ja minimituotanto 1085 MW. Alhainen minimituotanto selittää päivän korkeimman tuntihinnan. Useimpina päivinä tuulivoiman keskimääräinen tuotanto jää alle 2500 MW:n, mikä voi nostaa keskihintaa jonkin verran.
+**Keskiviikko**, **lauantai**, **sunnuntai** ja **ensi maanantaina** muodostavat korkeampien hintojen vaiheen. Keskiviikon keskihinta on 9,7, lauantaina 7,7, sunnuntaina 9,3 ja ensi maanantaina 12,7 c/kWh. Heikko tuuli nostaa keskihintaa keskiviikkona, lauantaina, sunnuntaina ja ensi maanantaina. Keskiviikkona hintapiikkiriski on klo 7–9. Päivien matalat tuulivoiman minimituotannot selittävät korkeita maksimihintoja. Keskiviikon minimituotanto on vain 931 MW ja maksimihinta 13,8 c/kWh. Sunnuntaina vastaavat luvut ovat 1111 MW ja 12,5 c/kWh, lauantaina 1311 MW ja 10,2 c/kWh. Eniten erottuu ensi maanantai: matala minimituotanto 1104 MW selittää jakson korkeimman maksimihinnan 17,3 c/kWh klo 10:00.
 
-*Mistral 5 Nano* ⚡
+*Mistral 5 Nano, senttilukemat.* 📈

@@ -1,19 +1,19 @@
-*Electricity prices rise over the weekend and become significantly more expensive next Monday, when the average price reaches 13.0 cents, the highest level in the forecast period.*
+*Average prices vary widely, ranging from 3.9 to 12.7 cents; Friday is cheapest and next Monday clearly the most expensive.*
 
-The forecast was updated on Monday at 12:01.
+The forecast was updated on Monday at 15:00.
 
-|  | average-<br>price<br>cents/kWh | min - max<br>cents/kWh | wind power<br>min - max<br>MW | average-<br>temperature<br>°C |
+|  | average<br>price<br>c/kWh | min - max<br>c/kWh | wind power<br>min - max<br>MW | average<br>temperature<br>°C |
 |:-------------|:----------------:|:----------------:|:-------------:|:-------------:|
-| **Tuesday** | 7.5 | 2.4 - 11.3 | 1263 - 3802 | 0.7 |
-| **Wednesday** | 10.1 | 5.8 - 13.5 | 944 - 1842 | -0.6 |
-| **Thursday** | 6.6 | 3.8 - 8.3 | 1470 - 4016 | -0.6 |
-| **Friday** | 7.9 | 4.2 - 10.5 | 873 - 2588 | -0.5 |
-| **Saturday** | 8.3 | 6.1 - 10.4 | 1274 - 2131 | -0.7 |
-| **Sunday** | 9.7 | 6.6 - 12.7 | 1123 - 1857 | -0.6 |
-| **Monday** | 13.0 | 7.2 - 17.7 | 1085 - 1869 | -1.5 |
+| **Tuesday** | 4.7 | 1.8 - 7.2 | 1278 - 3745 | 0.7 |
+| **Wednesday** | 9.7 | 5.4 - 13.8 | 931 - 1816 | -0.6 |
+| **Thursday** | 6.4 | 5.3 - 8.7 | 1975 - 3905 | -0.6 |
+| **Friday** | 3.9 | 1.0 - 5.9 | 2794 - 5043 | -0.5 |
+| **Saturday** | 7.7 | 5.4 - 10.2 | 1311 - 2809 | -0.7 |
+| **Sunday** | 9.3 | 6.2 - 12.5 | 1111 - 1974 | -0.6 |
+| **Monday** | 12.7 | 7.4 - 17.3 | 1104 - 1791 | -1.5 |
 
-The forecast period begins on **Tuesday**, where the average price is 7.5 cents and the lowest hourly price is 2.4 cents at 00:00. This is the cheapest time in the period. The day's average wind power production is 2362 MW, which may raise the average price somewhat. **Wednesday** sees the average price rise to 10.1 cents and the maximum price to 13.5 cents. The risk of price spikes is at 07:00–09:00, and the day's minimum wind power production of 944 MW explains the higher maximum price. **Thursday** sees the average price fall to 6.6 cents. **Friday** is a public holiday: energy demand may be lower than normal, which may reduce the price. The day's average price is 7.9 cents. **Saturday** has an average price of 8.3 cents and a lowest hourly price of 6.1 cents.
+The average prices on **Tuesday** and **Friday** are the lowest of the period, at 4.7 and 3.9 c/kWh. Friday is a public holiday, when energy demand may be lower than usual and the price can fall further. The period's lowest price, 1.0 c/kWh, occurs during Friday's early morning hours. Average wind power production on Friday and **Thursday** exceeds 3000 MW, which supports a low price level; on Thursday the average price is 6.4 c/kWh. Tuesday's morning and midday prices remain low, although weak wind power raises the day's average price somewhat.
 
-On **Sunday**, the average price rises to 9.7 cents. The lowest hourly price is 6.6 cents at 01:00, and the maximum price is 12.7 cents at 18:00. Next **Monday**, the average price is the highest in the period at 13.0 cents, with a maximum price of 17.7 cents at 10:00. The average wind power production is 1348 MW and the minimum production is 1085 MW. The low minimum production explains the day's highest hourly price. On most days, average wind power production stays below 2500 MW, which may raise the average price somewhat.
+**Wednesday**, **Saturday**, **Sunday** and **next Monday** form the period's higher-price phase. Wednesday's average price is 9.7, on Saturday 7.7, on Sunday 9.3 and on next Monday 12.7 c/kWh. Weak winds raise the average price on Wednesday, Saturday, Sunday and next Monday. On Wednesday, the price spike risk is between 7:00 and 9:00. The days' low minimum wind power production explains the high maximum prices. Wednesday's minimum production is only 931 MW and the maximum price 13.8 c/kWh. On Sunday, the corresponding figures are 1111 MW and 12.5 c/kWh, and on Saturday 1311 MW and 10.2 c/kWh. Next Monday stands out most: low minimum production of 1104 MW explains the period's highest maximum price of 17.3 c/kWh at 10:00.
 
-*Mistral 5 Nano* ⚡
+*Mistral 5 Nano, cents.* 📈
