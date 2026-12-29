@@ -1,19 +1,19 @@
-*The forecast period’s electricity price is lowest on Friday, a public holiday, and highest on Tuesday, when the day’s average price rises to nearly 15 cents per kilowatt-hour.*
+*Electricity prices vary widely during the forecast period: Friday is cheapest, while Monday and Tuesday at the end of the period have higher average prices.*
 
-The forecast was updated on Tuesday at 12:01.
+The forecast was updated on Tuesday at 15:01.
 
-|              | average-<br>price<br>c/kWh | min - max<br>c/kWh | wind power<br>min - max<br>MW | average-<br>temperature<br>°C |
+|                | average<br>price<br>c/kWh | min - max<br>c/kWh | wind power<br>min - max<br>MW | average<br>temperature<br>°C |
 |:-------------|:----------------:|:----------------:|:-------------:|:-------------:|
-| **Wednesday** | 11.7 | 5.4 - 19.8 | 586 - 1191 | -0.6 |
-| **Thursday** | 8.4 | 6.0 - 11.5 | 1082 - 2967 | -0.6 |
-| **Friday** | 4.6 | 3.1 - 7.4 | 2519 - 5310 | -0.5 |
-| **Saturday** | 9.1 | 4.9 - 12.6 | 1135 - 3194 | -0.7 |
-| **Sunday** | 10.0 | 7.5 - 13.8 | 1212 - 2025 | -0.6 |
-| **Monday** | 14.3 | 8.8 - 17.8 | 928 - 1569 | -1.5 |
-| **Tuesday** | 14.7 | 9.4 - 21.2 | 494 - 1237 | -2.1 |
+| **Wednesday** | 10.1 | 4.7 - 15.8 | 584 - 1196 | -0.6 |
+| **Thursday** | 7.7 | 5.3 - 10.1 | 1079 - 3044 | -0.6 |
+| **Friday** | 4.0 | 1.2 - 5.8 | 2474 - 5391 | -0.5 |
+| **Saturday** | 9.5 | 4.7 - 13.7 | 1142 - 2581 | -0.7 |
+| **Sunday** | 10.2 | 7.5 - 12.9 | 1291 - 1934 | -0.6 |
+| **Monday** | 13.6 | 8.6 - 17.8 | 907 - 1495 | -1.5 |
+| **Tuesday** | 13.6 | 8.3 - 21.6 | 549 - 1209 | -2.1 |
 
-**Wednesday**’s average price is 11.7 c/kWh and **Thursday**’s 8.4. Wednesday’s average wind power remains at 854 megawatts, which explains the high price level. The day’s lowest price is 5.4 at night, but in the morning the price rises to 19.8 at 09:00. The risk of price spikes applies from 8:00 to 10:00. Thursday’s average price is about three cents lower than Wednesday’s. **Friday**, the public holiday may reduce energy demand, and average wind power is 3439 megawatts. The average price falls to 4.6 and the day’s entire price range is 3.1–7.4. It is the lowest average price of the period.
+On **Wednesday**, the average price is 10.1 cents, and the price ranges from 4.7 cents to 15.8 cents. Wind power averages only 849 MW, which raises the average price. On **Thursday**, the average price falls to 7.7 cents, and the price ranges from 5.3 cents to 10.1 cents. On **Friday**, the average price is 4.0 cents. As a public holiday, energy demand may be lower than usual, which may push the price down. Abundant wind power, averaging 3846 MW, partly explains the low price level. On **Saturday**, the average price rises to 9.5 cents, and prices range from 4.7 cents to 13.7 cents. On **Sunday**, the average price is 10.2 cents, with a range of 7.5–12.9 cents.
 
-On **Saturday** and **Sunday**, the average price rises to 9.1 and 10.0, and the day’s maximum prices reach 12.6 and 13.8. Sunday’s low wind power, averaging 1514 megawatts, supports the high average price. On **Monday**, the average price is 14.3 and the maximum price 17.8; on **Tuesday**, the average price rises to 14.7 and the maximum price to 21.2. On Tuesday, both the average and maximum prices are the highest of the forecast period. Average wind power continues to fall to 1198 megawatts on Monday and 915 megawatts on Tuesday. Low wind power explains the high average prices on Monday and Tuesday. Tuesday’s lowest wind power output is only 494 megawatts, which explains the highest maximum price. The risk of price spikes applies on Tuesday from 9:00 to 11:00, and the day’s highest price occurs at 10:00. Friday morning’s 3.1 remains the period’s lowest price.
+Next **Monday** and **Tuesday**, the average price rises to 13.6 cents. Monday’s highest price is 17.8 cents. Tuesday stands out with the period’s highest price: at 11:00, the price rises to 21.6 cents. The low minimum wind power production of 549 MW explains the higher maximum price, while average wind power of 960 MW raises the average price. There is a risk of price spikes on Tuesday between 10:00 and 12:00. Friday is the cheapest day of the period by average price, and its lowest price is 1.2 cents. Thursday’s average price of 7.7 cents is higher than Friday’s but lower than the average prices on Saturday and Sunday.
 
-*Mistral 5 Nano analyzes.* 📉
+*Mistral 5 Nano calculates.* ⚡
