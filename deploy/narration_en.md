@@ -1,19 +1,19 @@
-*The spot electricity price is clearly the lowest on Friday, while Monday and Tuesday stand out with high prices, and the level remains high on Wednesday.*
+*The average electricity price falls on Friday, rises over the weekend and on Monday, then falls again on Tuesday and Wednesday. The highest hourly price in the period exceeds 15 cents.*
 
-The forecast was updated on Wednesday at 03:00.
+The forecast has been updated on Wednesday at 09:01.
 
 |  | average<br>price<br>c/kWh | min - max<br>c/kWh | wind power<br>min - max<br>MW | average<br>temperature<br>°C |
 |:-------------|:----------------:|:----------------:|:-------------:|:-------------:|
-| **Thursday** | 8.9 | 4.4 - 13.4 | 941 - 4208 | -0.6 |
-| **Friday** | 2.7 | 0.9 - 4.4 | 3392 - 5739 | -0.5 |
-| **Saturday** | 9.2 | 4.1 - 12.6 | 1488 - 3400 | -0.7 |
-| **Sunday** | 9.6 | 7.9 - 12.6 | 1017 - 1548 | -0.6 |
-| **Monday** | 11.7 | 7.2 - 16.2 | 923 - 2751 | -1.5 |
-| **Tuesday** | 13.1 | 6.2 - 19.5 | 544 - 2073 | -2.1 |
-| **Wednesday** | 11.6 | 6.8 - 15.9 | 959 - 2841 | -1.8 |
+| **Thursday** | 8.9 | 4.2 - 12.5 | 1022 - 4657 | -0.6 |
+| **Friday** | 2.3 | 1.0 - 3.5 | 3421 - 6347 | -0.5 |
+| **Saturday** | 7.7 | 2.9 - 12.1 | 1955 - 3652 | -0.7 |
+| **Sunday** | 10.0 | 7.8 - 13.7 | 797 - 1879 | -0.6 |
+| **Monday** | 10.3 | 4.7 - 15.8 | 1326 - 3218 | -1.5 |
+| **Tuesday** | 5.8 | 3.8 - 8.3 | 2772 - 4158 | -2.1 |
+| **Wednesday** | 3.5 | 1.2 - 5.6 | 2797 - 5095 | -1.8 |
 
-**Thursday's** average price is 8.9 c/kWh, **Saturday's** is 9.2 c/kWh and **Sunday's** is 9.6 c/kWh, making them a similar price level. Thursday's prices range between 4.4–13.4 c/kWh. On Thursday, average wind power production of 1923 MW can raise the average price somewhat. **Friday** is a public holiday, and its average price falls to 2.7 c/kWh, the lowest in the entire forecast period. Friday's prices range between 0.9–4.4 c/kWh. Wind power averages 4685 MW on Friday, and the strong wind explains the low price. The public holiday may also reduce demand. On the remaining days, average wind power production stays below 2500 MW, which can raise average prices somewhat.
+The forecast period has two distinct price phases. On **Thursday**, the average price is 8.9 cents, and weak wind power may raise it somewhat. On **Friday**, the average price drops to 2.3 cents. It is a public holiday: demand may be lower than normal, and abundant wind power supports the low price level. On **Saturday**, the average price is 7.7 cents, but prices fluctuate between 2.9 and 12.1 cents during the day.
 
-On **Monday**, the average price is 11.7 c/kWh and the maximum is 16.2 c/kWh. Next **Tuesday**, the average price rises to the period's highest 13.1 c/kWh, and the maximum price to 19.5 c/kWh. On Monday, minimum wind power production is 923 MW and on Tuesday 544 MW; the low minimum production explains the higher maximum prices. The risk of price spikes applies on Monday from 16:00 to 18:00 and on Tuesday from 9:00 to 11:00. Next **Wednesday**, the average price remains close to Monday's level at 11.6 c/kWh, with a maximum of 15.9 c/kWh. The low minimum wind power production of 959 MW explains the high maximum price. Wednesday is a public holiday, which may reduce demand and push the price down.
+On **Sunday** and **Monday**, the average prices rise to 10.0 and 10.3 cents. Weak wind power may raise them somewhat. Minimum wind power production is 797 MW on Sunday and 1326 MW on Monday. Low minimum production explains the higher maximum prices on both days. Monday's maximum of 15.8 cents is the highest in the period, and on Sunday the price reaches 13.7 cents at 19:00. On Sunday, there is a risk of price spikes from 18:00 to 20:00. On **Tuesday**, the average price is 5.8 cents. **Wednesday** is a public holiday, and its average price is 3.5 cents. On both days, abundant wind power supports the low price level; on Wednesday, a possible decline in demand also affects it. The lowest individual hourly prices are on Friday at 15:00 (1.0 cents) and on Wednesday at 04:00 (1.2 cents). Friday has the lowest average price in the period, and Monday the highest.
 
-*Mistral 5 Nano – price guide.* 📈
+*Interpreted by Mistral 5 Nano.* 💡

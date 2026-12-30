@@ -1,19 +1,19 @@
-*Pörssisähkön hinta on perjantaina jakson selvästi edullisin, mutta maanantai ja tiistai erottuvat korkeilla hinnoilla, ja keskiviikkona taso pysyy korkealla.*
+*Sähkön keskihinta laskee perjantaina, nousee viikonloppuna ja maanantaina sekä laskee taas tiistaina ja keskiviikkona. Jakson korkein tuntihinta ylittää 15 senttiä.*
 
-Ennuste on päivitetty keskiviikkona klo 03:00.
+Ennuste on päivitetty keskiviikkona klo 09:01.
 
 |  | keski-<br>hinta<br>c/kWh | min - max<br>c/kWh | tuulivoima<br>min - max<br>MW | keski-<br>lämpötila<br>°C |
 |:-------------|:----------------:|:----------------:|:-------------:|:-------------:|
-| **torstai** | 8,9 | 4,4 - 13,4 | 941 - 4208 | -0,6 |
-| **perjantai** | 2,7 | 0,9 - 4,4 | 3392 - 5739 | -0,5 |
-| **lauantai** | 9,2 | 4,1 - 12,6 | 1488 - 3400 | -0,7 |
-| **sunnuntai** | 9,6 | 7,9 - 12,6 | 1017 - 1548 | -0,6 |
-| **maanantai** | 11,7 | 7,2 - 16,2 | 923 - 2751 | -1,5 |
-| **tiistai** | 13,1 | 6,2 - 19,5 | 544 - 2073 | -2,1 |
-| **keskiviikko** | 11,6 | 6,8 - 15,9 | 959 - 2841 | -1,8 |
+| **torstai** | 8,9 | 4,2 - 12,5 | 1022 - 4657 | -0,6 |
+| **perjantai** | 2,3 | 1,0 - 3,5 | 3421 - 6347 | -0,5 |
+| **lauantai** | 7,7 | 2,9 - 12,1 | 1955 - 3652 | -0,7 |
+| **sunnuntai** | 10,0 | 7,8 - 13,7 | 797 - 1879 | -0,6 |
+| **maanantai** | 10,3 | 4,7 - 15,8 | 1326 - 3218 | -1,5 |
+| **tiistai** | 5,8 | 3,8 - 8,3 | 2772 - 4158 | -2,1 |
+| **keskiviikko** | 3,5 | 1,2 - 5,6 | 2797 - 5095 | -1,8 |
 
-**Torstain** keskihinta 8,9 c/kWh, **lauantain** 9,2 c/kWh ja **sunnuntain** 9,6 c/kWh muodostavat hintatasoltaan samankaltaisen jakson. Torstain hinnat liikkuvat 4,4–13,4 c/kWh:n välillä. Torstaina tuulivoiman keskimääräinen tuotanto 1923 MW voi nostaa keskihintaa jonkin verran. **Perjantai** on pyhäpäivä, ja sen keskihinta laskee 2,7 c/kWh:een eli koko ennustejakson edullisimpaan lukemaan. Perjantain hinnat liikkuvat 0,9–4,4 c/kWh:n välillä. Tuulivoimaa on perjantaina keskimäärin 4685 MW, ja voimakas tuuli selittää matalaa hintaa. Pyhäpäivä voi lisäksi vähentää energian kysyntää. Muina päivinä tuulivoiman keskimääräinen tuotanto jää alle 2500 MW:n, mikä voi nostaa keskihintoja jonkin verran.
+Hinnat jakautuvat ennustejaksolla kahteen vaiheeseen. **Torstaina** keskihinta on 8,9 senttiä, ja heikko tuulivoima voi nostaa sitä jonkin verran. **Perjantaina** keskihinta putoaa 2,3 senttiin. Päivä on pyhäpäivä: kysyntä voi olla normaalia alhaisempi, ja runsas tuulivoima tukee matalaa hintatasoa. **Lauantaina** keskihinta on 7,7 senttiä, mutta päivän sisällä hinta vaihtelee 2,9–12,1 senttiin.
 
-**Maanantaina** keskihinta on 11,7 c/kWh ja maksimi 16,2 c/kWh. Ensi **tiistaina** keskihinta nousee jakson korkeimpaan 13,1 c/kWh:een ja maksimihinta 19,5 c/kWh:een. Maanantaina tuulivoiman minimituotanto on 923 MW ja tiistaina 544 MW; alhainen minimituotanto selittää korkeampia maksimihintoja. Hintapiikkiriski on maanantaina klo 16–18 ja tiistaina klo 9–11. Ensi **keskiviikkona** keskihinta pysyy lähellä maanantain tasoa 11,6 c/kWh:lla ja maksimi on 15,9 c/kWh. Alhainen tuulivoiman minimituotanto 959 MW selittää korkeaa maksimihintaa. Keskiviikko on pyhäpäivä, mikä voi vähentää kysyntää ja painaa hintaa alas.
+**Sunnuntaina** ja **maanantaina** keskihinnat nousevat 10,0 ja 10,3 senttiin. Heikko tuulivoima voi nostaa niitä jonkin verran. Sunnuntaina tuulivoiman minimituotanto on 797 MW ja maanantaina 1326 MW. Alhainen minimituotanto selittää molempien päivien korkeampia maksimihintoja. Maanantain maksimi 15,8 senttiä on jakson korkein, ja sunnuntaina hinta saavuttaa 13,7 senttiä kello 19:00. Sunnuntaina hintapiikkiriski on klo 18–20. **Tiistaina** keskihinta on 5,8 senttiä. **Keskiviikko** on pyhäpäivä, ja sen keskihinta on 3,5 senttiä. Molempina päivinä runsas tuulivoima tukee matalaa hintatasoa; keskiviikkona siihen vaikuttaa myös kysynnän mahdollinen lasku. Alimmat yksittäistunnin hinnat ovat perjantaina kello 15:00 (1,0 senttiä) ja keskiviikkona kello 04:00 (1,2 senttiä). Perjantai tarjoaa jakson matalimman keskihinnan, maanantai korkeimman.
 
-*Mistral 5 Nano – hintatulkki.* 📈
+*Mistral 5 Nano tulkitsi.* 💡
