@@ -1,19 +1,19 @@
-*Electricity prices stay low on holidays but rise next Monday, when the forecast period’s average and maximum prices peak.*
+*Electricity prices stay low Friday and Saturday, rise Sunday through Tuesday, then fall Wednesday; Tuesday is the period’s most expensive day.*
 
-The forecast was updated on Wednesday at 15:00.
+The forecast was updated on Wednesday at 21:00.
 
-| | average-<br>price<br>c/kWh | min - max<br>c/kWh | wind power<br>min - max<br>MW | average-<br>temperature<br>°C |
+|          | average<br>price<br>c/kWh | min - max<br>c/kWh | wind power<br>min - max<br>MW | average<br>temperature<br>°C |
 |:-------------|:----------------:|:----------------:|:-------------:|:-------------:|
-| **Thursday** | 9.6 | 5.9 - 11.9 | 844 - 3954 | -0.6 |
-| **Friday** | 2.7 | 0.4 - 5.3 | 3246 - 6035 | -0.5 |
-| **Saturday** | 6.8 | 2.9 - 10.8 | 1811 - 3921 | -0.7 |
-| **Sunday** | 9.9 | 8.0 - 12.6 | 1271 - 2219 | -0.6 |
-| **Monday** | 13.4 | 7.4 - 17.8 | 1068 - 2400 | -1.5 |
-| **Tuesday** | 7.9 | 4.1 - 16.3 | 1382 - 4195 | -2.1 |
-| **Wednesday** | 3.4 | 0.5 - 5.6 | 2674 - 4984 | -2.1 |
+| **Thursday** | 9.6 | 5.9 - 11.9 | 973 - 3208 | -0.6 |
+| **Friday** | 3.3 | 0.9 - 7.3 | 1987 - 5238 | -0.5 |
+| **Saturday** | 6.7 | 2.9 - 9.6 | 1659 - 3955 | -0.7 |
+| **Sunday** | 10.6 | 8.8 - 13.3 | 924 - 1426 | -0.6 |
+| **Monday** | 13.5 | 8.9 - 17.4 | 955 - 2098 | -1.5 |
+| **Tuesday** | 14.7 | 9.2 - 21.4 | 409 - 1447 | -2.1 |
+| **Wednesday** | 10.1 | 7.0 - 12.5 | 867 - 2045 | -2.1 |
 
-On **Thursday**, the average price is 9.6 cents and the maximum price is 11.9 cents. Wind power is weak, averaging 1712 megawatts, and minimum production is 844 megawatts. On **Friday**, the holiday and abundant wind power keep the average price down at 2.7 cents; the lowest price is 0.4 cents. On Friday, the price is mostly below four cents. On **Saturday**, the average price rises to 6.8 cents, and the evening maximum price is 10.8 cents. On **Sunday**, the average price is 9.9 cents and the maximum price is 12.6 cents. The price does not fall below the 8.0-cent level, and wind power is weak; minimum production is 1271 megawatts.
+**Thursday** has an average price of 9.6 cents, with wind power averaging only 1693 MW. The day’s price fluctuates between 5.9 and 11.9 cents. **Friday** is a public holiday, which may reduce energy demand. Strong wind power, averaging 3784 MW, pushes the average price down to 3.3 cents. The day’s lowest price is 0.9 cents. **Saturday** has an average price of 6.7 cents, with wind power averaging 3250 MW.
 
-On **Monday**, the forecast period is at its most expensive: the average price is 13.4 cents and the maximum price is 17.8 cents. Wind power averages only 1516 megawatts. The low minimum production, 1068 megawatts, explains the higher maximum price. On **Tuesday**, low minimum production, 1382 megawatts, explains the higher morning maximum price of 16.3 cents. In the afternoon, wind power rises to 4195 megawatts, and the price falls mostly to 4–8 cents; the average price is 7.9 cents. On **Wednesday**, it is a holiday, and abundant wind power and demand lower than usual keep the average price at 3.4 cents. From 01:00–07:00, the price is below two cents. The cheapest prices of the period are on Friday and Wednesday early in the morning, and the most expensive on Monday in the afternoon and evening.
+The average price rises to 10.6 cents on **Sunday**, 13.5 cents on the coming **Monday**, and 14.7 cents on the coming **Tuesday**. Minimum wind power output is 924 MW, 955 MW, and 409 MW, respectively. Low minimum wind power production explains these days’ higher maximum prices. Tuesday stands out with a maximum price of 21.4 cents. The risk of price spikes applies on Sunday from 16:00 to 18:00 and on Tuesday from 9:00 to 11:00. On the coming **Wednesday**, the average price is 10.1 cents and wind power averages 1716 MW. A public holiday may reduce energy demand and the price.
 
-*Forecast by Mistral 5 Nano.* ⚡
+*Mistral 5 Nano – price calculation.* 📈
