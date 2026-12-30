@@ -1,19 +1,19 @@
-*Sähkön keskihinta laskee perjantaina, nousee viikonloppuna ja maanantaina sekä laskee taas tiistaina ja keskiviikkona. Jakson korkein tuntihinta ylittää 15 senttiä.*
+*Sähkön hinnat vaihtelevat ennustejaksolla voimakkaasti: perjantai ja ensi keskiviikko ovat edullisimmat, kun taas ensi maanantai nousee jakson kalleimmaksi päiväksi.*
 
-Ennuste on päivitetty keskiviikkona klo 09:01.
+Ennuste on päivitetty **keskiviikkona** klo 13:31.
 
-|  | keski-<br>hinta<br>c/kWh | min - max<br>c/kWh | tuulivoima<br>min - max<br>MW | keski-<br>lämpötila<br>°C |
+|              | keski-<br>hinta<br>c/kWh | min - max<br>c/kWh | tuulivoima<br>min - max<br>MW | keski-<br>lämpötila<br>°C |
 |:-------------|:----------------:|:----------------:|:-------------:|:-------------:|
-| **torstai** | 8,9 | 4,2 - 12,5 | 1022 - 4657 | -0,6 |
-| **perjantai** | 2,3 | 1,0 - 3,5 | 3421 - 6347 | -0,5 |
-| **lauantai** | 7,7 | 2,9 - 12,1 | 1955 - 3652 | -0,7 |
-| **sunnuntai** | 10,0 | 7,8 - 13,7 | 797 - 1879 | -0,6 |
-| **maanantai** | 10,3 | 4,7 - 15,8 | 1326 - 3218 | -1,5 |
-| **tiistai** | 5,8 | 3,8 - 8,3 | 2772 - 4158 | -2,1 |
-| **keskiviikko** | 3,5 | 1,2 - 5,6 | 2797 - 5095 | -1,8 |
+| **torstai** | 9,4 | 4,8 - 12,9 | 846 - 3898 | -0,6 |
+| **perjantai** | 2,3 | 0,6 - 4,6 | 3201 - 5954 | -0,5 |
+| **lauantai** | 7,3 | 2,4 - 11,9 | 2050 - 3891 | -0,7 |
+| **sunnuntai** | 10,2 | 8,0 - 13,3 | 951 - 2046 | -0,6 |
+| **maanantai** | 10,3 | 4,3 - 16,7 | 1433 - 3199 | -1,5 |
+| **tiistai** | 6,2 | 3,5 - 9,2 | 2663 - 4328 | -2,1 |
+| **keskiviikko** | 3,2 | 0,4 - 5,5 | 2844 - 5069 | -2,1 |
 
-Hinnat jakautuvat ennustejaksolla kahteen vaiheeseen. **Torstaina** keskihinta on 8,9 senttiä, ja heikko tuulivoima voi nostaa sitä jonkin verran. **Perjantaina** keskihinta putoaa 2,3 senttiin. Päivä on pyhäpäivä: kysyntä voi olla normaalia alhaisempi, ja runsas tuulivoima tukee matalaa hintatasoa. **Lauantaina** keskihinta on 7,7 senttiä, mutta päivän sisällä hinta vaihtelee 2,9–12,1 senttiin.
+Ennustejakso alkaa korkeammalla hintatasolla, mutta vaihtelu on selvää. Keskihinta on **torstaina** 9,4 senttiä ja tuntihinnat vaihtelevat välillä 4,8–12,9 senttiä. Heikko tuuli, 1712 megawattia keskimäärin, nostaa hintatasoa, ja minimituotanto jää 846 megawattiin. Keskihinta laskee **perjantaina** 2,3 senttiin, sillä pyhäpäivä ja voimakas tuulivoima painavat hintaa. Keskihinta on **lauantaina** 7,3 senttiä, ja päivän maksimihinta nousee 11,9 senttiin. **Sunnuntaina** keskihinta nousee 10,2 senttiin. Sunnuntain alhainen minimituulivoima, 951 megawattia, selittää korkeaa maksimihintaa 13,3 senttiä. Sunnuntaina klo 16–18 on hintapiikkiriski.
 
-**Sunnuntaina** ja **maanantaina** keskihinnat nousevat 10,0 ja 10,3 senttiin. Heikko tuulivoima voi nostaa niitä jonkin verran. Sunnuntaina tuulivoiman minimituotanto on 797 MW ja maanantaina 1326 MW. Alhainen minimituotanto selittää molempien päivien korkeampia maksimihintoja. Maanantain maksimi 15,8 senttiä on jakson korkein, ja sunnuntaina hinta saavuttaa 13,7 senttiä kello 19:00. Sunnuntaina hintapiikkiriski on klo 18–20. **Tiistaina** keskihinta on 5,8 senttiä. **Keskiviikko** on pyhäpäivä, ja sen keskihinta on 3,5 senttiä. Molempina päivinä runsas tuulivoima tukee matalaa hintatasoa; keskiviikkona siihen vaikuttaa myös kysynnän mahdollinen lasku. Alimmat yksittäistunnin hinnat ovat perjantaina kello 15:00 (1,0 senttiä) ja keskiviikkona kello 04:00 (1,2 senttiä). Perjantai tarjoaa jakson matalimman keskihinnan, maanantai korkeimman.
+Jakson korkein keskihinta on ensi **maanantaina** 10,3 senttiä. Päivä erottuu korkeimmalla maksimihinnallaan. Klo 08:00 hinta on 16,7 senttiä ja klo 09:00 16,1 senttiä. Päivän minimituulivoima, 1433 megawattia, selittää korkeaa maksimihintaa. Keskihinta tasoittuu ensi **tiistaina** 6,2 senttiin, ja tuntihinnat vaihtelevat välillä 3,5–9,2 senttiä. Perjantain ja ensi **keskiviikon** pyhäpäivät tuovat jakson edullisimmat keskihinnat, 2,3 ja 3,2 senttiä. Myös tuulivoimaa on näinä päivinä paljon. Päivien maksimihinnat ovat 4,6 ja 5,5 senttiä. Öisin hinnat laskevat alimillaan 0,6 senttiin perjantaina ja 0,4 senttiin ensi keskiviikkona.
 
-*Mistral 5 Nano tulkitsi.* 💡
+*Mistral 5 Nano — senttijuna.* ⚡
