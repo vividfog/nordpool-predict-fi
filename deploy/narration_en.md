@@ -1,19 +1,19 @@
-*Friday is the least expensive day of the forecast period; prices reach their highest level on Tuesday, and Wednesday’s average price falls sharply before rising on Thursday.*
+*Electricity prices rise sharply during the forecast period, peak on Tuesday, and ease again towards the end of the period.*
 
-The forecast was updated on Thursday at 03:00.
+The forecast was updated on Thursday at 09:01.
 
-|              | average-<br>price<br>c/kWh | min - max<br>c/kWh | wind power<br>min - max<br>MW | average-<br>temperature<br>°C |
-|:-------------|:----------------:|:-------------:|:-------------:|:-------------:|
-| **Friday** | 4.2 | 1.8 - 6.5 | 2349 - 3665 | -0.5 |
-| **Saturday** | 7.0 | 1.9 - 11.6 | 1656 - 4477 | -0.7 |
-| **Sunday** | 10.7 | 8.5 - 13.6 | 873 - 1561 | -0.6 |
-| **Monday** | 13.5 | 9.0 - 17.5 | 1057 - 2260 | -1.5 |
-| **Tuesday** | 13.4 | 8.5 - 21.0 | 353 - 1138 | -2.1 |
-| **Wednesday** | 8.9 | 6.5 - 11.3 | 762 - 1934 | -2.1 |
-| **Thursday** | 10.7 | 6.4 - 14.1 | 1833 - 3204 | -2.0 |
+|          | average<br>price<br>c/kWh | min - max<br>c/kWh | wind power<br>min - max<br>MW | average<br>temperature<br>°C |
+|:-------------|:----------------:|:----------------:|:-------------:|:-------------:|
+| **Friday** | 5.0 | 1.9 - 7.8 | 1524 - 3420 | -0.5 |
+| **Saturday** | 7.3 | 3.3 - 10.6 | 1715 - 4051 | -0.7 |
+| **Sunday** | 8.7 | 7.0 - 11.5 | 1100 - 2617 | -0.6 |
+| **Monday** | 12.9 | 6.4 - 18.3 | 1047 - 2768 | -1.5 |
+| **Tuesday** | 13.0 | 8.9 - 19.3 | 506 - 1465 | -2.1 |
+| **Wednesday** | 10.2 | 6.8 - 12.9 | 852 - 2349 | -2.1 |
+| **Thursday** | 7.0 | 4.4 - 9.9 | 1670 - 3832 | -2.0 |
 
-The period divides into three price phases. On **Friday**, the average price is 4.2 c/kWh, and on **Saturday** it rises to 7.0 cents; on **Sunday**, prices remain high throughout the day, with an average of 10.7 c/kWh. **Monday** and **Tuesday** have similar average prices, at 13.5 and 13.4 c/kWh. The maximum prices on Saturday, Sunday and Monday are 11.6, 13.6 and 17.5 cents. On **Wednesday**, the average price falls to 8.9, and on **Thursday** it rises again to 10.7 c/kWh. Overnight prices bottom out at 1.8 cents on Friday and 1.9 cents on Saturday.
+**Friday** and **Saturday** form the first phase of the period: average prices are 5.0 and 7.3 cents. On Saturday, prices fluctuate between 3.3–10.6 cents. Friday is a public holiday, so demand may remain below normal and push prices down. On **Sunday** the average price rises to 8.7 cents amid weak wind power, and hourly prices fluctuate between 7.0–11.5 cents. On **Monday** the average price is already 12.9 cents and the maximum 18.3 cents. Minimum wind power production is only 1047 MW, which explains the higher maximum price; average wind power is 1824 MW.
 
-**Friday** and **Wednesday** are public holidays, which can reduce energy demand. Friday’s low average price is also explained by strong wind. The standout day of the period is **Tuesday**: the average price is 13.4 c/kWh and the maximum price is 21.0 c/kWh. Average wind power is only 747 MW, which raises the average price. Minimum production is 353 MW, and this low minimum explains the period’s highest maximum price. Tuesday’s highest hourly price occurs at 09:00. Sunday’s price does not fall below 8.5 cents, while Wednesday’s price falls to 6.5 cents in the early hours of the morning. Price-spike risks are forecast for Sunday at 18–20 and Tuesday at 8–10.
+**Tuesday** stands out as the period’s highest price level: the average price is 13.0 cents and the maximum 19.3 cents. Very weak wind power, averaging 958 MW and dropping to only 506 MW at its minimum, explains the high price level and higher maximum price. On Tuesday there is a price spike risk from 9 to 11, and the highest hourly price is 19.3 cents at 10. **Wednesday** is also a public holiday, so demand may be below normal and prices may fall; its average price is 10.2 cents during weak wind power. The period ends on **Thursday** with an average price of 7.0 cents and hourly prices of 4.4–9.9 cents; prices are lowest in the morning. The period’s lowest hourly price is early on Friday at 02:00, when the price is 1.9 cents.
 
-*Mistral 5 Nano · price compass.* ⚡
+*Mistral 5 Nano, price interpreter.* 🔌
