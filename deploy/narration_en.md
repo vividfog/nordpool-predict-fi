@@ -1,19 +1,19 @@
-*Weekend prices remain moderate before rising on Monday and Tuesday, when the peak exceeds 20 cents; prices then fall on Wednesday and Thursday.*
+*Electricity prices rise on Monday and Tuesday, then fall sharply on Wednesday to a much more affordable level.*
 
-The forecast was updated on Thursday at 15:01.
+The forecast was updated on Thursday at 21:01.
 
-|              | average-<br>price<br>c/kWh | min - max<br>c/kWh | wind power<br>min - max<br>MW | average-<br>temperature<br>°C |
-|:-------------|:----------------:|:----------------:|:-------------:|:-------------:|
-| **Friday** | 7.7 | 5.3 - 10.3 | 1588 - 3138 | -0.5 |
-| **Saturday** | 7.1 | 3.7 - 10.0 | 2209 - 4423 | -0.7 |
-| **Sunday** | 8.6 | 7.2 - 11.4 | 1714 - 2617 | -0.6 |
-| **Monday** | 13.4 | 7.8 - 18.1 | 1129 - 2567 | -1.5 |
-| **Tuesday** | 12.9 | 8.4 - 20.1 | 478 - 1356 | -2.1 |
-| **Wednesday** | 10.0 | 6.0 - 14.3 | 1060 - 3299 | -2.1 |
-| **Thursday** | 6.9 | 4.4 - 9.2 | 1755 - 3886 | -2.1 |
+|             | average<br>price<br>c/kWh | min - max<br>c/kWh | wind power<br>min - max<br>MW | average<br>temperature<br>°C |
+|:-------------|:----------------:|:------------------:|:-------------:|:-------------:|
+| **Friday** | 7.7 | 5.3 - 10.3 | 1531 - 3035 | -0.5 |
+| **Saturday** | 7.6 | 4.2 - 10.2 | 2168 - 3330 | -0.7 |
+| **Sunday** | 9.2 | 7.6 - 11.4 | 1399 - 2024 | -0.6 |
+| **Monday** | 14.0 | 7.6 - 19.0 | 969 - 1893 | -1.5 |
+| **Tuesday** | 12.3 | 8.0 - 18.6 | 565 - 2086 | -2.1 |
+| **Wednesday** | 5.8 | 3.2 - 7.6 | 1343 - 3130 | -2.1 |
+| **Thursday** | 8.8 | 4.7 - 12.1 | 1990 - 2670 | -2.1 |
 
-**Friday** is a public holiday, so energy demand may be lower than normal and put downward pressure on prices. Friday’s average price is 7.7 cents, and the day’s highest price is 10.3 cents. On **Saturday**, the average price is 7.1 cents, and strong wind power, averaging 3506 MW, partly explains the low price level. On **Sunday**, the average price rises to 8.6 cents, when wind power averages only 2045 MW. Weak winds can raise the average price somewhat. Saturday’s overnight and early-morning hours have the lowest prices, and the day’s lowest price is 3.7 cents.
+**Friday** and **Saturday** are similar: their daily average prices are 7.7 and 7.6 c/kWh. Overnight price levels on Friday and Saturday are low, but the daily maximum prices rise to 10.3 and 10.2 c/kWh. Friday is a public holiday, so energy demand may be lower than normal and could push prices down. On **Sunday**, the average price rises to 9.2 c/kWh, and the daily maximum price of 11.4 c/kWh occurs at 18:00. On **Monday**, the average price is 14.0 c/kWh and the maximum price is 19.0 c/kWh, the highest in the forecast period. Average wind power production is weak on Monday. The low minimum production of 969 MW explains the day’s high maximum price.
 
-The most expensive prices in the forecast period come next **Monday** and next **Tuesday**. Monday’s average and maximum prices are 13.4 and 18.1 cents; Tuesday’s corresponding figures are 12.9 and 20.1 cents. Minimum wind power production on Tuesday is only 478 MW, which explains the higher maximum price. The risk of a price spike is on Tuesday between 8 and 10, and the most expensive single hour is at 9. The second public holiday falls next **Wednesday**, so demand may again be lower than normal. Wednesday’s average price is 10.0 cents, and the day’s highest price is 14.3 cents. On **Thursday**, the average price falls to 6.9 cents, and early-morning prices are 4.4–5.1 cents.
+**Tuesday** remains at a high price level: the average price is 12.3 c/kWh and the maximum is 18.6 c/kWh. On Tuesday, there is a risk of price spikes between 7 and 9. Wind power’s minimum production is also only 565 MW on Tuesday, which explains the high maximum price. **Wednesday** is a public holiday and the period’s most affordable day, with an average price of 5.8 c/kWh. The cheapest individual hourly price is 3.2 c/kWh at 03:00. Prices rise sharply in the middle of the period, but on Wednesday the price falls clearly to a lower level. On **Thursday**, the average price is 8.8 c/kWh and the day’s prices range from 4.7 to 12.1 c/kWh.
 
-*Mistral 5 Nano, price monitoring.* 🔌
+*Price analysis by Mistral 5 Nano.* ⚡
