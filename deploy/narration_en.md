@@ -1,19 +1,19 @@
-*Electricity prices rise sharply during the forecast period, peak on Tuesday, and ease again towards the end of the period.*
+*The forecast period’s electricity price rises midweek, peaks on Tuesday, and then falls back to weekend levels on Thursday.*
 
-The forecast was updated on Thursday at 09:01.
+The forecast was updated on Thursday at 12:01.
 
-|          | average<br>price<br>c/kWh | min - max<br>c/kWh | wind power<br>min - max<br>MW | average<br>temperature<br>°C |
+|  | average<br>price<br>cents/kWh | min - max<br>cents/kWh | wind power<br>min - max<br>MW | average<br>temperature<br>°C |
 |:-------------|:----------------:|:----------------:|:-------------:|:-------------:|
-| **Friday** | 5.0 | 1.9 - 7.8 | 1524 - 3420 | -0.5 |
-| **Saturday** | 7.3 | 3.3 - 10.6 | 1715 - 4051 | -0.7 |
-| **Sunday** | 8.7 | 7.0 - 11.5 | 1100 - 2617 | -0.6 |
-| **Monday** | 12.9 | 6.4 - 18.3 | 1047 - 2768 | -1.5 |
-| **Tuesday** | 13.0 | 8.9 - 19.3 | 506 - 1465 | -2.1 |
-| **Wednesday** | 10.2 | 6.8 - 12.9 | 852 - 2349 | -2.1 |
-| **Thursday** | 7.0 | 4.4 - 9.9 | 1670 - 3832 | -2.0 |
+| **Friday** | 5.3 | 2.1 - 8.6 | 1586 - 3234 | -0.5 |
+| **Saturday** | 7.7 | 3.0 - 12.6 | 2188 - 4454 | -0.7 |
+| **Sunday** | 8.6 | 6.8 - 11.0 | 1713 - 2636 | -0.6 |
+| **Monday** | 13.1 | 6.2 - 18.1 | 1160 - 2802 | -1.5 |
+| **Tuesday** | 13.4 | 9.0 - 19.8 | 662 - 1590 | -2.1 |
+| **Wednesday** | 10.6 | 7.0 - 13.7 | 988 - 2716 | -2.1 |
+| **Thursday** | 6.8 | 4.4 - 9.0 | 1654 - 3792 | -2.1 |
 
-**Friday** and **Saturday** form the first phase of the period: average prices are 5.0 and 7.3 cents. On Saturday, prices fluctuate between 3.3–10.6 cents. Friday is a public holiday, so demand may remain below normal and push prices down. On **Sunday** the average price rises to 8.7 cents amid weak wind power, and hourly prices fluctuate between 7.0–11.5 cents. On **Monday** the average price is already 12.9 cents and the maximum 18.3 cents. Minimum wind power production is only 1047 MW, which explains the higher maximum price; average wind power is 1824 MW.
+**Friday** is a public holiday, and lower energy demand may push the price down. At 3 a.m., the price is 2.1 cents, the lowest hourly price in the forecast period, but the daily average is 5.3 cents. On **Saturday**, the average price rises to 7.7 cents and the maximum price to 12.6 cents. Abundant wind power, averaging 3521 MW, helps keep the price down. On **Sunday**, the average price is 8.6 cents. Wind power averaging 2044 MW is at a low level and may raise the average price somewhat. On **Monday**, the price rises sharply: the average price is 13.1 cents and the maximum price 18.1 cents. Wind power averages only 1822 MW, and low production may raise the average price.
 
-**Tuesday** stands out as the period’s highest price level: the average price is 13.0 cents and the maximum 19.3 cents. Very weak wind power, averaging 958 MW and dropping to only 506 MW at its minimum, explains the high price level and higher maximum price. On Tuesday there is a price spike risk from 9 to 11, and the highest hourly price is 19.3 cents at 10. **Wednesday** is also a public holiday, so demand may be below normal and prices may fall; its average price is 10.2 cents during weak wind power. The period ends on **Thursday** with an average price of 7.0 cents and hourly prices of 4.4–9.9 cents; prices are lowest in the morning. The period’s lowest hourly price is early on Friday at 02:00, when the price is 1.9 cents.
+**Tuesday** is the most expensive day of the forecast period: the average price is 13.4 cents and the maximum price 19.8 cents. The minimum wind power output is only 662 MW, which explains why the day’s maximum price is the highest. The risk of price spikes applies at 9–11 a.m. **Wednesday** is also a public holiday, and lower demand may push the price down. Its average price is 10.6 cents and its maximum price 13.7 cents. Wind power averages only 1768 MW. The risk of price spikes applies at 3–5 p.m. On **Thursday**, the average price falls to 6.8 cents and the price range is 4.4–9.0 cents. The period ends closer to weekend price levels.
 
-*Mistral 5 Nano, price interpreter.* 🔌
+*Mistral 5 Nano, price gauge.* 🔋
