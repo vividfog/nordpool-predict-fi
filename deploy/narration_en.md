@@ -1,19 +1,19 @@
-*The forecast brings an expensive start, Monday’s price peak, the cheapest prices on Wednesday’s holiday, and a steadier level on Thursday and Friday.*
+*Electricity prices peak on Monday and Tuesday amid weak wind power; Wednesday’s public holiday brings the average price to the forecast period’s lowest level.*
 
-The forecast was updated on Friday at 15:01.
+The forecast was updated on Friday at 21:01.
 
-|              | average<br>price<br>c/kWh | min - max<br>c/kWh | wind power<br>min - max<br>MW | average<br>temperature<br>°C |
+|  | average<br>price<br>c/kWh | min - max<br>c/kWh | wind power<br>min - max<br>MW | average<br>temperature<br>°C |
 |:-------------|:----------------:|:----------------:|:-------------:|:-------------:|
-| **Saturday** | 10.5 | 6.3 - 12.0 | 1764 - 2911 | -0.7 |
-| **Sunday** | 10.5 | 8.5 - 12.6 | 1039 - 2176 | -0.6 |
-| **Monday** | 14.8 | 8.6 - 23.1 | 520 - 1824 | -1.5 |
-| **Tuesday** | 13.4 | 8.2 - 20.4 | 649 - 1603 | -2.1 |
-| **Wednesday** | 4.8 | 3.2 - 6.9 | 1306 - 4682 | -2.1 |
-| **Thursday** | 7.7 | 5.0 - 10.5 | 2530 - 4407 | -2.1 |
-| **Friday** | 7.8 | 5.0 - 10.2 | 1251 - 3476 | -0.8 |
+| **Saturday** | 10.5 | 6.3 - 12.0 | 1989 - 3054 | -0.7 |
+| **Sunday** | 10.4 | 7.9 - 12.8 | 908 - 2217 | -0.6 |
+| **Monday** | 15.1 | 9.6 - 22.2 | 552 - 1401 | -1.5 |
+| **Tuesday** | 13.8 | 8.2 - 20.0 | 714 - 1703 | -2.1 |
+| **Wednesday** | 6.9 | 3.9 - 9.1 | 1546 - 2835 | -2.1 |
+| **Thursday** | 8.2 | 6.3 - 10.2 | 2385 - 3295 | -2.1 |
+| **Friday** | 8.2 | 5.6 - 10.7 | 1981 - 3318 | -0.8 |
 
-On the coming **Saturday** and **Sunday**, the average price is 10.5 cents. Average wind power production is 2245 MW and 1712 MW, respectively, which can raise the price level somewhat. On **Monday**, the average price rises to 14.8 cents and the maximum to 23.1 cents at 10:00. Average wind power is only 980 MW, and the day’s lowest wind power production, 520 MW, explains the high maximum price. The risk of price spikes is between 9:00 and 11:00. On **Tuesday**, the average price is 13.4 cents and the maximum is 20.4 cents at 09:00. The day’s lowest wind power production, 649 MW, also explains the high maximum price. The risk of price spikes is between 8:00 and 10:00.
+The first two days of the weekend are similar in their average prices. On **Saturday**, the average price is 10.5 cents per kilowatt-hour, with prices ranging from 6.3 to 12.0. On **Sunday**, the average price is 10.4. Wind power is weak on average, at 1696 MW, and may raise the average price somewhat. A price spike risk is expected from 18:00 to 20:00. Next **Monday** and **Tuesday**, prices rise sharply: the average prices are 15.1 and 13.8, with peaks of 22.2 and 20.0. Monday’s average wind power is only 812 MW. The low minimum output on both days, 552 and 714 MW, explains the high peaks. On both days, a price spike risk is expected from 09:00 to 11:00.
 
-The coming **Wednesday** is a holiday, and energy demand may be lower than normal. The average price is 4.8 cents and the range 3.2–6.9 cents. High wind power, averaging 3534 MW, supports the low price level. The cheapest hours are at 15:00 and 16:00, when the price is 3.2 cents. On **Thursday** and **Friday**, the average price is nearly the same, 7.7 and 7.8 cents, with ranges of 5.0–10.5 and 5.0–10.2 cents, respectively. Thursday’s abundant wind power, averaging 3582 MW, supports the low price level. Friday’s wind power remains at an average of 2298 MW, which can raise the price level somewhat.
+Next **Wednesday** is a public holiday, when energy demand may be lower than normal and could push the price down. The day’s average price is 6.9 and its highest hourly price is 9.1. The period’s lowest hourly price, 3.9, occurs at 04:00. Next **Thursday** and **Friday**, the average prices are both 8.2, but the ranges are 6.3–10.2 and 5.6–10.7. Friday’s lowest hourly price is 5.6, lower than Thursday’s, and its peak of 10.7 is also slightly higher. The period’s highest hourly price is 22.2 on Monday at 10:00; Tuesday’s corresponding peak is 20.0 at 10:00.
 
-*Mistral 5 Nano analyzes.* ⚡
+*Price forecast: Mistral 5 Nano.* 💡
