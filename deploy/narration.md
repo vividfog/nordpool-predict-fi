@@ -1,19 +1,19 @@
-*Sähkön hinnat vaihtelevat ennustejaksolla selvästi, ollen korkeimmillaan maanantaina ja matalimmillaan keskiviikkona sekä torstaina, ennen perjantain nousua ja lauantain tasaantumista.*
+*Sähkön hinta on korkeimmillaan maanantaina, laskee keskiviikon pyhäpäivään ja vaihtelee sen jälkeen päivittäin ennustejakson loppuun saakka.*
 
-Ennuste on päivitetty lauantaina klo 12:00.
+Ennuste on päivitetty lauantaina klo 15:00.
 
-|            | keski-<br>hinta<br>c/kWh | min - max<br>c/kWh | tuulivoima<br>min - max<br>MW | keski-<br>lämpötila<br>°C |
+|                              | keski-<br>hinta<br>c/kWh | min - max<br>c/kWh | tuulivoima<br>min - max<br>MW | keski-<br>lämpötila<br>°C |
 |:-------------|:----------------:|:----------------:|:-------------:|:-------------:|
-| **sunnuntai** | 11,2 | 7,9 - 16,2 | 501 - 2030 | -0,6 |
-| **maanantai** | 14,5 | 10,0 - 23,1 | 491 - 1939 | -1,5 |
-| **tiistai** | 10,9 | 6,2 - 16,3 | 673 - 3104 | -2,1 |
-| **keskiviikko** | 5,6 | 4,3 - 7,2 | 2986 - 4142 | -2,1 |
-| **torstai** | 6,9 | 4,4 - 9,6 | 2690 - 3966 | -2,1 |
-| **perjantai** | 10,0 | 5,8 - 12,7 | 1178 - 2714 | -0,8 |
-| **lauantai** | 8,1 | 6,9 - 9,1 | 1567 - 2633 | -1,6 |
+| **sunnuntai** | 12,5 | 11,5 - 13,5 | 498 - 2025 | -0,6 |
+| **maanantai** | 14,6 | 10,7 - 20,7 | 489 - 1975 | -1,5 |
+| **tiistai** | 10,6 | 5,1 - 14,4 | 1763 - 3747 | -2,1 |
+| **keskiviikko** | 5,4 | 3,3 - 7,0 | 3100 - 4485 | -2,1 |
+| **torstai** | 7,1 | 4,5 - 9,7 | 2316 - 4192 | -2,1 |
+| **perjantai** | 10,5 | 7,7 - 13,4 | 1045 - 2309 | -0,8 |
+| **lauantai** | 8,5 | 7,3 - 9,8 | 1499 - 2568 | -1,6 |
 
-**Sunnuntaina** ja **tiistaina** keskihinnat ovat 11,2 ja 10,9 senttiä, ja päivien maksimihinnat yltävät 16,2 ja 16,3 senttiin. Sunnuntain keskimääräinen tuulivoimatuotanto on 1405 MW, mikä voi nostaa hintaa jonkin verran. Tiistain keskimääräinen tuulivoimatuotanto on 2466 MW, mikä voi myös nostaa hintaa jonkin verran. **Maanantaina** hinta nousee selvästi: keskihinta on 14,5 senttiä ja maksimi 23,1 senttiä klo 10:00. Päivän tuulivoiman minimituotanto on vain 491 MW, mikä selittää korkeamman maksimihinnan. Hintapiikkiriski koskee kelloja 9–11.
+Hinta alkaa **sunnuntaina** 12,5 sentin keskiarvolla, ja tuntihinnat liikkuvat 11,5–13,5 sentin välillä. **Maanantaina** keskihinta kohoaa 14,6 senttiin. Molempina päivinä tuulivoima on heikkoa, mikä tukee korkeampaa hintatasoa. Maanantai erottuu koko jakson korkeimmasta hinnasta: maksimi on 20,7 senttiä klo 10:00. Päivän tuulivoiman minimituotanto on vain 489 MW, ja alhainen minimituotanto selittää korkeamman maksimihinnan. Hintapiikkiriski koskee maanantaita klo 9–11.
 
-**Keskiviikkona** on pyhäpäivä, ja energiankysyntä voi olla normaalia alhaisempi. Runsas tuulivoima ja mahdollisesti alhaisempi kysyntä pitävät keskihinnan 5,6 sentissä. Koko jakson matalin tuntihinta, 4,3 senttiä, on keskiviikkona klo 03:00. **Torstaina** keskihinta on 6,9 senttiä, ja päivän runsas tuulivoima, keskimäärin 3485 MW, selittää matalaa hintaa. **Perjantaina** keskimääräinen tuulivoimatuotanto laskee 1941 MW:iin, ja keskihinta nousee 10,0 senttiin. Päivän maksimihinta on 12,7 senttiä. **Lauantaina** hinta tasaantuu: keskihinta on 8,1 senttiä ja tuntihinnat pysyvät välillä 6,9–9,1 senttiä. Kokonaiskuva on korkeampien hintojen jakso, matalien hintojen kahden päivän vaihe, vaihteleva perjantai ja tasaisempi lauantai.
+Jakso jatkuu **tiistaina**, jolloin keskihinta laskee 10,6 senttiin ja myöhäisillassa hinta painuu 5,1–5,6 senttiin. Tiistain aamupäivällä hinta nousee 13–14 senttiin. **Keskiviikko** on pyhäpäivä, ja voimakas tuulivoima sekä mahdollinen normaalia alhaisempi kysyntä pitävät keskihinnan 5,4 sentissä. Koko jakson alin tuntihinta on 3,3 senttiä keskiviikkona klo 1:00. **Torstaina** keskihinta on 7,1 senttiä, kun voimakas tuulivoima pitää hinnan matalalla. Keskiviikko ja torstai muodostavat jakson matalimman hintavaiheen. **Perjantain** heikompi tuulivoima nostaa keskihinnan 10,5 senttiin, ja päivähinnat liikkuvat 7,7–13,4 sentin välillä. **Lauantaina** keskihinta tasoittuu 8,5 senttiin, ja päivän hinnat pysyttelevät 7,3–9,8 sentin välillä. Jakson edullisimmat ajankohdat ovat keskiviikon aamuyö ja tiistain myöhäisilta.
 
-*Mistral 5 Nano tulkitsi.* ⚡
+*Sähkösentit liikkuvat, Mistral 5 Nano.* ⚡
