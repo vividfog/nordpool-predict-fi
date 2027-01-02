@@ -1,19 +1,19 @@
-*S Average electricity prices rise through Monday, remain high on Tuesday, fall sharply on Wednesday, and stay moderate from Thursday to Saturday during the forecast period.*
+*Electricity prices peak on Monday, fall to their lowest on Wednesday and Thursday, then rise on Friday before leveling off on Saturday.*
 
-The forecast was updated on Saturday at 09:00.
+The forecast has been updated on Saturday at 12:00.
 
-|            | average<br>price<br>c/kWh | min - max<br>c/kWh | wind power<br>min - max<br>MW | average<br>temperature<br>°C |
+|            | average-<br>price<br>c/kWh | min - max<br>c/kWh | wind power<br>min - max<br>MW | average-<br>temperature<br>°C |
 |:-------------|:----------------:|:----------------:|:-------------:|:-------------:|
-| **Sunday** | 11.4 | 8.6 - 17.6 | 592 - 2042 | -0.6 |
-| **Monday** | 15.5 | 9.0 - 22.6 | 573 - 1515 | -1.5 |
-| **Tuesday** | 13.5 | 8.7 - 20.2 | 581 - 1937 | -2.1 |
-| **Wednesday** | 5.9 | 3.3 - 7.9 | 1129 - 3986 | -2.1 |
-| **Thursday** | 7.3 | 4.0 - 11.5 | 2243 - 3868 | -2.1 |
-| **Friday** | 8.0 | 5.4 - 10.3 | 1955 - 3410 | -0.8 |
-| **Saturday** | 9.8 | 6.5 - 13.4 | 1757 - 3244 | -1.7 |
+| **Sunday** | 11.2 | 7.9 - 16.2 | 501 - 2030 | -0.6 |
+| **Monday** | 14.5 | 10.0 - 23.1 | 491 - 1939 | -1.5 |
+| **Tuesday** | 10.9 | 6.2 - 16.3 | 673 - 3104 | -2.1 |
+| **Wednesday** | 5.6 | 4.3 - 7.2 | 2986 - 4142 | -2.1 |
+| **Thursday** | 6.9 | 4.4 - 9.6 | 2690 - 3966 | -2.1 |
+| **Friday** | 10.0 | 5.8 - 12.7 | 1178 - 2714 | -0.8 |
+| **Saturday** | 8.1 | 6.9 - 9.1 | 1567 - 2633 | -1.6 |
 
-On **Sunday**, the average price is 11.4 c/kWh and the maximum price is 17.6 c/kWh; the price spike risk applies from 18:00 to 20:00. On **Monday**, the average price is 15.5 c/kWh, and the price at 17:00 reaches the period's highest level, 22.6 c/kWh; the price spike risk applies from 16:00 to 18:00. Average wind power is only 746 MW, which can clearly raise the average price, and the day's minimum production of 573 MW explains the highest peak price. On **Tuesday**, the average price is 13.5 c/kWh, the peak price is 20.2 c/kWh, and the price spike risk applies from 8:00 to 10:00. On Sunday and Tuesday, average wind power is 1384 MW and 1420 MW, respectively, which can raise the average price somewhat. The days' low minimum production explains the high peak prices.
+On **Sunday** and **Tuesday**, the average prices are 11.2 and 10.9 cents, and the days’ maximum prices reach 16.2 and 16.3 cents. Sunday’s average wind power production is 1405 MW, which can raise the price somewhat. Tuesday’s average wind power production is 2466 MW, which can also raise the price somewhat. On **Monday**, the price rises sharply: the average price is 14.5 cents and the maximum is 23.1 cents at 10:00. The day’s minimum wind power production is only 491 MW, which explains the higher maximum price. The risk of price spikes applies to the hours 9–11.
 
-On **Wednesday**, it is a public holiday, and energy demand may be lower than normal, which could reduce the price. The average price is 5.9 c/kWh and the lowest price is 3.3 c/kWh. On **Thursday**, average wind power above 3000 MW explains the low price, and the average price is 7.3 c/kWh. On **Friday**, the average price is 8.0 c/kWh and the range is 5.4–10.3 c/kWh. On **Saturday**, the average price rises to 9.8 c/kWh and the peak price is 13.4 c/kWh; average wind power is 2391 MW, which can raise the price somewhat. The cheapest hours fall on the mornings of Wednesday and Thursday, when the days' minimum prices are 3.3 and 4.0 c/kWh.
+**Wednesday** is a public holiday, and energy demand may be lower than normal. Abundant wind power and possibly lower demand keep the average price at 5.6 cents. The lowest hourly price in the entire period, 4.3 cents, occurs on Wednesday at 03:00. On **Thursday**, the average price is 6.9 cents, and the day’s abundant wind power, averaging 3485 MW, explains the low price. On **Friday**, average wind power production falls to 1941 MW, and the average price rises to 10.0 cents. The day’s maximum price is 12.7 cents. On **Saturday**, the price stabilizes: the average price is 8.1 cents and hourly prices remain between 6.9 and 9.1 cents. Overall, higher prices give way to a two-day phase of low prices, followed by a variable Friday and a more stable Saturday.
 
-*Price movement Mistral 5 Nano.* ⚡
+*Interpreted by Mistral 5 Nano.* ⚡
